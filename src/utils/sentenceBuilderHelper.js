@@ -2104,6 +2104,682 @@ export const SENTENCE_POOLS = {
     "hint": "Comparative expression of inequality directly modifying a numerical quantity requires preposition de.",
     "syntaxBreakdown": "[Subject: El veterinario] + [Verb: atiende] + [Comparative Quantity: a más de veinte animales] + [Frequency: cada día]"
   }
+],
+  6: [
+  {
+    "spanish": "Mis padres celebraron su aniversario de plata con muchos invitados",
+    "english": "My parents celebrated their silver anniversary with many guests",
+    "distractors": ["celebraban", "el", "invitado"],
+    "hint": "Completed past event with plural subject and prepositional phrase.",
+    "syntaxBreakdown": "[Subject: Mis padres] + [Preterite Verb: celebraron] + [Direct Object: su aniversario de plata] + [Prepositional Phrase: con muchos invitados]"
+  },
+  {
+    "spanish": "Yo hice un brindis con champán para los novios",
+    "english": "I made a toast with champagne for the bride and groom",
+    "distractors": ["hacía", "una", "la"],
+    "hint": "Irregular preterite first-person singular verb for a single celebration moment.",
+    "syntaxBreakdown": "[Subject: Yo] + [Irregular Preterite: hice] + [Direct Object: un brindis] + [Material: con champán] + [Beneficiary: para los novios]"
+  },
+  {
+    "spanish": "Nosotros decoramos el salón de fiestas con velas y globos",
+    "english": "We decorated the banquet hall with candles and balloons",
+    "distractors": ["decoraron", "la", "vela"],
+    "hint": "First-person plural verb followed by venue and plural decorations.",
+    "syntaxBreakdown": "[Subject: Nosotros] + [Verb: decoramos] + [Direct Object: el salón de fiestas] + [Instruments: con velas y globos]"
+  },
+  {
+    "spanish": "Los niños rompieron la piñata y recogieron los dulces",
+    "english": "The children broke the piñata and picked up the candies",
+    "distractors": ["rompían", "el", "dulce"],
+    "hint": "Two sequential completed actions in the preterite tense.",
+    "syntaxBreakdown": "[Subject: Los niños] + [Preterite 1: rompieron la piñata] + [Conjunction: y] + [Preterite 2: recogieron los dulces]"
+  },
+  {
+    "spanish": "La quinceañera escogió un vestido blanco para su fiesta",
+    "english": "The quinceañera chose a white dress for her party",
+    "distractors": ["escogía", "una", "blanca"],
+    "hint": "Third-person singular preterite with masculine singular noun and adjective.",
+    "syntaxBreakdown": "[Subject: La quinceañera] + [Preterite Verb: escogió] + [Direct Object: un vestido blanco] + [Purpose: para su fiesta]"
+  },
+  {
+    "spanish": "Todos los invitados trajeron regalos bonitos para la boda",
+    "english": "All the guests brought nice gifts for the wedding",
+    "distractors": ["traían", "bonito", "el"],
+    "hint": "Irregular j-stem preterite in third-person plural.",
+    "syntaxBreakdown": "[Subject: Todos los invitados] + [Irregular Preterite: trajeron] + [Direct Object: regalos bonitos] + [Purpose: para la boda]"
+  },
+  {
+    "spanish": "La casa de mi niñez era azul con una puerta verde",
+    "english": "My childhood house was blue with a green door",
+    "distractors": ["fue", "un", "verdes"],
+    "hint": "Descriptive imperfect verb for a past physical characteristic.",
+    "syntaxBreakdown": "[Subject: La casa de mi niñez] + [Imperfect Description: era] + [Adjective: azul] + [Detail: con una puerta verde]"
+  },
+  {
+    "spanish": "Cuando éramos jóvenes siempre nos divertíamos en las fiestas",
+    "english": "When we were young we always used to have fun at parties",
+    "distractors": ["fuimos", "divertimos", "la"],
+    "hint": "Habitual past actions paired with reflexive imperfect verb.",
+    "syntaxBreakdown": "[Time Clause: Cuando éramos jóvenes] + [Frequency: siempre] + [Reflexive Imperfect: nos divertíamos] + [Location: en las fiestas]"
+  },
+  {
+    "spanish": "Nuestra prima bailaba con mi hermano cuando su novio llegó",
+    "english": "Our cousin was dancing with my brother when her boyfriend arrived",
+    "distractors": ["bailó", "llegaba", "el"],
+    "hint": "Ongoing background action in imperfect interrupted by a preterite arrival.",
+    "syntaxBreakdown": "[Ongoing Imperfect: Nuestra prima bailaba con mi hermano] + [Trigger: cuando] + [Interrupting Preterite: su novio llegó]"
+  },
+  {
+    "spanish": "La banda tocaba música tradicional y mis tíos se sentían nostálgicos",
+    "english": "The band was playing traditional music and my aunt and uncle were feeling nostalgic",
+    "distractors": ["tocó", "sintieron", "las"],
+    "hint": "Two simultaneous ongoing states in the imperfect joined by a conjunction.",
+    "syntaxBreakdown": "[Imperfect 1: La banda tocaba música tradicional] + [Conjunction: y] + [Imperfect 2: mis tíos se sentían nostálgicos]"
+  },
+  {
+    "spanish": "Mis hermanos tomaban refrescos mientras los adultos bebían champán",
+    "english": "My siblings were drinking sodas while the adults were drinking champagne",
+    "distractors": ["tomaron", "bebieron", "las"],
+    "hint": "Parallel ongoing actions connected by the simultaneous conjunction.",
+    "syntaxBreakdown": "[Imperfect 1: Mis hermanos tomaban refrescos] + [Simultaneous Cue: mientras] + [Imperfect 2: los adultos bebían champán]"
+  },
+  {
+    "spanish": "Primero llegamos a la fiesta y luego cortamos el pastel",
+    "english": "First we arrived at the party and then we cut the cake",
+    "distractors": ["llegábamos", "cortábamos", "las"],
+    "hint": "Chronological sequence of completed actions using time-order adverbs.",
+    "syntaxBreakdown": "[Sequence 1: Primero llegamos a la fiesta] + [Conjunction: y] + [Sequence 2: luego cortamos el pastel]"
+  },
+  {
+    "spanish": "Esa mañana hacía buen tiempo pero de repente empezó a llover",
+    "english": "That morning the weather was nice but suddenly it started to rain",
+    "distractors": ["hizo", "empezaba", "este"],
+    "hint": "Background weather in imperfect contrasted with sudden onset in preterite.",
+    "syntaxBreakdown": "[Background Weather: Esa mañana hacía buen tiempo] + [Contrast: pero] + [Sudden Preterite: de repente empezó a llover]"
+  },
+  {
+    "spanish": "Cuando mis padres se casaron ellos tenían veintiséis años",
+    "english": "When my parents got married they were twenty-six years old",
+    "distractors": ["casaban", "tuvieron", "el"],
+    "hint": "Completed milestone verb paired with imperfect verb for past age.",
+    "syntaxBreakdown": "[Preterite Event: Cuando mis padres se casaron] + [Background Age (Imperfect): ellos tenían veintiséis años]"
+  },
+  {
+    "spanish": "Eran las diez de la mañana cuando comenzó la graduación",
+    "english": "It was ten in the morning when the graduation began",
+    "distractors": ["Fueron", "comenzaba", "el"],
+    "hint": "Imperfect time expression paired with preterite starting event.",
+    "syntaxBreakdown": "[Past Time (Imperfect): Eran las diez de la mañana] + [Trigger: cuando] + [Preterite Event: comenzó la graduación]"
+  },
+  {
+    "spanish": "Mi tío la salvó y la levantó antes de tocar el piso",
+    "english": "My uncle caught her and lifted her up before touching the floor",
+    "distractors": ["salvaba", "levantaba", "las"],
+    "hint": "Sequential completed preterite actions with direct object pronoun before each verb.",
+    "syntaxBreakdown": "[Subject: Mi tío] + [Preterite 1: la salvó] + [Conjunction: y] + [Preterite 2: la levantó] + [Time: antes de tocar el piso]"
+  },
+  {
+    "spanish": "El año pasado nosotros celebramos la graduación de mi hermana",
+    "english": "Last year we celebrated my sister's graduation",
+    "distractors": ["celebrábamos", "los", "su"],
+    "hint": "Specific completed past time marker with first-person plural preterite.",
+    "syntaxBreakdown": "[Time Marker: El año pasado] + [Subject: nosotros] + [Preterite: celebramos] + [Direct Object: la graduación de mi hermana]"
+  },
+  {
+    "spanish": "De pronto los melones se cayeron al suelo en la tienda",
+    "english": "All of a sudden the melons fell to the floor in the store",
+    "distractors": ["caían", "el", "las"],
+    "hint": "Sudden interrupting event using reflexive preterite with spelling change.",
+    "syntaxBreakdown": "[Sudden Cue: De pronto] + [Subject: los melones] + [Reflexive Preterite: se cayeron] + [Location: al suelo en la tienda]"
+  },
+  {
+    "spanish": "El novio se estaba poniendo celoso hasta que yo le expliqué",
+    "english": "The groom was getting jealous until I explained to him",
+    "distractors": ["estuvo", "explicaba", "la"],
+    "hint": "Imperfect progressive state interrupted by a completed first-person explanation.",
+    "syntaxBreakdown": "[Ongoing State: El novio se estaba poniendo celoso] + [Limit: hasta que] + [Preterite: yo le expliqué]"
+  },
+  {
+    "spanish": "Todos mirábamos los fuegos artificiales en la plaza esa noche",
+    "english": "Everyone was watching the fireworks in the plaza that night",
+    "distractors": ["miramos", "el", "las"],
+    "hint": "Ongoing background scene in first-person plural imperfect.",
+    "syntaxBreakdown": "[Subject: Todos] + [Imperfect: mirábamos] + [Direct Object: los fuegos artificiales] + [Location: en la plaza] + [Time: esa noche]"
+  },
+  {
+    "spanish": "Los novios se besaron después del brindis en el festejo",
+    "english": "The bride and groom kissed after the toast at the celebration",
+    "distractors": ["besaban", "la", "las"],
+    "hint": "Reciprocal preterite action following a prepositional time phrase.",
+    "syntaxBreakdown": "[Subject: Los novios] + [Reciprocal Preterite: se besaron] + [Time: después del brindis] + [Location: en el festejo]"
+  },
+  {
+    "spanish": "Cuando llegué a la casa inmediatamente me fijé en las velas",
+    "english": "When I arrived at the house I immediately noticed the candles",
+    "distractors": ["llegaba", "fijaba", "los"],
+    "hint": "Two consecutive first-person preterite actions with -gar spelling change.",
+    "syntaxBreakdown": "[Preterite 1: Cuando llegué a la casa] + [Adverb: inmediatamente] + [Preterite 2: me fijé en las velas]"
+  },
+  {
+    "spanish": "Mis padres me hicieron una fiesta sorpresa cuando cumplí quince años",
+    "english": "My parents threw me a surprise party when I turned fifteen",
+    "distractors": ["hacían", "cumplía", "un"],
+    "hint": "Indirect object pronoun with irregular preterite and completed birthday milestone.",
+    "syntaxBreakdown": "[Subject: Mis padres] + [IOP + Preterite: me hicieron] + [Direct Object: una fiesta sorpresa] + [Time: cuando cumplí quince años]"
+  },
+  {
+    "spanish": "Mientras Rebeca se vestía de blanco los invitados llegaban",
+    "english": "While Rebeca was getting dressed in white the guests were arriving",
+    "distractors": ["vistió", "llegaron", "el"],
+    "hint": "Simultaneous ongoing actions in the imperfect tense.",
+    "syntaxBreakdown": "[Imperfect 1: Mientras Rebeca se vestía de blanco] + [Imperfect 2: los invitados llegaban]"
+  },
+  {
+    "spanish": "Los invitados comían bocadillos deliciosos mientras escuchaban música alegre",
+    "english": "The guests were eating delicious appetizers while listening to cheerful music",
+    "distractors": ["comieron", "escucharon", "unos"],
+    "hint": "Two simultaneous ongoing background actions joined by 'mientras' take the imperfect.",
+    "syntaxBreakdown": "[Subject: Los invitados] + [Imperfect 1: comían bocadillos deliciosos] + [Conjunction: mientras] + [Imperfect 2: escuchaban música alegre]"
+  },
+  {
+    "spanish": "Yo envié cada invitación elegante antes de la fiesta sorpresa",
+    "english": "I sent every elegant invitation before the surprise party",
+    "distractors": ["enviaba", "elegantes", "el"],
+    "hint": "Completed past action in 1st person singular preterite with a feminine singular noun.",
+    "syntaxBreakdown": "[Subject: Yo] + [Preterite: envié] + [Direct Object: cada invitación elegante] + [Time: antes de la fiesta sorpresa]"
+  },
+  {
+    "spanish": "Toda la familia celebró el bautizo en la iglesia del pueblo",
+    "english": "The whole family celebrated the baptism at the town church",
+    "distractors": ["celebraba", "celebraron", "un"],
+    "hint": "Collective singular subject 'toda la familia' takes 3rd person singular preterite for a completed event.",
+    "syntaxBreakdown": "[Subject: Toda la familia] + [Preterite: celebró] + [Direct Object: el bautizo] + [Location: en la iglesia del pueblo]"
+  },
+  {
+    "spanish": "Nos divertimos muchísimo bailando salsa durante el aniversario de oro",
+    "english": "We had a great time dancing salsa during the golden anniversary",
+    "distractors": ["divertíamos", "se", "un"],
+    "hint": "Reflexive -ir verb in 1st person plural preterite shares the same form as present; context specifies the completed event.",
+    "syntaxBreakdown": "[Reflexive Preterite: Nos divertimos muchísimo] + [Gerund Phrase: bailando salsa] + [Time: durante el aniversario de oro]"
+  },
+  {
+    "spanish": "De repente el pastel se cayó al suelo y todos gritaron",
+    "english": "Suddenly the cake fell to the floor and everyone shouted",
+    "distractors": ["caía", "gritaban", "un"],
+    "hint": "Sudden trigger 'de repente' pairs with preterite events; caerse uses an intervocalic 'y' in 3rd person.",
+    "syntaxBreakdown": "[Trigger: De repente] + [Subject: el pastel] + [Reflexive Preterite: se cayó al suelo] + [Conjunction: y] + [Preterite: todos gritaron]"
+  },
+  {
+    "spanish": "La quinceañera giró lentamente mientras sus amigos aplaudían con entusiasmo",
+    "english": "The quinceañera twirled slowly while her friends were applauding enthusiastically",
+    "distractors": ["giraba", "aplaudieron", "su"],
+    "hint": "Completed single spin in the preterite contrasted with ongoing applause in the imperfect.",
+    "syntaxBreakdown": "[Subject: La quinceañera] + [Preterite: giró lentamente] + [Conjunction: mientras] + [Imperfect: sus amigos aplaudían con entusiasmo]"
+  },
+  {
+    "spanish": "El teléfono sonó de pronto cuando estábamos cortando el pastel",
+    "english": "The phone rang all of a sudden when we were cutting the cake",
+    "distractors": ["sonaba", "estuvimos", "una"],
+    "hint": "Interrupting event uses the preterite; ongoing background progress uses the imperfect.",
+    "syntaxBreakdown": "[Subject: El teléfono] + [Interrupting Preterite: sonó de pronto] + [Background: cuando estábamos cortando el pastel]"
+  },
+  {
+    "spanish": "El testigo vio al ladrón corriendo cerca del salón de fiestas",
+    "english": "The witness saw the thief running near the banquet hall",
+    "distractors": ["veía", "la", "lejos"],
+    "hint": "Completed observation uses the irregular 3rd person preterite of ver; specific person takes personal 'a' (al).",
+    "syntaxBreakdown": "[Subject: El testigo] + [Preterite: vio] + [Personal 'a' + Object: al ladrón] + [Participle + Location: corriendo cerca del salón de fiestas]"
+  },
+  {
+    "spanish": "Primero brindamos con refrescos fríos y luego abrimos los regalos",
+    "english": "First we toasted with cold sodas and then we opened the gifts",
+    "distractors": ["brindábamos", "abríamos", "unas"],
+    "hint": "Sequential markers 'primero' and 'luego' narrate completed steps in the preterite.",
+    "syntaxBreakdown": "[Sequence 1: Primero] + [Preterite 1: brindamos con refrescos fríos] + [Sequence 2: y luego] + [Preterite 2: abrimos los regalos]"
+  },
+  {
+    "spanish": "Mi tío salvó la piñata antes de que cayera al agua",
+    "english": "My uncle saved the piñata before it fell into the water",
+    "distractors": ["salvaba", "el", "sobre"],
+    "hint": "Completed rescue in 3rd person singular preterite.",
+    "syntaxBreakdown": "[Subject: Mi tío] + [Preterite: salvó] + [Direct Object: la piñata] + [Time Clause: antes de que cayera al agua]"
+  },
+  {
+    "spanish": "Los músicos levantaron sus instrumentos y tocaron nuestra canción favorita",
+    "english": "The musicians lifted their instruments and played our favorite song",
+    "distractors": ["levantaban", "tocaban", "nuestro"],
+    "hint": "Two consecutive completed actions in 3rd person plural preterite.",
+    "syntaxBreakdown": "[Subject: Los músicos] + [Preterite 1: levantaron sus instrumentos] + [Conjunction: y] + [Preterite 2: tocaron nuestra canción favorita]"
+  },
+  {
+    "spanish": "El novio se puso celoso cuando vio al otro invitado bailar",
+    "english": "The groom became jealous when he saw the other guest dance",
+    "distractors": ["ponía", "veía", "otra"],
+    "hint": "Sudden emotional shift uses the reflexive preterite of ponerse (irregular stem).",
+    "syntaxBreakdown": "[Subject: El novio] + [Reflexive Preterite: se puso celoso] + [Trigger: cuando vio al otro invitado bailar]"
+  },
+  {
+    "spanish": "Celebramos el día de tu santo con una cena familiar",
+    "english": "We celebrated your saint's day with a family dinner",
+    "distractors": ["celebrábamos", "un", "familiares"],
+    "hint": "Completed 1st person plural preterite action for a special personal celebration.",
+    "syntaxBreakdown": "[Preterite: Celebramos] + [Direct Object: el día de tu santo] + [Manner: con una cena familiar]"
+  },
+  {
+    "spanish": "Los novios se besaron delante de la iglesia al terminar la ceremonia",
+    "english": "The bride and groom kissed in front of the church at the end of the ceremony",
+    "distractors": ["besaban", "el", "empezar"],
+    "hint": "Reciprocal completed action in the preterite with a feminine singular location.",
+    "syntaxBreakdown": "[Subject: Los novios] + [Reciprocal Preterite: se besaron] + [Location: delante de la iglesia] + [Time: al terminar la ceremonia]"
+  },
+  {
+    "spanish": "Elena y Marcos se casaron en junio porque hacía muy buen tiempo",
+    "english": "Elena and Marcos got married in June because the weather was very nice",
+    "distractors": ["casaban", "hizo", "mal"],
+    "hint": "Main wedding event uses preterite; background weather description uses imperfect.",
+    "syntaxBreakdown": "[Subject: Elena y Marcos] + [Reflexive Preterite: se casaron en junio] + [Reason/Background: porque hacía muy buen tiempo]"
+  },
+  {
+    "spanish": "Eran las diez de la noche cuando empezaron los fuegos artificiales",
+    "english": "It was ten o'clock at night when the fireworks started",
+    "distractors": ["Fueron", "empezaban", "el"],
+    "hint": "Telling time in the past always uses the imperfect; the sudden start of fireworks uses preterite.",
+    "syntaxBreakdown": "[Time Background: Eran las diez de la noche] + [Interrupting Event: cuando empezaron los fuegos artificiales]"
+  },
+  {
+    "spanish": "Al mismo tiempo que yo decoraba la mesa tú preparabas los refrescos",
+    "english": "At the same time that I was decorating the table you were preparing the sodas",
+    "distractors": ["decoré", "preparaste", "las"],
+    "hint": "Simultaneous parallel tasks in the past use imperfect verbs in both clauses.",
+    "syntaxBreakdown": "[Time Marker: Al mismo tiempo que] + [Imperfect 1: yo decoraba la mesa] + [Imperfect 2: tú preparabas los refrescos]"
+  },
+  {
+    "spanish": "La ladrona escapó rápidamente entonces la policía llegó al salón",
+    "english": "The thief escaped quickly so the police arrived at the hall",
+    "distractors": ["escapaba", "llegaba", "el"],
+    "hint": "Sequential cause-and-effect actions in the preterite linked by 'entonces'.",
+    "syntaxBreakdown": "[Subject: La ladrona] + [Preterite 1: escapó rápidamente] + [Connector: entonces] + [Preterite 2: la policía llegó al salón]"
+  },
+  {
+    "spanish": "Yo tenía dieciocho años cuando asistí a la boda de mi prima",
+    "english": "I was eighteen years old when I attended my cousin's wedding",
+    "distractors": ["tuve", "asistía", "el"],
+    "hint": "Age in the past uses the imperfect; attending a specific event uses the preterite.",
+    "syntaxBreakdown": "[Age Background: Yo tenía dieciocho años] + [Specific Event: cuando asistí a la boda de mi prima]"
+  },
+  {
+    "spanish": "De pronto alguien apagó las luces y gritó sorpresa",
+    "english": "All of a sudden someone turned off the lights and shouted surprise",
+    "distractors": ["apagaba", "gritaba", "nadie"],
+    "hint": "Indefinite subject 'alguien' with two sudden preterite actions.",
+    "syntaxBreakdown": "[Trigger: De pronto] + [Subject: alguien] + [Preterite 1: apagó las luces] + [Conjunction: y] + [Preterite 2: gritó sorpresa]"
+  },
+  {
+    "spanish": "Nosotros siempre nos divertíamos mucho en los cumpleaños de la abuela",
+    "english": "We always used to have a lot of fun at grandma's birthdays",
+    "distractors": ["divertimos", "nunca", "las"],
+    "hint": "Habitual cue 'siempre' triggers the 1st person plural imperfect of the reflexive verb.",
+    "syntaxBreakdown": "[Subject: Nosotros] + [Habitual Adverb: siempre] + [Imperfect Reflexive: nos divertíamos mucho] + [Location: en los cumpleaños de la abuela]"
+  },
+  {
+    "spanish": "Primero recogí todos los globos rotos y luego limpié la mesa",
+    "english": "First I picked up all the broken balloons and then I cleaned the table",
+    "distractors": ["recogía", "limpiaba", "el"],
+    "hint": "Use 1st person singular preterite for sequential cleanup steps.",
+    "syntaxBreakdown": "[Sequence 1: Primero recogí todos los globos rotos] + [Sequence 2: y luego limpié la mesa]"
+  },
+  {
+    "spanish": "Mientras la banda tocaba música moderna los niños rompían la piñata",
+    "english": "While the band was playing modern music the children were breaking the piñata",
+    "distractors": ["tocó", "rompieron", "moderno"],
+    "hint": "Simultaneous ongoing party scenes joined by 'mientras' use imperfect in both clauses.",
+    "syntaxBreakdown": "[Background 1: Mientras la banda tocaba música moderna] + [Background 2: los niños rompían la piñata]"
+  },
+  {
+    "spanish": "Los abuelos celebraron su aniversario de oro con toda la familia",
+    "english": "The grandparents celebrated their golden anniversary with the whole family",
+    "distractors": ["celebraban", "todo", "el"],
+    "hint": "Completed milestone celebration in 3rd person plural preterite.",
+    "syntaxBreakdown": "[Subject: Los abuelos] + [Preterite: celebraron] + [Direct Object: su aniversario de oro] + [Accompaniment: con toda la familia]"
+  }
+],
+  7: [
+  {
+    "spanish": "Nuestros antepasados nos dejaron una herencia cultural muy rica",
+    "english": "Our ancestors left us a very rich cultural heritage",
+    "distractors": ["dejaban", "un", "rico"],
+    "hint": "Plural subject with indirect object pronoun and completed preterite verb.",
+    "syntaxBreakdown": "[Subject: Nuestros antepasados] + [IOP + Preterite: nos dejaron] + [Direct Object: una herencia cultural muy rica]"
+  },
+  {
+    "spanish": "En el Año Nuevo nosotros comimos las doce uvas a medianoche",
+    "english": "On New Year's we ate the twelve grapes at midnight",
+    "distractors": ["comíamos", "los", "una"],
+    "hint": "Specific holiday event with first-person plural preterite verb.",
+    "syntaxBreakdown": "[Time: En el Año Nuevo] + [Subject: nosotros] + [Preterite: comimos] + [Direct Object: las doce uvas] + [Time: a medianoche]"
+  },
+  {
+    "spanish": "La gente se disfraza para celebrar la Noche de las Brujas",
+    "english": "People wear costumes to celebrate Halloween",
+    "distractors": ["disfrazó", "el", "los"],
+    "hint": "Singular collective noun with reflexive present-tense verb and purpose infinitive.",
+    "syntaxBreakdown": "[Subject: La gente] + [Reflexive Verb: se disfraza] + [Purpose: para celebrar la Noche de las Brujas]"
+  },
+  {
+    "spanish": "El pueblo conmemora sus tradiciones con un desfile en la calle",
+    "english": "The town commemorates its traditions with a parade in the street",
+    "distractors": ["conmemoran", "una", "los"],
+    "hint": "Third-person singular verb with possessive adjective and prepositional phrases.",
+    "syntaxBreakdown": "[Subject: El pueblo] + [Verb: conmemora] + [Direct Object: sus tradiciones] + [Instrument: con un desfile] + [Location: en la calle]"
+  },
+  {
+    "spanish": "Nosotros heredamos estas costumbres y creencias de nuestros abuelos",
+    "english": "We inherited these customs and beliefs from our grandparents",
+    "distractors": ["heredábamos", "estos", "el"],
+    "hint": "First-person plural verb with feminine plural demonstrative adjective.",
+    "syntaxBreakdown": "[Subject: Nosotros] + [Verb: heredamos] + [Direct Object: estas costumbres y creencias] + [Source: de nuestros abuelos]"
+  },
+  {
+    "spanish": "El Día de los Muertos recuerda a las personas que ya fallecieron",
+    "english": "Day of the Dead remembers the people who have already passed away",
+    "distractors": ["recuerdan", "uno", "la"],
+    "hint": "Holiday subject with stem-changing verb and personal prepositional phrase.",
+    "syntaxBreakdown": "[Subject: El Día de los Muertos] + [Verb: recuerda] + [Personal Object: a las personas que ya fallecieron]"
+  },
+  {
+    "spanish": "El abuelo se sintió mareado en su fiesta de cumpleaños",
+    "english": "Grandfather got dizzy at his birthday party",
+    "distractors": ["sentía", "mareada", "la"],
+    "hint": "Onset of a physical condition uses reflexive preterite with stem change.",
+    "syntaxBreakdown": "[Subject: El abuelo] + [Reflexive Preterite: se sintió] + [Condition: mareado] + [Location: en su fiesta de cumpleaños]"
+  },
+  {
+    "spanish": "Mamá estuvo enojada cuando le dimos una fiesta sorpresa",
+    "english": "Mom got angry when we gave her a surprise party",
+    "distractors": ["estaba", "dábamos", "enojado"],
+    "hint": "Preterite of estar expresses the onset of an emotion triggered by an event.",
+    "syntaxBreakdown": "[Subject: Mamá] + [Preterite Onset: estuvo enojada] + [Time Clause: cuando le dimos una fiesta sorpresa]"
+  },
+  {
+    "spanish": "Ella se puso nerviosa antes de invitar al chico a bailar",
+    "english": "She got nervous before inviting the boy to dance",
+    "distractors": ["ponía", "nervioso", "el"],
+    "hint": "One-time emotional shift expressed with irregular reflexive preterite.",
+    "syntaxBreakdown": "[Subject: Ella] + [Reflexive Preterite: se puso] + [Adjective: nerviosa] + [Time: antes de invitar al chico a bailar]"
+  },
+  {
+    "spanish": "Mi amigo se ponía emocionado cada Día de San Patricio",
+    "english": "My friend would get excited every St. Patrick's Day",
+    "distractors": ["puso", "emocionada", "todos"],
+    "hint": "Repeated annual emotional reaction requires the imperfect tense.",
+    "syntaxBreakdown": "[Subject: Mi amigo] + [Reflexive Imperfect: se ponía] + [Adjective: emocionado] + [Frequency: cada Día de San Patricio]"
+  },
+  {
+    "spanish": "Él siempre se aburría en las fiestas sin música ni baile",
+    "english": "He was always bored at parties without music or dancing",
+    "distractors": ["aburrió", "el", "o"],
+    "hint": "Habitual past emotional state paired with negative conjunction.",
+    "syntaxBreakdown": "[Subject: Él] + [Frequency: siempre] + [Reflexive Imperfect: se aburría] + [Location: en las fiestas sin música ni baile]"
+  },
+  {
+    "spanish": "Cuando vimos la cena de Navidad de pronto tuvimos mucha hambre",
+    "english": "When we saw the Christmas dinner suddenly we got very hungry",
+    "distractors": ["veíamos", "teníamos", "mucho"],
+    "hint": "Sudden onset of hunger uses irregular preterite of tener with feminine noun.",
+    "syntaxBreakdown": "[Time Clause: Cuando vimos la cena de Navidad] + [Cue: de pronto] + [Preterite Condition: tuvimos mucha hambre]"
+  },
+  {
+    "spanish": "Teníamos calor porque vivíamos en Centroamérica durante la Navidad",
+    "english": "We were hot because we were living in Central America during Christmas",
+    "distractors": ["Tuvimos", "vivimos", "el"],
+    "hint": "Ongoing physical condition and background residence both use the imperfect.",
+    "syntaxBreakdown": "[Imperfect State: Teníamos calor] + [Reason: porque] + [Imperfect Background: vivíamos en Centroamérica durante la Navidad]"
+  },
+  {
+    "spanish": "Yo ya conocía a muchas personas pero conocí a una empleada nueva",
+    "english": "I already knew many people but I met a new employee",
+    "distractors": ["conozco", "conoció", "un"],
+    "hint": "Imperfect expresses prior acquaintance while preterite expresses meeting for the first time.",
+    "syntaxBreakdown": "[Imperfect Acquaintance: Yo ya conocía a muchas personas] + [Contrast: pero] + [Preterite First Meeting: conocí a una empleada nueva]"
+  },
+  {
+    "spanish": "Yo no lo sabía antes pero lo supe ayer por la noche",
+    "english": "I did not know it before but I found out last night",
+    "distractors": ["sé", "supo", "las"],
+    "hint": "Imperfect expresses prior knowledge while preterite expresses discovering a fact.",
+    "syntaxBreakdown": "[Imperfect Knowledge: Yo no lo sabía antes] + [Contrast: pero] + [Preterite Discovery: lo supe ayer por la noche]"
+  },
+  {
+    "spanish": "No había luces en la calle y por eso hubo un accidente",
+    "english": "There were no lights on the street and that is why there was an accident",
+    "distractors": ["hay", "habrá", "una"],
+    "hint": "Background existence uses imperfect haber while the resulting incident uses preterite.",
+    "syntaxBreakdown": "[Background: No había luces en la calle] + [Result: y por eso] + [Incident: hubo un accidente]"
+  },
+  {
+    "spanish": "La niña quería asistir a la fiesta pero no quiso bailar",
+    "english": "The girl wanted to attend the party but refused to dance",
+    "distractors": ["quiere", "querrá", "el"],
+    "hint": "Imperfect expresses ongoing desire while negative preterite expresses refusal.",
+    "syntaxBreakdown": "[Imperfect Desire: La niña quería asistir a la fiesta] + [Contrast: pero] + [Preterite Refusal: no quiso bailar]"
+  },
+  {
+    "spanish": "Después de practicar mucho ella por fin pudo bailar toda la noche",
+    "english": "After practicing a lot she finally managed to dance all night",
+    "distractors": ["podía", "puede", "todo"],
+    "hint": "Accomplishing an action after effort uses irregular preterite of poder.",
+    "syntaxBreakdown": "[Preparation: Después de practicar mucho] + [Subject: ella] + [Cue: por fin] + [Preterite Accomplishment: pudo bailar toda la noche]"
+  },
+  {
+    "spanish": "Hacía frío durante los inviernos cuando yo era joven",
+    "english": "It used to be cold during the winters when I was young",
+    "distractors": ["Hizo", "fui", "el"],
+    "hint": "Habitual past weather and childhood age both take the imperfect.",
+    "syntaxBreakdown": "[Imperfect Weather: Hacía frío durante los inviernos] + [Time Clause: cuando yo era joven]"
+  },
+  {
+    "spanish": "El verano pasado hizo tanto calor en el desfile de Independencia",
+    "english": "Last summer it was so hot at the Independence parade",
+    "distractors": ["hacía", "tanta", "la"],
+    "hint": "Weather during a specific bounded past event uses preterite.",
+    "syntaxBreakdown": "[Specific Time: El verano pasado] + [Preterite Weather: hizo tanto calor] + [Location: en el desfile de Independencia]"
+  },
+  {
+    "spanish": "Las artesanías y el folclor reflejan la identidad de nuestro pueblo",
+    "english": "Handicrafts and folklore reflect the identity of our people",
+    "distractors": ["refleja", "nuestra", "los"],
+    "hint": "Compound plural subject with present-tense verb and possessive.",
+    "syntaxBreakdown": "[Compound Subject: Las artesanías y el folclor] + [Verb: reflejan] + [Direct Object: la identidad de nuestro pueblo]"
+  },
+  {
+    "spanish": "Siempre que iba al desfile sentía frío porque olvidaba mi suéter",
+    "english": "Whenever I went to the parade I felt cold because I forgot my sweater",
+    "distractors": ["sintió", "olvidé", "fui"],
+    "hint": "Repeated past habit chain using three imperfect verbs.",
+    "syntaxBreakdown": "[Habitual Time: Siempre que iba al desfile] + [Imperfect Feeling: sentía frío] + [Reason: porque olvidaba mi suéter]"
+  },
+  {
+    "spanish": "Mis padres se sorprendieron cuando escucharon la música del carnaval",
+    "english": "My parents were surprised when they heard the carnival music",
+    "distractors": ["sorprendían", "escuchaban", "las"],
+    "hint": "Sudden emotional reaction triggered by a completed sensory event.",
+    "syntaxBreakdown": "[Subject: Mis padres] + [Reflexive Preterite: se sorprendieron] + [Trigger: cuando escucharon la música del carnaval]"
+  },
+  {
+    "spanish": "La familia festejó la Pascua con mucha alegría y comida tradicional",
+    "english": "The family celebrated Easter with much joy and traditional food",
+    "distractors": ["festejaba", "mucho", "el"],
+    "hint": "Singular collective subject with completed preterite verb and feminine nouns.",
+    "syntaxBreakdown": "[Subject: La familia] + [Preterite: festejó] + [Direct Object: la Pascua] + [Manner: con mucha alegría y comida tradicional]"
+  },
+  {
+    "spanish": "La cocina mexicana refleja la identidad y los valores del pueblo",
+    "english": "Mexican cuisine reflects the identity and values of the people",
+    "distractors": ["el", "reflejó", "pueblos"],
+    "hint": "Present-tense cultural statement with feminine singular 'cocina' and plural 'valores'.",
+    "syntaxBreakdown": "[Subject: La cocina mexicana] + [Verb: refleja] + [Direct Object: la identidad y los valores del pueblo]"
+  },
+  {
+    "spanish": "El Día de Independencia es un día feriado lleno de nacionalismo",
+    "english": "Independence Day is a holiday full of nationalism",
+    "distractors": ["una", "estuvo", "llena"],
+    "hint": "Use 'ser' for defining an official holiday and masculine singular agreement.",
+    "syntaxBreakdown": "[Subject: El Día de Independencia] + [Verb: es] + [Predicate: un día feriado lleno de nacionalismo]"
+  },
+  {
+    "spanish": "Mi abuela siempre recordaba las viejas leyendas del folclor local",
+    "english": "My grandmother always used to remember the old legends of local folklore",
+    "distractors": ["recordó", "viejos", "la"],
+    "hint": "Habitual cue 'siempre' triggers the imperfect tense of recordar.",
+    "syntaxBreakdown": "[Subject: Mi abuela] + [Habitual Adverb: siempre] + [Imperfect: recordaba] + [Direct Object: las viejas leyendas del folclor local]"
+  },
+  {
+    "spanish": "Durante el Janucá encendimos las velas y celebramos una práctica antigua",
+    "english": "During Hanukkah we lit the candles and celebrated an ancient practice",
+    "distractors": ["encendíamos", "celebrábamos", "antiguo"],
+    "hint": "Completed holiday actions in 1st person plural preterite.",
+    "syntaxBreakdown": "[Time: Durante el Janucá] + [Preterite 1: encendimos las velas] + [Conjunction: y] + [Preterite 2: celebramos una práctica antigua]"
+  },
+  {
+    "spanish": "El valioso legado de nuestros abuelos fortalece las relaciones familiares",
+    "english": "The valuable legacy of our grandparents strengthens family relationships",
+    "distractors": ["la", "fortaleció", "valiosa"],
+    "hint": "Masculine singular noun 'legado' pairs with 'valioso' and singular verb.",
+    "syntaxBreakdown": "[Subject: El valioso legado de nuestros abuelos] + [Verb: fortalece] + [Direct Object: las relaciones familiares]"
+  },
+  {
+    "spanish": "Muchos turistas compraron artesanías bonitas durante el carnaval de verano",
+    "english": "Many tourists bought pretty handicrafts during the summer carnival",
+    "distractors": ["compraban", "bonitos", "la"],
+    "hint": "Completed purchase in 3rd person plural preterite with feminine plural adjective.",
+    "syntaxBreakdown": "[Subject: Muchos turistas] + [Preterite: compraron] + [Direct Object: artesanías bonitas] + [Time: durante el carnaval de verano]"
+  },
+  {
+    "spanish": "Por hábito nosotros siempre nos disfrazábamos para el desfile anual",
+    "english": "Out of habit we always used to dress up for the annual parade",
+    "distractors": ["disfrazamos", "se", "la"],
+    "hint": "Habitual past routine uses 1st person plural imperfect with the reflexive pronoun.",
+    "syntaxBreakdown": "[Manner: Por hábito] + [Subject: nosotros] + [Adverb: siempre] + [Imperfect Reflexive: nos disfrazábamos] + [Purpose: para el desfile anual]"
+  },
+  {
+    "spanish": "El niño se aburrió mucho durante el discurso tan largo",
+    "english": "The boy became very bored during the very long speech",
+    "distractors": ["aburrían", "aburrida", "la"],
+    "hint": "Onset of boredom during a bounded event uses the 3rd person singular reflexive preterite.",
+    "syntaxBreakdown": "[Subject: El niño] + [Reflexive Preterite: se aburrió mucho] + [Time: durante el discurso tan largo]"
+  },
+  {
+    "spanish": "Mis hermanas se alegraron muchísimo cuando vieron las doce uvas",
+    "english": "My sisters became very happy when they saw the twelve grapes",
+    "distractors": ["alegraban", "veían", "los"],
+    "hint": "Sudden emotional joy at seeing something uses the preterite in both clauses.",
+    "syntaxBreakdown": "[Subject: Mis hermanas] + [Reflexive Preterite: se alegraron muchísimo] + [Trigger: cuando vieron las doce uvas]"
+  },
+  {
+    "spanish": "El director se enojó bastante porque nadie llegó a tiempo",
+    "english": "The director became quite angry because nobody arrived on time",
+    "distractors": ["enojaba", "alguien", "llegaba"],
+    "hint": "Onset of anger in the past uses reflexive preterite; double negative uses 'nadie'.",
+    "syntaxBreakdown": "[Subject: El director] + [Reflexive Preterite: se enojó bastante] + [Reason: porque nadie llegó a tiempo]"
+  },
+  {
+    "spanish": "Yo me frustré un poco cuando olvidé las palabras del poema",
+    "english": "I got a little frustrated when I forgot the words of the poem",
+    "distractors": ["frustraba", "olvidaba", "los"],
+    "hint": "Onset of frustration in 1st person singular reflexive preterite.",
+    "syntaxBreakdown": "[Subject: Yo] + [Reflexive Preterite: me frustré un poco] + [Trigger: cuando olvidé las palabras del poema]"
+  },
+  {
+    "spanish": "El gato se asustó de repente cuando escuchó el ruido fuerte",
+    "english": "The cat got scared suddenly when it heard the loud noise",
+    "distractors": ["asustaba", "escuchaba", "la"],
+    "hint": "Sudden fright triggered by 'de repente' requires the preterite.",
+    "syntaxBreakdown": "[Subject: El gato] + [Reflexive Preterite: se asustó de repente] + [Trigger: cuando escuchó el ruido fuerte]"
+  },
+  {
+    "spanish": "La estudiante estaba cohibida al principio pero después se sintió tranquila",
+    "english": "The student was shy at first but afterwards she felt calm",
+    "distractors": ["cohibido", "sentía", "tranquilo"],
+    "hint": "Background emotional state uses imperfect 'estaba'; shift to feeling calm uses sandal preterite.",
+    "syntaxBreakdown": "[Background: La estudiante estaba cohibida al principio] + [Contrast: pero después] + [Shift: se sintió tranquila]"
+  },
+  {
+    "spanish": "Después de caminar tanto nosotros tuvimos mucha sed y mucho calor",
+    "english": "After walking so much we got very thirsty and very hot",
+    "distractors": ["teníamos", "tuviste", "hambre"],
+    "hint": "Onset of physical states uses irregular preterite of tener with 'mucha/mucho'.",
+    "syntaxBreakdown": "[Time: Después de caminar tanto] + [Subject: nosotros] + [Preterite: tuvimos mucha sed y mucho calor]"
+  },
+  {
+    "spanish": "Los niños tenían mucho sueño pero querían esperar hasta la medianoche",
+    "english": "The children were very sleepy but they wanted to wait until midnight",
+    "distractors": ["tuvieron", "quisieron", "el"],
+    "hint": "Ongoing physical tiredness and ongoing desire in the background use the imperfect.",
+    "syntaxBreakdown": "[Background 1: Los niños tenían mucho sueño] + [Contrast: pero] + [Background 2: querían esperar hasta la medianoche]"
+  },
+  {
+    "spanish": "Tú tuviste mucha suerte porque hacía muy buen tiempo ayer",
+    "english": "You were very lucky because the weather was very nice yesterday",
+    "distractors": ["tenías", "hizo", "mal"],
+    "hint": "Specific stroke of luck uses irregular preterite of tener; background weather uses imperfect.",
+    "syntaxBreakdown": "[Subject: Tú] + [Preterite: tuviste mucha suerte] + [Background Weather: porque hacía muy buen tiempo ayer]"
+  },
+  {
+    "spanish": "El niño tuvo miedo cuando vio el disfraz oscuro en la esquina",
+    "english": "The boy got scared when he saw the dark costume in the corner",
+    "distractors": ["tenía", "veía", "oscura"],
+    "hint": "Onset of fear triggered by a sudden sight uses the preterite of tener.",
+    "syntaxBreakdown": "[Subject: El niño] + [Preterite: tuvo miedo] + [Trigger: cuando vio el disfraz oscuro en la esquina]"
+  },
+  {
+    "spanish": "Ayer por la noche supe la verdad sobre esa leyenda antigua",
+    "english": "Last night I found out the truth about that ancient legend",
+    "distractors": ["sabía", "supo", "antiguo"],
+    "hint": "In the preterite, 'saber' means 'found out' or 'discovered'; irregular u-stem in 1st person.",
+    "syntaxBreakdown": "[Time: Ayer por la noche] + [Preterite: supe] + [Direct Object: la verdad sobre esa leyenda antigua]"
+  },
+  {
+    "spanish": "Yo conocía esa ciudad pero ayer conocí al alcalde por primera vez",
+    "english": "I was familiar with that city but yesterday I met the mayor for the first time",
+    "distractors": ["conozco", "conoció", "la"],
+    "hint": "Use imperfect for prior familiarity with a place, and preterite for meeting a person for the first time.",
+    "syntaxBreakdown": "[Imperfect: Yo conocía esa ciudad] + [Contrast: pero] + [Preterite: ayer conocí al alcalde por primera vez]"
+  },
+  {
+    "spanish": "Había mucha gente en la plaza cuando hubo un desfile espectacular",
+    "english": "There were many people in the plaza when a spectacular parade took place",
+    "distractors": ["hay", "hubieron", "mucho"],
+    "hint": "Background existence uses imperfect 'había'; an event taking place uses preterite 'hubo'.",
+    "syntaxBreakdown": "[Background: Había mucha gente en la plaza] + [Event: cuando hubo un desfile espectacular]"
+  },
+  {
+    "spanish": "Ellos intentaron abrir la puerta pero al final no pudieron entrar",
+    "english": "They tried to open the door but in the end they failed to get in",
+    "distractors": ["podían", "intentaban", "salir"],
+    "hint": "In the negative preterite, 'no poder' expresses failing to accomplish something after trying.",
+    "syntaxBreakdown": "[Preterite 1: Ellos intentaron abrir la puerta] + [Contrast: pero al final] + [Preterite 2: no pudieron entrar]"
+  },
+  {
+    "spanish": "Ella intentó convencer a su hermano pero él no quiso escuchar",
+    "english": "She tried to convince her brother but he refused to listen",
+    "distractors": ["quería", "intentaba", "hablar"],
+    "hint": "In the negative preterite, 'no querer' means 'refused' rather than 'didn't want'.",
+    "syntaxBreakdown": "[Preterite 1: Ella intentó convencer a su hermano] + [Contrast: pero] + [Refusal Preterite: él no quiso escuchar]"
+  },
+  {
+    "spanish": "Me puse nervioso al principio pero finalmente logré terminar la narración completa",
+    "english": "I got nervous at first but finally I managed to finish the complete narration",
+    "distractors": ["ponía", "nerviosa", "completo"],
+    "hint": "Sudden emotional shift uses reflexive preterite of ponerse; completed achievement uses preterite.",
+    "syntaxBreakdown": "[Shift: Me puse nervioso al principio] + [Contrast: pero finalmente] + [Achievement: logré terminar la narración completa]"
+  },
+  {
+    "spanish": "Nosotros conmemoramos nuestras tradiciones familiares con música y comida tradicional",
+    "english": "We commemorate our family traditions with music and traditional food",
+    "distractors": ["conmemoraron", "nuestro", "el"],
+    "hint": "Present-tense 1st person plural verb with feminine plural possessive and noun.",
+    "syntaxBreakdown": "[Subject: Nosotros] + [Verb: conmemoramos] + [Direct Object: nuestras tradiciones familiares] + [Manner: con música y comida tradicional]"
+  }
 ]
 };
 

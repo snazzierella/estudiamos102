@@ -15,6 +15,8 @@ export const CONTRAST_CODEX_TABS = [
   { id: 'preterite_spelling', labelEn: '✍️ Preterite Spelling (-car/-gar/-zar)', labelEs: '✍️ Ortografía Pretérito (-car/-gar/-zar)' },
   { id: 'devolver_volver', labelEn: '🔄 Devolver vs Volver', labelEs: '🔄 Devolver vs Volver' },
   { id: 'preterite_imperfect', labelEn: '⏳ Preterite vs Imperfect', labelEs: '⏳ Pretérito vs Imperfecto' },
+  { id: 'aspect_combinations', labelEn: '🎬 Past Aspect (Simultaneous vs. Interruption)', labelEs: '🎬 Aspecto Pasado (Simultaneidad vs. Interrupción)' },
+  { id: 'non_action_verbs', labelEn: '🎭 Non-Action & Emotion Verbs (Past)', labelEs: '🎭 Verbos sin Acción y Emociones (Pasado)' },
   { id: 'indefinite_negative', labelEn: '🚫 Indefinite & Negative Words', labelEs: '🚫 Palabras Indefinidas y Negativas' },
   { id: 'comparatives', labelEn: '⚖️ Comparatives (Tan/Tanto vs Más/Menos)', labelEs: '⚖️ Comparaciones (Tan/Tanto vs Más/Menos)' }
 ];
@@ -217,19 +219,56 @@ export const CONTRAST_TABS_CONTENT = {
   },
 
   preterite_imperfect: {
-    bannerEn: "PRETERITE narrates completed past actions, specific events, or interruptions. IMPERFECT describes ongoing background actions, habitual routines ('used to / was -ing'), weather, age, time, and emotional states.",
-    bannerEs: "El PRETÉRITO narra acciones completadas en un momento puntual. El IMPERFECTO describe acciones habituales ('used to do'), procesos en curso en el pasado ('was doing'), descripciones, hora, edad y estados emocionales.",
+    bannerEn: "PRETERITE (perfective aspect) narrates completed past actions, sequences ('primero... luego'), or sudden interruptions ('de repente'). IMPERFECT (progressive aspect) describes ongoing background actions, simultaneous events ('mientras'), habitual routines, weather, age, and time.",
+    bannerEs: "El PRETÉRITO (aspecto perfecto) narra acciones completadas, secuencias ('primero... luego') o interrupciones repentinas ('de repente'). El IMPERFECTO (aspecto progresivo) describe acciones en progreso, simultáneas ('mientras'), hábitos, clima, edad y hora.",
     headersEn: ["Tense / Aspect", "Usage / Trigger Phrases", "Key Example"],
     headersEs: ["Tiempo / Aspecto", "Uso / Frases Clave", "Ejemplo Clave"],
     rows: [
-      { ruleEn: "Preterite: Completed action at specific past time", ruleEs: "Pretérito: Acción completada en tiempo específico", prep: "ayer, anoche, una vez", ex: "Ayer vi una película de horror en el cine." },
-      { ruleEn: "Imperfect: Habitual, repeated or usual actions in past", ruleEs: "Imperfecto: Acciones habituales o repetidas", prep: "siempre, todos los días", ex: "Cuando era niña, siempre veía dibujos animados." },
-      { ruleEn: "Imperfect: Ongoing action in progress ('while / was -ing')", ruleEs: "Imperfecto: Acción en proceso ('mientras')", prep: "mientras", ex: "Yo chateaba por internet mientras mi hermano montaba en bicicleta." },
-      { ruleEn: "Imperfect: The 3 Irregulars (ser, ir, ver)", ruleEs: "Imperfecto: Los 3 Irregulares (ser, ir, ver)", prep: "era, iba, veía", ex: "Mi abuela era muy sabia y siempre iba a la biblioteca." },
-      { ruleEn: "Imperfect: Haber (ongoing existence in past)", ruleEs: "Imperfecto: Haber (existencia continua en pasado)", prep: "había (singular only)", ex: "En aquellos tiempos no había teléfonos inteligentes." }
+      { ruleEn: "Preterite: Completed action at specific past time", ruleEs: "Pretérito: Acción completada en tiempo específico", prep: "ayer, anoche, el año pasado", ex: "El año pasado celebramos su aniversario de oro." },
+      { ruleEn: "Preterite + Preterite: Sequential completed events", ruleEs: "Pretérito + Pretérito: Secuencia de eventos", prep: "primero, luego, entonces", ex: "Primero rompimos la piñata y luego comimos pastel." },
+      { ruleEn: "Imperfect: Habitual, repeated or usual actions in past", ruleEs: "Imperfecto: Acciones habituales o repetidas", prep: "siempre, todos los años", ex: "Cuando éramos jóvenes siempre nos divertíamos en las fiestas." },
+      { ruleEn: "Imperfect + Imperfect: Simultaneous ongoing actions", ruleEs: "Imperfecto + Imperfecto: Acciones simultáneas", prep: "mientras, y", ex: "La banda tocaba música y mis tíos se sentían nostálgicos." },
+      { ruleEn: "Imperfect + Preterite: Ongoing action interrupted", ruleEs: "Imperfecto + Pretérito: Acción en curso interrumpida", prep: "cuando, de repente, de pronto", ex: "Nuestra prima bailaba cuando su novio llegó a la fiesta." },
+      { ruleEn: "Imperfect: Time, Age, Weather & Background", ruleEs: "Imperfecto: Hora, Edad, Clima y Fondo", prep: "eran las..., tenía... años, hacía...", ex: "Eran las diez y hacía buen tiempo cuando comenzó." },
+      { ruleEn: "Imperfect: The 3 Irregulars (ser, ir, ver)", ruleEs: "Imperfecto: Los 3 Irregulares (ser, ir, ver)", prep: "era, iba, veía", ex: "La casa de mi niñez era azul con una puerta verde." }
     ],
-    tipEn: "💡 Golden Rule: If it's a specific completed event with a clear beginning and end, use PRETERITE. If it's a routine, description, or ongoing background, use IMPERFECT.",
-    tipEs: "💡 Regla de Oro: Evento puntual completado = PRETÉRITO. Rutina, hábito o descripción de fondo = IMPERFECTO."
+    tipEn: "💡 Golden Rule: Background / ongoing / simultaneous = IMPERFECT. Sequential / completed / interrupting = PRETERITE.",
+    tipEs: "💡 Regla de Oro: Fondo / en curso / simultáneo = IMPERFECTO. Secuencial / completado / interrupción = PRETÉRITO."
+  },
+
+  aspect_combinations: {
+    bannerEn: "Unidad 6 focuses on how Preterite (perfective aspect) and Imperfect (progressive/background aspect) combine inside the same narrative sentence.",
+    bannerEs: "La Unidad 6 se enfoca en cómo se combinan el Pretérito (aspecto perfectivo) y el Imperfecto (aspecto progresivo/de fondo) dentro de la misma narración.",
+    headersEn: ["Narrative Pattern", "Tense Formula", "Key Example"],
+    headersEs: ["Patrón Narrativo", "Fórmula Verbal", "Ejemplo Clave"],
+    rows: [
+      { ruleEn: "Simultaneous Ongoing Actions ('while / at the same time')", ruleEs: "Acciones Simultáneas en Progreso ('mientras / al mismo tiempo')", prep: "Imperfecto + Imperfecto", ex: "\"Mientras la banda tocaba, los invitados comían bocadillos.\"" },
+      { ruleEn: "Ongoing Action Interrupted ('when / suddenly')", ruleEs: "Acción en Curso Interrumpida ('cuando / de repente')", prep: "Imperfecto + Pretérito", ex: "\"Cortábamos el pastel cuando de repente sonó el teléfono.\"" },
+      { ruleEn: "Rapid Sequential Events ('first / then / so')", ruleEs: "Eventos Secuenciales Rápidos ('primero / luego / entonces')", prep: "Pretérito + Pretérito", ex: "\"Primero brindamos y luego rompimos la piñata.\"" },
+      { ruleEn: "Background Setting + Main Event (Time / Age / Weather)", ruleEs: "Escenario de Fondo + Evento Principal (Hora / Edad / Clima)", prep: "Imperfecto (fondo) + Pretérito", ex: "\"Eran las diez de la noche cuando empezaron los fuegos artificiales.\"" },
+      { ruleEn: "Reflexive Milestones vs. Habitual Childhood", ruleEs: "Hitos Reflexivos vs. Niñez Habitual", prep: "Pretérito (hito) / Imperfecto (hábito)", ex: "\"El novio se puso celoso.\" vs. \"Siempre nos divertíamos mucho.\"" }
+    ],
+    tipEn: "💡 Cue Words: 'mientras / al mismo tiempo' ➔ usually Imperfect + Imperfect. 'de repente / de pronto / inmediatamente' ➔ Preterite!",
+    tipEs: "💡 Palabras Clave: 'mientras / al mismo tiempo' ➔ normalmente Imperfecto + Imperfecto. 'de repente / de pronto / inmediatamente' ➔ ¡Pretérito!"
+  },
+
+  non_action_verbs: {
+    bannerEn: "Stative ('non-action') verbs and emotion/physical condition verbs shift meaning between IMPERFECT (ongoing state, prior acquaintance, background) and PRETERITE (onset/change of state, first-time event, incident, refusal).",
+    bannerEs: "Los verbos sin acción y de emoción/estado físico cambian de significado entre el IMPERFECTO (estado continuo, conocimiento previo, fondo) y el PRETÉRITO (inicio/cambio de estado, primera vez, incidente, rechazo).",
+    headersEn: ["Verb", "Imperfect (Ongoing / Background)", "Preterite (Onset / Event / Change)"],
+    headersEs: ["Verbo", "Imperfecto (Continuo / Fondo)", "Pretérito (Inicio / Evento / Cambio)"],
+    rows: [
+      { ruleEn: "Conocer", ruleEs: "Conocer", prep: "conocía (was acquainted with)", ex: "conocí (met for the first time)" },
+      { ruleEn: "Saber", ruleEs: "Saber", prep: "sabía (knew facts)", ex: "supe (found out / discovered)" },
+      { ruleEn: "Haber", ruleEs: "Haber", prep: "había (there was/were background)", ex: "hubo (there was/were an incident)" },
+      { ruleEn: "Poder", ruleEs: "Poder", prep: "podía (had ability)", ex: "pudo (managed to / succeeded)" },
+      { ruleEn: "Querer / No querer", ruleEs: "Querer / No querer", prep: "quería (wanted / had desire)", ex: "quiso (tried) / no quiso (refused)" },
+      { ruleEn: "Hacer (weather)", ruleEs: "Hacer (clima)", prep: "hacía frío (general weather)", ex: "hizo calor (specific/bounded weather)" },
+      { ruleEn: "Estar / Sentirse / Ponerse", ruleEs: "Estar / Sentirse / Ponerse", prep: "estaba / se sentía / se ponía (ongoing or habitual state)", ex: "estuvo / se sintió / se puso (got/became — onset of condition)" },
+      { ruleEn: "Tener (hambre, frío, miedo...)", ruleEs: "Tener (hambre, frío, miedo...)", prep: "tenía calor (ongoing condition)", ex: "tuvo hambre (suddenly got hungry)" }
+    ],
+    tipEn: "💡 Onset Cue: Words like 'de pronto' or 'cuando' with emotions/tener expressions trigger PRETERITE (onset: 'got dizzy', 'got hungry'). Habitual cues like 'siempre' or 'cada año' keep IMPERFECT.",
+    tipEs: "💡 Pista de Inicio: Marcadores como 'de pronto' o 'cuando' con emociones/tener activan el PRETÉRITO (inicio). Marcadores habituales como 'siempre' o 'cada año' mantienen el IMPERFECTO."
   },
 
   indefinite_negative: {

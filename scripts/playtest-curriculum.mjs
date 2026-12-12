@@ -113,7 +113,9 @@ for (const [unitStr, pool] of Object.entries(SENTENCE_POOLS)) {
 }
 assert(SENTENCE_POOLS[3] && SENTENCE_POOLS[3].length >= 55, `Stage 3 sentence pool must have at least 55 sentences, found ${SENTENCE_POOLS[3]?.length}`);
 assert(SENTENCE_POOLS[5] && SENTENCE_POOLS[5].length >= 48, `Stage 5 sentence pool must have at least 48 sentences, found ${SENTENCE_POOLS[5]?.length}`);
-console.log(`  ✓ Checked ${totalSentencesChecked} sentence construction puzzles with zero token ambiguity (Stage 3 has ${SENTENCE_POOLS[3].length} sentences, Stage 5 has ${SENTENCE_POOLS[5].length} sentences).\n`);
+assert(SENTENCE_POOLS[6] && SENTENCE_POOLS[6].length >= 48, `Stage 6 sentence pool must have at least 48 sentences, found ${SENTENCE_POOLS[6]?.length}`);
+assert(SENTENCE_POOLS[7] && SENTENCE_POOLS[7].length >= 48, `Stage 7 sentence pool must have at least 48 sentences, found ${SENTENCE_POOLS[7]?.length}`);
+console.log(`  ✓ Checked ${totalSentencesChecked} sentence construction puzzles with zero token ambiguity (Stage 3: ${SENTENCE_POOLS[3].length}, Stage 5: ${SENTENCE_POOLS[5].length}, Stage 6: ${SENTENCE_POOLS[6].length}, Stage 7: ${SENTENCE_POOLS[7].length}).\n`);
 
 // -------------------------------------------------------------
 // 3. CONTRAST DECISION AUDIT (CONTRAST_QUESTIONS)
@@ -121,6 +123,8 @@ console.log(`  ✓ Checked ${totalSentencesChecked} sentence construction puzzle
 console.log("--- [3/5] Auditing Contrast Decision Engine (Which One to Use When) ---");
 assert(CONTRAST_QUESTIONS[3] && CONTRAST_QUESTIONS[3].length >= 24, `Stage 3 contrast questions must have at least 24 questions, found ${CONTRAST_QUESTIONS[3]?.length}`);
 assert(CONTRAST_QUESTIONS[5] && CONTRAST_QUESTIONS[5].length >= 28, `Stage 5 contrast questions must have at least 28 questions, found ${CONTRAST_QUESTIONS[5]?.length}`);
+assert(CONTRAST_QUESTIONS[6] && CONTRAST_QUESTIONS[6].length >= 26, `Stage 6 contrast questions must have at least 26 questions, found ${CONTRAST_QUESTIONS[6]?.length}`);
+assert(CONTRAST_QUESTIONS[7] && CONTRAST_QUESTIONS[7].length >= 28, `Stage 7 contrast questions must have at least 28 questions, found ${CONTRAST_QUESTIONS[7]?.length}`);
 let totalContrastsChecked = 0;
 
 for (const [stageKey, qList] of Object.entries(CONTRAST_QUESTIONS)) {
@@ -151,8 +155,8 @@ for (const [stageKey, qList] of Object.entries(CONTRAST_QUESTIONS)) {
   });
 }
 
-// Test generator across all 5 stages
-for (let stage = 1; stage <= 5; stage++) {
+// Test generator across all 7 stages
+for (let stage = 1; stage <= 7; stage++) {
   for (let lvl = 1; lvl <= 25; lvl++) {
     const q = generateContrastQuestion(stage, lvl);
     assert(q !== null, `generateContrastQuestion failed for stage ${stage} level ${lvl}`);
@@ -268,11 +272,11 @@ imperfectChecks.forEach(check => {
 console.log(`  ✓ All ${imperfectChecks.length} imperfect conjugations (regular -ar, -er/-ir, and irregulars ser/ir/ver/haber) verified.\n`);
 
 // -------------------------------------------------------------
-// 5. 125-LEVEL FULL CAMPAIGN SIMULATION
+// 5. 175-LEVEL FULL CAMPAIGN SIMULATION
 // -------------------------------------------------------------
-console.log("--- [5/5] Full 125-Level Campaign Playtest (Stages 1-5, Levels 1-25) ---");
+console.log("--- [5/5] Full 175-Level Campaign Playtest (Stages 1-7, Levels 1-25) ---");
 
-for (let stage = 1; stage <= 5; stage++) {
+for (let stage = 1; stage <= 7; stage++) {
   const activeStage = STAGES[stage];
   const stageVocab = vocabData.filter(item => activeStage.subcategories.includes(item.subcategory) && !isSentenceItem(item));
   const totalEligibleVocab = stageVocab.length;
@@ -282,6 +286,8 @@ for (let stage = 1; stage <= 5; stage++) {
   else if (stage === 3) taperSchedule = [9, 9, 8, 8, 7, 7, 6, 6, 5, 5, 4, 4, 3, 2];
   else if (stage === 4) taperSchedule = [9, 9, 8, 8, 8, 7, 7, 7, 6, 6, 6, 5, 5, 5, 4, 4];
   else if (stage === 5) taperSchedule = [8, 8, 8, 8, 7, 7, 7, 6, 6, 6, 6, 5, 5, 5, 5, 4, 4, 4, 3];
+  else if (stage === 6) taperSchedule = [5, 5, 5, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 2, 2, 2, 1, 1];
+  else if (stage === 7) taperSchedule = [5, 5, 5, 5, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 2];
 
   let seenInStage = new Set();
   let remainingUnseen = [...stageVocab];

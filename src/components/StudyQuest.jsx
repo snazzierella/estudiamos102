@@ -465,8 +465,24 @@ export default function StudyQuest({
       ];
     }
 
-    // 6-8. Coming soon units
-    for (let u = 6; u <= 8; u++) {
+    // 6. Unidad 6
+    if (grouped["Unidad 6"]) {
+      formatted["Unidad 6"] = [
+        "All of Unit 6 (Todo Unidad 6)",
+        ...Array.from(grouped["Unidad 6"])
+      ];
+    }
+
+    // 7. Unidad 7
+    if (grouped["Unidad 7"]) {
+      formatted["Unidad 7"] = [
+        "All of Unit 7 (Todo Unidad 7)",
+        ...Array.from(grouped["Unidad 7"])
+      ];
+    }
+
+    // 8. Coming soon units
+    for (let u = 8; u <= 8; u++) {
       const catKey = `Unidad ${u}`;
       const displayKey = `Unidad ${u} (Próximamente)`;
       if (grouped[catKey]) {
@@ -1506,6 +1522,10 @@ export default function StudyQuest({
           taperSchedule = [9, 9, 8, 8, 8, 7, 7, 7, 6, 6, 6, 5, 5, 5, 4, 4];
         } else if (stageVal === 5) {
           taperSchedule = [8, 8, 8, 8, 7, 7, 7, 6, 6, 6, 6, 5, 5, 5, 5, 4, 4, 4, 3];
+        } else if (stageVal === 6) {
+          taperSchedule = [5, 5, 5, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 2, 2, 2, 1, 1];
+        } else if (stageVal === 7) {
+          taperSchedule = [5, 5, 5, 5, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 2];
         }
         targetCardCount = taperSchedule[levelVal - 1] || 0;
         // On level 19 (final vocab introduction level before synthesis), guarantee all remaining unseen words are consumed:
@@ -1606,7 +1626,9 @@ export default function StudyQuest({
         .sort(() => Math.random() - 0.5);
       const eligibleVerbs = [...newPretVerbs, ...otherEligibleVerbs];
 
-      const stageTense = (stageVal === 5) ? "imperfect" : ((stageVal >= 3) ? "preterite" : "present");
+      const stageTense = (stageVal === 5)
+        ? "imperfect"
+        : ((stageVal >= 6) ? (Math.random() < 0.5 ? "imperfect" : "preterite") : ((stageVal >= 3) ? "preterite" : "present"));
       const targetConjugationCount = isReview ? 4 : Math.max(newPretVerbs.length, levelVal >= 6 ? 3 : 2);
       const chosenConjugations = [];
       const seenVerbNames = new Set();
@@ -6082,7 +6104,7 @@ export default function StudyQuest({
                         </thead>
                         <tbody>
                           {content.rows.map((r, i) => {
-                            if (contrastCodexTab === 'por_para' || contrastCodexTab === 'preterite_imperfect' || contrastCodexTab === 'indefinite_negative' || contrastCodexTab === 'comparatives') {
+                            if (contrastCodexTab === 'por_para' || contrastCodexTab === 'preterite_imperfect' || contrastCodexTab === 'aspect_combinations' || contrastCodexTab === 'non_action_verbs' || contrastCodexTab === 'indefinite_negative' || contrastCodexTab === 'comparatives') {
                               return (
                                 <tr key={i} style={{ borderBottom: '1px solid rgba(255,255,255,0.05)', background: r.prep === 'por' ? 'rgba(59, 130, 246, 0.04)' : 'rgba(16, 185, 129, 0.04)' }}>
                                   <td style={{ padding: '6px 8px', color: 'var(--text-secondary)' }}>{isEn ? r.ruleEn : r.ruleEs}</td>

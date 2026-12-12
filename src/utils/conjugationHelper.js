@@ -2893,6 +2893,9 @@ export function isSentenceItem(item) {
 
   if (typeof BLANK_SPECS !== "undefined" && BLANK_SPECS[sp]) return true;
 
+  // Exempt paradigm comparison cards like "conocer (imperfecto vs. pretérito)" or "haber (había vs. hubo)"
+  if (/\([^)]*vs\.[^)]*\)/i.test(sp)) return false;
+
   // Sentences or non-verbs with punctuation (excluding slash preterite drill strings like "lavé / lavaste / lavó")
   if (/[.,?¿!¡]/.test(sp)) {
     if (!sp.includes("/") || sp.split("/").length < 2) return true;
@@ -3880,6 +3883,550 @@ export const CONTRAST_QUESTIONS = {
       hint: "When comparing human age ('older'), Spanish uses a dedicated irregular comparative adjective rather than 'más viejo'.",
       ruleExplanation: "To express 'older' when referring to people's ages, use the irregular comparative 'mayor'.",
       ruleExplanationEs: "Para expresar mayor edad entre personas ('older'), se usa el comparativo irregular 'mayor'."
+    }
+  ],
+  6: [
+    {
+      contrastPair: "Imperfecto (Descripción) vs. Pretérito (Evento)",
+      sentenceWithBlank: "La casa de mi niñez [_____] azul con una puerta verde.",
+      englishMeaning: "My childhood house was blue with a green door.",
+      choices: ["era", "fue", "sea", "está"],
+      correct: "era",
+      hint: "Describing ongoing physical characteristics of a place in the past calls for the descriptive past tense.",
+      ruleExplanation: "Use the imperfect ('era') to describe physical appearance, qualities, and background settings in the past.",
+      ruleExplanationEs: "Usa el imperfecto ('era') para describir la apariencia física, cualidades y escenarios de fondo en el pasado."
+    },
+    {
+      contrastPair: "Imperfecto (Fondo) vs. Pretérito (Interrupción)",
+      sentenceWithBlank: "Yo estaba en la tienda. De repente, los melones [_____] al suelo.",
+      englishMeaning: "I was in the store. Suddenly, the melons fell to the floor.",
+      choices: ["se cayeron", "se caían", "se caen", "cayeron"],
+      correct: "se cayeron",
+      hint: "The marker 'de repente' signals a sudden, completed interrupting event in the past.",
+      ruleExplanation: "Sudden or interrupting events triggered by 'de repente' or 'de pronto' require the preterite ('se cayeron').",
+      ruleExplanationEs: "Los eventos repentinos o que interrumpen, introducidos por 'de repente' o 'de pronto', requieren el pretérito ('se cayeron')."
+    },
+    {
+      contrastPair: "Imperfecto (Habitual) vs. Pretérito (Evento Único)",
+      sentenceWithBlank: "Cuando cumplí 15 años, mis padres me [_____] una gran fiesta.",
+      englishMeaning: "When I turned 15, my parents threw me a big party.",
+      choices: ["hicieron", "hacían", "hice", "hacen"],
+      correct: "hicieron",
+      hint: "Turning 15 happened once as a specific completed milestone event.",
+      ruleExplanation: "A single completed celebration at a specific moment uses the preterite ('hicieron').",
+      ruleExplanationEs: "Una celebración única y completada en un momento específico usa el pretérito ('hicieron')."
+    },
+    {
+      contrastPair: "Imperfecto (Habitual) vs. Pretérito (Completado)",
+      sentenceWithBlank: "Cuando éramos jóvenes, siempre nos [_____] en las fiestas.",
+      englishMeaning: "When we were young, we always used to have fun at parties.",
+      choices: ["divertíamos", "divertimos", "divertí", "divertían"],
+      correct: "divertíamos",
+      hint: "The cue 'siempre' paired with 'cuando éramos jóvenes' points to a repeated past habit.",
+      ruleExplanation: "Habitual or repeated actions in the past ('siempre') take the imperfect ('nos divertíamos').",
+      ruleExplanationEs: "Las acciones habituales o repetidas en el pasado ('siempre') llevan el imperfecto ('nos divertíamos')."
+    },
+    {
+      contrastPair: "Imperfecto + Imperfecto (Acciones Simultáneas)",
+      sentenceWithBlank: "Mis hermanos y yo tomábamos refrescos mientras los adultos [_____] champán.",
+      englishMeaning: "My siblings and I were drinking sodas while the adults were drinking champagne.",
+      choices: ["bebían", "bebieron", "beben", "bebía"],
+      correct: "bebían",
+      hint: "Two actions happening at the exact same time with 'mientras' both use the ongoing past tense.",
+      ruleExplanation: "Simultaneous ongoing actions connected by 'mientras' both use the imperfect ('tomábamos... bebían').",
+      ruleExplanationEs: "Dos acciones simultáneas en progreso conectadas por 'mientras' usan el imperfecto ('tomábamos... bebían')."
+    },
+    {
+      contrastPair: "Pretérito + Pretérito (Acciones Consecutivas)",
+      sentenceWithBlank: "En la fiesta de cumpleaños, primero rompimos la piñata y luego [_____] pastel.",
+      englishMeaning: "At the birthday party, first we broke the piñata and then we ate cake.",
+      choices: ["comimos", "comíamos", "comieron", "comemos"],
+      correct: "comimos",
+      hint: "Sequential events marked by 'primero... y luego...' tell the order of completed actions.",
+      ruleExplanation: "A sequence of completed events ('primero... luego...') uses the preterite for each step ('rompimos... comimos').",
+      ruleExplanationEs: "Una secuencia de eventos completados ('primero... luego...') usa el pretérito en cada paso ('rompimos... comimos')."
+    },
+    {
+      contrastPair: "Imperfecto (En Curso) + Pretérito (Interrupción)",
+      sentenceWithBlank: "Nuestra prima bailaba con mi hermano cuando su novio [_____] a la fiesta.",
+      englishMeaning: "Our cousin was dancing with my brother when her boyfriend arrived at the party.",
+      choices: ["llegó", "llegaba", "llega", "llegaron"],
+      correct: "llegó",
+      hint: "Dancing was already in progress when a single arrival interrupted the scene.",
+      ruleExplanation: "The ongoing background action uses imperfect ('bailaba'), while the interrupting action uses preterite ('llegó').",
+      ruleExplanationEs: "La acción en progreso usa el imperfecto ('bailaba'), mientras que la acción que interrumpe usa el pretérito ('llegó')."
+    },
+    {
+      contrastPair: "Imperfecto (Hora / Fondo) vs. Pretérito",
+      sentenceWithBlank: "[_____] las diez de la mañana cuando comenzó la graduación en la plaza.",
+      englishMeaning: "It was ten in the morning when the graduation began in the plaza.",
+      choices: ["Eran", "Fueron", "Son", "Estaban"],
+      correct: "Eran",
+      hint: "Telling what time it was as background information in the past always uses the descriptive past.",
+      ruleExplanation: "Telling time in the past always uses the imperfect of 'ser' ('Era la una' / 'Eran las diez').",
+      ruleExplanationEs: "Decir la hora en el pasado siempre usa el imperfecto de 'ser' ('Era la una' / 'Eran las diez')."
+    },
+    {
+      contrastPair: "Imperfecto (Edad) vs. Pretérito",
+      sentenceWithBlank: "Cuando mis padres se casaron hace 25 años, ellos [_____] 26 años solamente.",
+      englishMeaning: "When my parents got married 25 years ago, they were only 26 years old.",
+      choices: ["tenían", "tuvieron", "tienen", "tendrán"],
+      correct: "tenían",
+      hint: "Stating someone's age as background context in the past requires the imperfect.",
+      ruleExplanation: "Age in the past is background description and uses the imperfect ('tenían 26 años').",
+      ruleExplanationEs: "La edad en el pasado es una descripción de fondo y usa el imperfecto ('tenían 26 años')."
+    },
+    {
+      contrastPair: "Imperfecto (Clima de Fondo) vs. Pretérito",
+      sentenceWithBlank: "Esa mañana [_____] buen tiempo, pero de repente empezó a llover.",
+      englishMeaning: "That morning the weather was nice, but suddenly it started to rain.",
+      choices: ["hacía", "hizo", "hace", "hará"],
+      correct: "hacía",
+      hint: "Describing the weather as the initial setting before something sudden happens uses the imperfect.",
+      ruleExplanation: "Background weather descriptions in the past use the imperfect ('hacía buen tiempo').",
+      ruleExplanationEs: "Las descripciones de fondo sobre el clima en el pasado usan el imperfecto ('hacía buen tiempo')."
+    },
+    {
+      contrastPair: "Imperfecto (En Progreso) vs. Pretérito (Fin de Acción)",
+      sentenceWithBlank: "El novio se [_____] poniendo celoso hasta que yo le expliqué la situación.",
+      englishMeaning: "The groom was getting jealous until I explained the situation to him.",
+      choices: ["estaba", "estuvo", "está", "estará"],
+      correct: "estaba",
+      hint: "The ongoing progressive state lasted up until another completed action interrupted it.",
+      ruleExplanation: "An ongoing progressive state ('estaba poniendo') pairs with the preterite ('expliqué') that ends or interrupts it.",
+      ruleExplanationEs: "Un estado progresivo en curso ('estaba poniendo') se combina con el pretérito ('expliqué') que lo interrumpe o termina."
+    },
+    {
+      contrastPair: "Pretérito (Aniversario Único) vs. Imperfecto (Costumbre)",
+      sentenceWithBlank: "En su aniversario de oro el año pasado, Marco [_____] un brindis con champán.",
+      englishMeaning: "On their golden anniversary last year, Marco made a toast with champagne.",
+      choices: ["hizo", "hacía", "hace", "hará"],
+      correct: "hizo",
+      hint: "The phrase 'el año pasado' and a one-time 50th anniversary point to a single completed event.",
+      ruleExplanation: "A single completed action at a specific past event ('el año pasado') uses the preterite ('hizo').",
+      ruleExplanationEs: "Una acción única completada en un evento pasado específico ('el año pasado') usa el pretérito ('hizo')."
+    },
+    {
+      contrastPair: "Imperfecto (Costumbre) vs. Pretérito (Evento Único)",
+      sentenceWithBlank: "Todos los años ellos [_____] juntos con la canción de su boda.",
+      englishMeaning: "Every year they used to dance together to their wedding song.",
+      choices: ["bailaban", "bailaron", "bailan", "bailó"],
+      correct: "bailaban",
+      hint: "The time marker 'todos los años' indicates a repeated tradition over time.",
+      ruleExplanation: "Repeated annual habits ('todos los años') require the imperfect ('bailaban').",
+      ruleExplanationEs: "Los hábitos anuales repetidos ('todos los años') requieren el imperfecto ('bailaban')."
+    },
+    {
+      contrastPair: "Pretérito (Serie Rápida) vs. Imperfecto",
+      sentenceWithBlank: "Mi tío la salvó antes de tocar el piso, la levantó y la [_____] girar por un momento.",
+      englishMeaning: "My uncle caught her before she touched the floor, lifted her up, and twirled her for a moment.",
+      choices: ["hizo", "hacía", "hace", "hicieron"],
+      correct: "hizo",
+      hint: "This is the third action in a rapid sequence of completed events.",
+      ruleExplanation: "Each completed step in a chronological chain of events uses the preterite ('salvó... levantó... hizo').",
+      ruleExplanationEs: "Cada paso completado en una cadena cronológica de eventos usa el pretérito ('salvó... levantó... hizo')."
+    },
+    {
+      contrastPair: "Imperfecto + Imperfecto (Descripción Simultánea)",
+      sentenceWithBlank: "La banda tocaba música tradicional y mis tíos se [_____] nostálgicos.",
+      englishMeaning: "The band was playing traditional music and my aunt and uncle were feeling nostalgic.",
+      choices: ["sentían", "sintieron", "sienten", "sentía"],
+      correct: "sentían",
+      hint: "Both the music and the emotional state were happening simultaneously in the background.",
+      ruleExplanation: "Two simultaneous ongoing states or actions joined by 'y' both use the imperfect ('tocaba... se sentían').",
+      ruleExplanationEs: "Dos acciones o estados simultáneos en progreso unidos por 'y' usan el imperfecto ('tocaba... se sentían')."
+    },
+    {
+      contrastPair: "Pretérito (Llegada) vs. Imperfecto",
+      sentenceWithBlank: "Cuando [_____] a la fiesta, inmediatamente me fijé en las velas y los globos.",
+      englishMeaning: "When I arrived at the party, I immediately noticed the candles and the balloons.",
+      choices: ["llegué", "llegaba", "llego", "llegó"],
+      correct: "llegué",
+      hint: "Arriving and immediately noticing something are consecutive completed actions for 'yo'.",
+      ruleExplanation: "Consecutive completed actions in the first person singular ('yo') use the preterite ('llegué... me fijé').",
+      ruleExplanationEs: "Las acciones consecutivas completadas en primera persona singular ('yo') usan el pretérito ('llegué... me fijé')."
+    },
+    {
+      contrastPair: "Acciones Simultáneas (Mientras + Imperfecto)",
+      sentenceWithBlank: "Mientras la banda tocaba salsa, los invitados [_____] bocadillos y refrescos.",
+      englishMeaning: "While the band was playing salsa, the guests were eating appetizers and sodas.",
+      choices: ["comían", "comieron", "comen", "comió"],
+      correct: "comían",
+      hint: "Two ongoing background activities happening at the same time in the past.",
+      ruleExplanation: "Simultaneous ongoing actions in the past ('mientras') both take the imperfect tense.",
+      ruleExplanationEs: "Las acciones simultáneas en progreso en el pasado ('mientras') llevan el imperfecto en ambas cláusulas."
+    },
+    {
+      contrastPair: "Interrupción Repentina (De repente + Pretérito)",
+      sentenceWithBlank: "Estábamos cortando el pastel cuando, de repente, [_____] la alarma del salón.",
+      englishMeaning: "We were cutting the cake when, suddenly, the hall alarm rang.",
+      choices: ["sonó", "sonaba", "suena", "sonaron"],
+      correct: "sonó",
+      hint: "The cue 'de repente' signals a sudden interrupting event.",
+      ruleExplanation: "An event that suddenly interrupts an ongoing background action uses the preterite.",
+      ruleExplanationEs: "Un evento repentino que interrumpe una acción en curso usa el pretérito."
+    },
+    {
+      contrastPair: "Secuencia Rápida (Primero / Luego / Entonces)",
+      sentenceWithBlank: "Primero brindamos con la familia y luego [_____] la piñata en el jardín.",
+      englishMeaning: "First we toasted with the family and then we broke the piñata in the garden.",
+      choices: ["rompimos", "rompíamos", "rompemos", "rompieron"],
+      correct: "rompimos",
+      hint: "Sequential markers 'primero' and 'luego' narrate completed steps for 'nosotros'.",
+      ruleExplanation: "Series of completed sequential events ('primero... luego') take the preterite.",
+      ruleExplanationEs: "Una serie de eventos secuenciales completados ('primero... luego') lleva el pretérito."
+    },
+    {
+      contrastPair: "Descripción de Fondo (Hora en el Pasado)",
+      sentenceWithBlank: "[_____] las nueve de la noche cuando empezaron los fuegos artificiales.",
+      englishMeaning: "It was nine o'clock at night when the fireworks started.",
+      choices: ["Eran", "Fueron", "Son", "Serán"],
+      correct: "Eran",
+      hint: "Telling clock time in the past always serves as background description.",
+      ruleExplanation: "Clock time in the past is always expressed with the imperfect ('Eran las...').",
+      ruleExplanationEs: "La hora en el pasado siempre se expresa con el imperfecto ('Eran las...')."
+    },
+    {
+      contrastPair: "Verbo Reflexivo en Pretérito (Caerse)",
+      sentenceWithBlank: "El mesero tropezó con la alfombra y [_____] delante de todos los invitados.",
+      englishMeaning: "The waiter tripped on the rug and fell down in front of all the guests.",
+      choices: ["se cayó", "se caía", "cayó", "se cae"],
+      correct: "se cayó",
+      hint: "Combine the 3rd person reflexive pronoun with the completed preterite event (watch the intervocalic 'y').",
+      ruleExplanation: "'Caerse' (to fall down) uses reflexive 'se' and changes unstressed 'i' to 'y' in 3rd person preterite.",
+      ruleExplanationEs: "'Caerse' usa el pronombre reflexivo 'se' y cambia la 'i' átona a 'y' en 3ª persona del pretérito."
+    },
+    {
+      contrastPair: "Cambio Emocional en Pretérito (Ponerse celoso)",
+      sentenceWithBlank: "En la fiesta, Marcos [_____] celoso cuando vio bailar a su novia con otro chico.",
+      englishMeaning: "At the party, Marcos became jealous when he saw his girlfriend dance with another guy.",
+      choices: ["se puso", "se ponía", "puso", "se pone"],
+      correct: "se puso",
+      hint: "A sudden emotional reaction at a specific moment uses the irregular reflexive preterite.",
+      ruleExplanation: "Sudden onset of an emotion ('became jealous') takes the preterite of 'ponerse'.",
+      ruleExplanationEs: "El inicio repentino de una emoción ('se puso celoso') usa el pretérito de 'ponerse'."
+    },
+    {
+      contrastPair: "Acción Habitual vs. Evento Único (Vestirse de blanco)",
+      sentenceWithBlank: "El día de su boda, la novia [_____] de blanco y caminó hacia el altar.",
+      englishMeaning: "On her wedding day, the bride dressed in white and walked toward the altar.",
+      choices: ["se vistió", "se vestía", "se viste", "vistió"],
+      correct: "se vistió",
+      hint: "A specific single-day event with a sandal e->i stem change and reflexive pronoun.",
+      ruleExplanation: "A completed single event ('el día de su boda') uses the reflexive sandal preterite.",
+      ruleExplanationEs: "Un evento único completado ('el día de su boda') usa el pretérito reflexivo con cambio e->i."
+    },
+    {
+      contrastPair: "Imperfecto Habitual vs. Pretérito (Divertirse)",
+      sentenceWithBlank: "Cuando éramos niños, siempre nos [_____] muchísimo en los bautizos familiares.",
+      englishMeaning: "When we were children, we always used to have a lot of fun at family baptisms.",
+      choices: ["divertíamos", "divertimos", "divertiremos", "divierten"],
+      correct: "divertíamos",
+      hint: "The cue 'cuando éramos niños' and 'siempre' signal a habitual childhood routine.",
+      ruleExplanation: "Habitual past experiences ('siempre', 'cuando éramos niños') use the imperfect.",
+      ruleExplanationEs: "Las experiencias habituales de la niñez ('siempre', 'cuando éramos niños') usan el imperfecto."
+    },
+    {
+      contrastPair: "Testigo e Interrupción (Ver en Pretérito)",
+      sentenceWithBlank: "Mientras el ladrón salía por la puerta, el testigo lo [_____] claramente.",
+      englishMeaning: "While the thief was leaving through the door, the witness saw him clearly.",
+      choices: ["vio", "veía", "ve", "vieron"],
+      correct: "vio",
+      hint: "The thief's exit is ongoing background; the witness's sudden sighting is a completed point.",
+      ruleExplanation: "A specific completed observation interrupting an ongoing movement uses the preterite of 'ver'.",
+      ruleExplanationEs: "Una observación puntual completada que coincide con una acción en curso usa el pretérito de 'ver'."
+    },
+    {
+      contrastPair: "Hito Completado (Cumplir años)",
+      sentenceWithBlank: "El sábado pasado mi hermana [_____] quince años y celebramos una quinceañera.",
+      englishMeaning: "Last Saturday my sister turned fifteen and we celebrated a quinceañera.",
+      choices: ["cumplió", "cumplía", "cumple", "cumplieron"],
+      correct: "cumplió",
+      hint: "Reaching a specific birthday on 'el sábado pasado' is a completed milestone.",
+      ruleExplanation: "Turning a specific age on a completed date uses the preterite of 'cumplir'.",
+      ruleExplanationEs: "Cumplir años en una fecha específica completada usa el pretérito de 'cumplir'."
+    }
+  ],
+  7: [
+    {
+      contrastPair: "Estar: Imperfecto (Estado) vs. Pretérito (Inicio)",
+      sentenceWithBlank: "Mamá [_____] enojada cuando le dimos una fiesta sorpresa.",
+      englishMeaning: "Mom got angry when we gave her a surprise party.",
+      choices: ["estuvo", "estaba", "está", "estarán"],
+      correct: "estuvo",
+      hint: "Here the verb expresses the sudden onset ('got angry') triggered by a specific event.",
+      ruleExplanation: "In the preterite, 'estar' expresses the onset or change into a state ('got/became angry').",
+      ruleExplanationEs: "En el pretérito, 'estar' expresa el inicio o cambio hacia un estado ('se puso/estuvo enojada')."
+    },
+    {
+      contrastPair: "Sentirse: Pretérito (Inicio) vs. Imperfecto (En Progreso)",
+      sentenceWithBlank: "El abuelo se [_____] mareado en su fiesta de 90 años y lo llevamos al doctor.",
+      englishMeaning: "Grandfather got dizzy at his 90th birthday party and we took him to the doctor.",
+      choices: ["sintió", "sentía", "siente", "sentí"],
+      correct: "sintió",
+      hint: "A sudden onset of a physical symptom during a specific event takes the preterite.",
+      ruleExplanation: "Use the preterite of 'sentirse' ('se sintió') for the onset of an emotion or physical condition.",
+      ruleExplanationEs: "Usa el pretérito de 'sentirse' ('se sintió') para el inicio de una emoción o condición física."
+    },
+    {
+      contrastPair: "Ponerse: Imperfecto (Habitual) vs. Pretérito (Cambio)",
+      sentenceWithBlank: "Mi amigo se [_____] emocionado cada Día de San Patricio porque le encantaba el color verde.",
+      englishMeaning: "My friend would get excited every St. Patrick's Day because he loved the color green.",
+      choices: ["ponía", "puso", "pone", "pondrá"],
+      correct: "ponía",
+      hint: "The cue 'cada Día de San Patricio' indicates a repeated emotional reaction every year.",
+      ruleExplanation: "Habitual or repeated emotional reactions use the imperfect ('se ponía'), even with 'ponerse'.",
+      ruleExplanationEs: "Las reacciones emocionales habituales o repetidas usan el imperfecto ('se ponía'), incluso con 'ponerse'."
+    },
+    {
+      contrastPair: "Ponerse: Pretérito (Cambio Único) vs. Imperfecto",
+      sentenceWithBlank: "Ella se [_____] nerviosa antes de invitar al chico guapo a la fiesta.",
+      englishMeaning: "She got nervous before inviting the handsome boy to the party.",
+      choices: ["puso", "ponía", "pone", "pusieron"],
+      correct: "puso",
+      hint: "This describes a one-time emotional shift right before a specific moment.",
+      ruleExplanation: "A single change of emotion ('got nervous') uses the preterite of 'ponerse' ('se puso').",
+      ruleExplanationEs: "Un cambio único de emoción ('se puso nerviosa') usa el pretérito de 'ponerse'."
+    },
+    {
+      contrastPair: "Aburrirse: Pretérito vs. Imperfecto",
+      sentenceWithBlank: "Él no se aburrió en la fiesta porque era raro; siempre se [_____] en fiestas sin música.",
+      englishMeaning: "He didn't get bored at the party, which was strange; he was always bored at parties without music.",
+      choices: ["aburría", "aburrió", "aburre", "aburrían"],
+      correct: "aburría",
+      hint: "The adverb 'siempre' signals a habitual past emotional pattern.",
+      ruleExplanation: "Use the imperfect ('se aburría') for recurring emotional states in the past.",
+      ruleExplanationEs: "Usa el imperfecto ('se aburría') para estados emocionales recurrentes en el pasado."
+    },
+    {
+      contrastPair: "Tener (Estado Físico): Pretérito vs. Imperfecto",
+      sentenceWithBlank: "Cuando vimos la cena de Navidad, de pronto todos [_____] mucha hambre.",
+      englishMeaning: "When we saw the Christmas dinner, suddenly we all got very hungry.",
+      choices: ["tuvimos", "teníamos", "tenemos", "tuvo"],
+      correct: "tuvimos",
+      hint: "The marker 'de pronto' shows the sudden onset of hunger upon seeing the food.",
+      ruleExplanation: "With 'de pronto', 'tener hambre' in the preterite ('tuvimos') expresses suddenly becoming hungry.",
+      ruleExplanationEs: "Con 'de pronto', 'tener hambre' en pretérito ('tuvimos') expresa el inicio repentino del hambre."
+    },
+    {
+      contrastPair: "Tener (Estado Físico): Imperfecto de Fondo",
+      sentenceWithBlank: "Eran las Navidades, pero [_____] calor porque vivíamos en Centroamérica.",
+      englishMeaning: "It was Christmastime, but we were hot because we were living in Central America.",
+      choices: ["teníamos", "tuvimos", "tenemos", "tenía"],
+      correct: "teníamos",
+      hint: "Ongoing physical condition as background explanation uses the descriptive past.",
+      ruleExplanation: "Ongoing physical conditions without a sudden onset use the imperfect ('teníamos calor').",
+      ruleExplanationEs: "Las condiciones físicas continuas sin inicio repentino usan el imperfecto ('teníamos calor')."
+    },
+    {
+      contrastPair: "Conocer: Imperfecto (Conocía) vs. Pretérito (Conocí)",
+      sentenceWithBlank: "Yo ya [_____] a muchas personas en la fiesta, pero conocí a una nueva empleada.",
+      englishMeaning: "I already knew many people at the party, but I met a new employee.",
+      choices: ["conocía", "conocí", "conozco", "conoció"],
+      correct: "conocía",
+      hint: "The word 'ya' (already) indicates being acquainted with people before the event.",
+      ruleExplanation: "In the imperfect, 'conocer' ('conocía') means 'was acquainted with / already knew'; in the preterite ('conocí'), it means 'met for the first time'.",
+      ruleExplanationEs: "En imperfecto, 'conocía' significa que ya trataba o sabía de alguien; en pretérito ('conocí'), significa conocer por primera vez."
+    },
+    {
+      contrastPair: "Conocer: Pretérito (Primera Vez) vs. Imperfecto",
+      sentenceWithBlank: "Fui a una fiesta el sábado y [_____] a una nueva empleada de nuestro trabajo.",
+      englishMeaning: "I went to a party on Saturday and met a new employee from our job.",
+      choices: ["conocí", "conocía", "conozco", "conoció"],
+      correct: "conocí",
+      hint: "Meeting someone for the first time at a specific Saturday party uses the completed past.",
+      ruleExplanation: "To express 'met (for the first time)', use the preterite of 'conocer' ('conocí').",
+      ruleExplanationEs: "Para expresar que conociste a alguien por primera vez, usa el pretérito ('conocí')."
+    },
+    {
+      contrastPair: "Saber: Imperfecto (Sabía) vs. Pretérito (Supe)",
+      sentenceWithBlank: "No lo sabía antes, pero lo [_____] cuando alguien me invitó a su casa.",
+      englishMeaning: "I didn't know before, but I found out when someone invited me to his house.",
+      choices: ["supe", "sabía", "sé", "supo"],
+      correct: "supe",
+      hint: "Discovering or finding out a fact at a specific moment uses the preterite.",
+      ruleExplanation: "In the preterite, 'saber' ('supe') means 'found out / discovered', whereas imperfect ('sabía') means 'knew'.",
+      ruleExplanationEs: "En pretérito, 'saber' ('supe') significa 'me enteré / descubrí', mientras que el imperfecto ('sabía') significa 'sabía'."
+    },
+    {
+      contrastPair: "Haber: Imperfecto (Había) vs. Pretérito (Hubo)",
+      sentenceWithBlank: "No [_____] luces en la calle; por eso hubo un accidente.",
+      englishMeaning: "There were no lights on the street; that is why there was an accident.",
+      choices: ["había", "hubo", "hay", "habrá"],
+      correct: "había",
+      hint: "The lack of streetlights is background scenery describing the situation before the incident.",
+      ruleExplanation: "Use 'había' (imperfect) for background existence, and 'hubo' (preterite) for an event or incident that occurred.",
+      ruleExplanationEs: "Usa 'había' (imperfecto) para describir existencia de fondo, y 'hubo' (pretérito) para un incidente o evento que ocurrió."
+    },
+    {
+      contrastPair: "Haber: Pretérito (Incidente) vs. Imperfecto (Fondo)",
+      sentenceWithBlank: "Mejor que no fuiste a la fiesta: [_____] mucho drama cuando llegó su exnovio.",
+      englishMeaning: "Good thing you didn't go to the party: there was a lot of drama when his ex arrived.",
+      choices: ["hubo", "había", "hay", "habrán"],
+      correct: "hubo",
+      hint: "An event or incident that took place at a specific party uses the preterite of 'haber'.",
+      ruleExplanation: "'Hubo' (preterite of 'haber') reports that an event, incident, or drama occurred.",
+      ruleExplanationEs: "'Hubo' (pretérito de 'haber') informa que ocurrió un evento, incidente o drama."
+    },
+    {
+      contrastPair: "Querer: Imperfecto (Deseo) vs. Pretérito (Intento)",
+      sentenceWithBlank: "La niña pequeña [_____] asistir a la fiesta de quince años, pero luego se sintió cohibida.",
+      englishMeaning: "The little girl wanted to attend the quinceañera party, but then she felt shy.",
+      choices: ["quería", "quiso", "quiere", "querrá"],
+      correct: "quería",
+      hint: "Having a desire or wish in the background before changing one's mind uses the imperfect.",
+      ruleExplanation: "In the imperfect, 'querer' ('quería') expresses an ongoing desire ('wanted').",
+      ruleExplanationEs: "En imperfecto, 'querer' ('quería') expresa un deseo continuo ('quería')."
+    },
+    {
+      contrastPair: "No Querer: Pretérito (Rehusar) vs. Imperfecto",
+      sentenceWithBlank: "Cuando empezó la música, la niña se sintió cohibida y no [_____] salir a bailar.",
+      englishMeaning: "When the music started, the girl felt shy and refused to go out to dance.",
+      choices: ["quiso", "quería", "quiere", "quisieron"],
+      correct: "quiso",
+      hint: "In the negative preterite, this verb means someone refused to do something at that moment.",
+      ruleExplanation: "In the preterite, 'no querer' ('no quiso') means 'refused to' at a specific moment.",
+      ruleExplanationEs: "En pretérito, 'no querer' ('no quiso') significa 'se negó / rehusó' en un momento específico."
+    },
+    {
+      contrastPair: "Poder: Imperfecto (Capacidad) vs. Pretérito (Logro)",
+      sentenceWithBlank: "Después de practicar mucho, por fin [_____] bailar toda la noche sin cansarse.",
+      englishMeaning: "After practicing a lot, she finally managed to dance all night without getting tired.",
+      choices: ["pudo", "podía", "puede", "pudieron"],
+      correct: "pudo",
+      hint: "The cue 'por fin' highlights successfully accomplishing something after trying.",
+      ruleExplanation: "In the preterite, 'poder' ('pudo') means 'managed to / succeeded in' accomplishing an action.",
+      ruleExplanationEs: "En pretérito, 'poder' ('pudo') significa 'logró / consiguió' realizar una acción."
+    },
+    {
+      contrastPair: "Hacer (Clima): Imperfecto vs. Pretérito",
+      sentenceWithBlank: "[_____] más frío durante los inviernos cuando yo era joven.",
+      englishMeaning: "It used to be colder during the winters when I was young.",
+      choices: ["Hacía", "Hizo", "Hace", "Hará"],
+      correct: "Hacía",
+      hint: "General habitual weather during past winters ('cuando yo era joven') uses the imperfect.",
+      ruleExplanation: "Habitual or background weather in the past uses the imperfect ('Hacía frío').",
+      ruleExplanationEs: "El clima habitual o de fondo en el pasado usa el imperfecto ('Hacía frío')."
+    },
+    {
+      contrastPair: "Hacer (Clima): Pretérito (Evento Específico) vs. Imperfecto",
+      sentenceWithBlank: "En las celebraciones navideñas de aquel año [_____] tanto calor que llevamos pantalones cortos.",
+      englishMeaning: "During the Christmas celebrations of that year it was so hot that we wore shorts.",
+      choices: ["hizo", "hacía", "hace", "hará"],
+      correct: "hizo",
+      hint: "Weather during a specific bounded event ('aquel año') uses the completed past.",
+      ruleExplanation: "Weather lasting for a specific, bounded event or time frame uses the preterite ('hizo calor').",
+      ruleExplanationEs: "El clima durante un evento o período específico y delimitado usa el pretérito ('hizo calor')."
+    },
+    {
+      contrastPair: "Sentir (Físico): Imperfecto Habitual vs. Pretérito",
+      sentenceWithBlank: "Siempre que iba al desfile de Navidad [_____] mucho frío porque olvidaba el suéter.",
+      englishMeaning: "Whenever I went to the Christmas parade I would feel very cold because I forgot my sweater.",
+      choices: ["sentía", "sintió", "siento", "sentí"],
+      correct: "sentía",
+      hint: "The phrase 'siempre que iba' indicates a repeated, habitual feeling in the past.",
+      ruleExplanation: "Repeated past feelings ('siempre que iba') take the imperfect ('sentía').",
+      ruleExplanationEs: "Los sentimientos repetidos en el pasado ('siempre que iba') llevan el imperfecto ('sentía')."
+    },
+    {
+      contrastPair: "Conocer: Imperfecto (Familiaridad) vs. Pretérito (Primera Vez)",
+      sentenceWithBlank: "Mis padres [_____] a los abuelos de Elena por primera vez en la fiesta de Año Nuevo.",
+      englishMeaning: "My parents met Elena's grandparents for the first time at the New Year's party.",
+      choices: ["conocieron", "conocían", "conocen", "conocerán"],
+      correct: "conocieron",
+      hint: "The phrase 'por primera vez' signals meeting someone as a completed event.",
+      ruleExplanation: "'Conocer' in the preterite means 'met for the first time' (whereas imperfect means 'knew/was acquainted with').",
+      ruleExplanationEs: "'Conocer' en pretérito significa 'conocer por primera vez' (mientras que en imperfecto significa 'ya tenía amistad/trato')."
+    },
+    {
+      contrastPair: "Saber: Imperfecto (Conocimiento) vs. Pretérito (Descubrir)",
+      sentenceWithBlank: "Ayer por la tarde nosotros [_____] la verdad sobre la leyenda del pueblo.",
+      englishMeaning: "Yesterday afternoon we found out the truth about the town's legend.",
+      choices: ["supimos", "sabíamos", "sabemos", "supieron"],
+      correct: "supimos",
+      hint: "Discovering or finding out news at a specific time uses the irregular u-stem preterite.",
+      ruleExplanation: "'Saber' in the preterite means 'found out / discovered' (1st person plural irregular: supimos).",
+      ruleExplanationEs: "'Saber' en pretérito significa 'descubrir / enterarse' (1ª persona plural irregular: supimos)."
+    },
+    {
+      contrastPair: "Haber: Imperfecto (Fondo) vs. Pretérito (Incidente)",
+      sentenceWithBlank: "Anoche [_____] un desfile enorme en la plaza para celebrar el Día de Independencia.",
+      englishMeaning: "Last night a huge parade took place in the plaza to celebrate Independence Day.",
+      choices: ["hubo", "había", "hay", "habrá"],
+      correct: "hubo",
+      hint: "An event or occurrence taking place on 'anoche' uses the preterite impersonal form.",
+      ruleExplanation: "Use 'hubo' when stating that an event or incident occurred; use 'había' for ongoing background existence.",
+      ruleExplanationEs: "Usa 'hubo' para indicar que un evento o incidente ocurrió; usa 'había' para describir existencia de fondo."
+    },
+    {
+      contrastPair: "Poder: Imperfecto (Capacidad) vs. Pretérito (Logro)",
+      sentenceWithBlank: "Después de practicar mucho, Luisa finalmente [_____] preparar las artesanías tradicionales.",
+      englishMeaning: "After practicing a lot, Luisa finally managed to prepare the traditional handicrafts.",
+      choices: ["pudo", "podía", "puede", "pudieron"],
+      correct: "pudo",
+      hint: "Succeeding or managing to accomplish something after effort ('finalmente') uses the preterite.",
+      ruleExplanation: "'Poder' in the preterite means 'managed to / succeeded in' accomplishing an action.",
+      ruleExplanationEs: "'Poder' en pretérito significa 'lograr / conseguir' hacer algo tras un esfuerzo."
+    },
+    {
+      contrastPair: "No Querer: Imperfecto vs. Pretérito (Rechazo)",
+      sentenceWithBlank: "Invitamos a Carlos al carnaval, pero él no [_____] disfrazarse con nosotros.",
+      englishMeaning: "We invited Carlos to Carnival, but he refused to put on a costume with us.",
+      choices: ["quiso", "quería", "quiere", "quisieron"],
+      correct: "quiso",
+      hint: "In the negative past, refusing to do something at a specific moment uses the i-stem preterite.",
+      ruleExplanation: "'No querer' in the preterite means 'refused' (whereas 'no quería' means 'didn't want to').",
+      ruleExplanationEs: "'No querer' en pretérito significa 'rehusarse / negarse' (mientras que 'no quería' es 'no tenía deseos')."
+    },
+    {
+      contrastPair: "Emociones: Inicio (Aburrirse) vs. Estado Continuo",
+      sentenceWithBlank: "El discurso fue tan largo que todos los niños se [_____] rápidamente.",
+      englishMeaning: "The speech was so long that all the children got bored quickly.",
+      choices: ["aburrieron", "aburrían", "aburren", "aburrió"],
+      correct: "aburrieron",
+      hint: "A change in emotional state ('got bored') during a bounded event uses the 3rd person plural preterite.",
+      ruleExplanation: "The onset of a new emotional state uses the preterite ('se aburrieron').",
+      ruleExplanationEs: "El inicio de un nuevo estado emocional usa el pretérito ('se aburrieron')."
+    },
+    {
+      contrastPair: "Emociones: Inicio (Alegrarse) vs. Estado Continuo",
+      sentenceWithBlank: "Cuando recibieron las doce uvas, los abuelos se [_____] muchísimo.",
+      englishMeaning: "When they received the twelve grapes, the grandparents became very happy.",
+      choices: ["alegraron", "alegraban", "alegran", "alegró"],
+      correct: "alegraron",
+      hint: "Sudden emotional joy triggered by 'cuando recibieron' uses the preterite.",
+      ruleExplanation: "An emotional reaction triggered by a specific event uses the reflexive preterite.",
+      ruleExplanationEs: "Una reacción emocional provocada por un evento específico usa el pretérito reflexivo."
+    },
+    {
+      contrastPair: "Emociones: Inicio (Asustarse) vs. Imperfecto",
+      sentenceWithBlank: "De pronto se apagaron las luces y mi hermano pequeño se [_____].",
+      englishMeaning: "All of a sudden the lights went out and my little brother got scared.",
+      choices: ["asustó", "asustaba", "asusta", "asustaron"],
+      correct: "asustó",
+      hint: "Sudden fright caused by 'de pronto se apagaron' uses the 3rd person singular preterite.",
+      ruleExplanation: "Sudden emotional reactions triggered by 'de pronto' require the preterite.",
+      ruleExplanationEs: "Las reacciones emocionales repentinas tras 'de pronto' requieren el pretérito."
+    },
+    {
+      contrastPair: "Condiciones Físicas: Tener Sueño (Imperfecto vs. Pretérito)",
+      sentenceWithBlank: "A las once de la noche, los niños [_____] mucho sueño pero querían ver el desfile.",
+      englishMeaning: "At eleven o'clock at night, the children were very sleepy but they wanted to watch the parade.",
+      choices: ["tenían", "tuvieron", "tienen", "tuvo"],
+      correct: "tenían",
+      hint: "Ongoing background physical tiredness at a given hour uses the imperfect.",
+      ruleExplanation: "Ongoing physical conditions serving as background description use the imperfect.",
+      ruleExplanationEs: "Las condiciones físicas continuas que sirven de trasfondo usan el imperfecto."
+    },
+    {
+      contrastPair: "Estado Emocional vs. Cambio (Estar Cohibido)",
+      sentenceWithBlank: "Al principio de la fiesta, el estudiante [_____] cohibido, pero luego habló con todos.",
+      englishMeaning: "At the beginning of the party, the student was shy, but later he talked with everyone.",
+      choices: ["estaba", "estuvo", "está", "estaban"],
+      correct: "estaba",
+      hint: "Describing an ongoing emotional state as background before a change occurs.",
+      ruleExplanation: "Ongoing emotional background states ('was shy') use the imperfect of 'estar'.",
+      ruleExplanationEs: "Los estados emocionales de fondo ('estaba cohibido') usan el imperfecto de 'estar'."
     }
   ]
 };

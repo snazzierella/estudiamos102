@@ -323,7 +323,109 @@ export function getLevelInfo(stageNum, levelNum, isEarlyBoss = false, translate 
       return {
         title: translate ? "🛡️ Puerta de Revisión (Jefe de Unidad 5) • Review Gate" : "🛡️ Puerta de Revisión (Jefe de Unidad 5)",
         focus: "Boss Battle: Unidad 5 Review Gate",
-        desc: "Comprehensive final evaluation across all Unidad 5 topics: technology vocabulary, imperfect conjugations, preterite vs imperfect usage, indefinite/negative words, and comparisons. Requires 80% (16/20) to master Unidad 5."
+        desc: "Comprehensive final evaluation across all Unidad 5 topics: technology vocabulary, imperfect conjugations, preterite vs imperfect usage, indefinite/negative words, and comparisons. Requires 80% (16/20) to unlock Unidad 6."
+      };
+    }
+  } else if (stageNum === 6) {
+    if (levelNum <= 6) {
+      return {
+        title: translate ? `Fiestas y Celebraciones Modernas (Modern Celebrations) (Pt. ${levelNum})` : `Fiestas y Celebraciones Modernas (Pt. ${levelNum})`,
+        focus: "Parties, Weddings, Quinceañeras & Celebration Actions",
+        desc: "Vocabulary for modern celebrations (los globos, el pastel, el brindis, la boda, la quinceañera, los fuegos artificiales) and party verbs (brindar, casarse, decorar, divertirse)."
+      };
+    } else if (levelNum <= 13) {
+      return {
+        title: translate ? `Aspecto: Descripción vs. Narración (Description vs. Narration) (Pt. ${levelNum - 6})` : `Aspecto: Descripción vs. Narración (Pt. ${levelNum - 6})`,
+        focus: "Imperfect for Background vs. Preterite for Completed Events",
+        desc: "Understanding perfective vs. progressive aspect: using the imperfect for background details, time, age, and weather, and the preterite with sequence markers (primero, luego, de repente)."
+      };
+    } else if (levelNum <= 19) {
+      return {
+        title: translate ? `Combinando Pasados: Simultaneidad e Interrupción (Combining Past Tenses) (Pt. ${levelNum - 13})` : `Combinando Pasados: Simultaneidad e Interrupción (Pt. ${levelNum - 13})`,
+        focus: "Imperfect + Imperfect, Preterite + Preterite & Interruptions",
+        desc: "Combining past tenses naturally: simultaneous ongoing actions with 'mientras', rapid sequential events, ongoing actions interrupted by a sudden preterite event, and completing all 60 unit words by Level 19!"
+      };
+    } else if (levelNum <= 24) {
+      return {
+        title: translate ? `Síntesis de Unidad 6: Maestría Activa (Unidad 6 Active Synthesis) (Pt. ${levelNum - 19})` : `Síntesis de Unidad 6: Maestría Activa (Pt. ${levelNum - 19})`,
+        focus: "100% Active Challenge • Zero Flashcards",
+        desc: "Pure active mastery: narrative past sentence builder puzzles, imperfect vs. preterite aspect decisions, and celebration vocabulary recall with zero flashcards."
+      };
+    } else {
+      return {
+        title: translate ? "🛡️ Puerta de Revisión (Jefe de Unidad 6) • Review Gate" : "🛡️ Puerta de Revisión (Jefe de Unidad 6)",
+        focus: "Boss Battle: Unidad 6 Review Gate",
+        desc: "Comprehensive final evaluation across all Unidad 6 topics: modern celebrations vocabulary, imperfect vs. preterite aspect, simultaneous actions, and interruptions. Requires 80% (16/20) to unlock Unidad 7."
+      };
+    }
+  } else if (stageNum === 7) {
+    if (levelNum <= 6) {
+      return {
+        title: translate ? `Tradiciones y Festivales (Traditions & Festivals) (Pt. ${levelNum})` : `Tradiciones y Festivales (Pt. ${levelNum})`,
+        focus: "Cultural Heritage, Traditional Holidays & Customs",
+        desc: "Vocabulary for traditional holidays and cultural heritage (los antepasados, el Año Nuevo, el Día de los Muertos, el desfile, la costumbre, conmemorar, disfrazarse, heredar)."
+      };
+    } else if (levelNum <= 13) {
+      return {
+        title: translate ? `Emociones y Estados Físicos (Emotions & Physical States) (Pt. ${levelNum - 6})` : `Emociones y Estados Físicos (Pt. ${levelNum - 6})`,
+        focus: "Ongoing States vs. Onset of Emotions & Physical Conditions",
+        desc: "Distinguishing ongoing past conditions (imperfect) from sudden emotional or physical shifts (preterite) with estar, sentirse, ponerse, reflexive emotion verbs, and tener expressions."
+      };
+    } else if (levelNum <= 19) {
+      return {
+        title: translate ? `Verbos sin Acción y Narraciones (Non-Action Verbs & Narrations) (Pt. ${levelNum - 13})` : `Verbos sin Acción y Narraciones (Pt. ${levelNum - 13})`,
+        focus: "Meaning-Changing Verbs (conocer, saber, haber, poder, querer, hacer)",
+        desc: "Mastering subtle meaning shifts between imperfect and preterite in non-action verbs (conocía vs. conocí, sabía vs. supe, había vs. hubo, quería vs. quiso) and completing all 64 unit words by Level 19!"
+      };
+    } else if (levelNum <= 24) {
+      return {
+        title: translate ? `Síntesis de Unidad 7: Maestría Activa (Unidad 7 Active Synthesis) (Pt. ${levelNum - 19})` : `Síntesis de Unidad 7: Maestría Activa (Pt. ${levelNum - 19})`,
+        focus: "100% Active Challenge • Zero Flashcards",
+        desc: "Pure active mastery: full past narrations integrating preterite and imperfect, non-action verb contrasts, and cultural traditions with zero flashcards."
+      };
+    } else {
+      return {
+        title: translate ? "🛡️ Puerta de Revisión (Jefe de Unidad 7) • Review Gate" : "🛡️ Puerta de Revisión (Jefe de Unidad 7)",
+        focus: "Boss Battle: Unidad 7 Review Gate",
+        desc: "Comprehensive final evaluation across all Unidad 7 topics: traditional holidays, emotions and physical states, meaning-changing non-action verbs, and complete narrations. Requires 80% (16/20) to unlock Unidad 8: ¡Gran Final!"
+      };
+    }
+  } else if (stageNum === 8) {
+    if (levelNum <= 5) {
+      return {
+        title: translate ? `Gran Final I: Presente y Rutina Reflexiva (Review & Reflexives) (Pt. ${levelNum})` : `Gran Final I: Presente y Rutina Reflexiva (Pt. ${levelNum})`,
+        focus: "Cumulative Synthesis: Units 1–2 • Zero New Flashcards",
+        desc: "Put-it-all-together review of Repaso 101 & Unidad 2: ser vs. estar, saber vs. conocer, stem-changers, reflexive & reciprocal verbs, and por vs. para."
+      };
+    } else if (levelNum <= 10) {
+      return {
+        title: translate ? `Gran Final II: Pretérito Maestro y Pronombres (Preterite & Pronouns) (Pt. ${levelNum - 5})` : `Gran Final II: Pretérito Maestro y Pronombres (Pt. ${levelNum - 5})`,
+        focus: "Cumulative Synthesis: Units 3–4 • Zero New Flashcards",
+        desc: "Synthesizing regular, sandal, spelling, and irregular u/i/j-stem preterites with personal 'a', direct/indirect/double object pronouns (se lo), and verbs of change."
+      };
+    } else if (levelNum <= 15) {
+      return {
+        title: translate ? `Gran Final III: Imperfecto, Negativos y Comparativos (Imperfect & Comparisons) (Pt. ${levelNum - 10})` : `Gran Final III: Imperfecto, Negativos y Comparativos (Pt. ${levelNum - 10})`,
+        focus: "Cumulative Synthesis: Unit 5 • Zero New Flashcards",
+        desc: "Combining imperfect descriptions, double negatives (no... nada/nadie/ningún), and equality/inequality comparisons (tan/tanto/más de/mayor/mejor)."
+      };
+    } else if (levelNum <= 20) {
+      return {
+        title: translate ? `Gran Final IV: Aspecto Narrativo y Verbos sin Acción (Aspect & Statives) (Pt. ${levelNum - 15})` : `Gran Final IV: Aspecto Narrativo y Verbos sin Acción (Pt. ${levelNum - 15})`,
+        focus: "Cumulative Synthesis: Units 6–7 • Zero New Flashcards",
+        desc: "Mastering simultaneous vs. interrupted past actions and stative meaning shifts (conocía vs. conocí, sabía vs. supe, había vs. hubo, quería vs. quiso)."
+      };
+    } else if (levelNum <= 24) {
+      return {
+        title: translate ? `Gran Final V: Síntesis Total de Español 102 (Full Course Synthesis) (Pt. ${levelNum - 20})` : `Gran Final V: Síntesis Total de Español 102 (Pt. ${levelNum - 20})`,
+        focus: "100% Put-It-All-Together Mastery • Zero New Flashcards",
+        desc: "Ultimate multi-unit challenges integrating reflexives, double object pronouns, preterite vs. imperfect, and cultural/travel/shopping vocabulary in one place."
+      };
+    } else {
+      return {
+        title: translate ? "👑 Gran Final: Examen Maestro de Español 102 • Final Boss" : "👑 Gran Final: Examen Maestro de Español 102",
+        focus: "Final Boss Battle: Complete Spanish 102 Capstone",
+        desc: "The ultimate Put-It-All-Together capstone challenge across all 7 units of Spanish 102. Requires 80% (16/20) to earn the Maestro de Estudiamos 102 crown!"
       };
     }
   }

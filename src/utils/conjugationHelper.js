@@ -3055,6 +3055,7 @@ export const CONTRAST_QUESTIONS = {
       englishMeaning: "I do not know the correct answer to the question.",
       choices: ["sé", "conozco", "sabe", "conocemos"],
       correct: "sé",
+      hint: "Knowing a concrete fact or answer uses the irregular 1st person singular of saber.",
       ruleExplanation: "Use 'saber' for facts, data, or concrete information. The irregular 'yo' form is 'sé'.",
       ruleExplanationEs: "Usa 'saber' para hechos, datos o información concreta. La forma irregular en 'yo' es 'sé'."
     },
@@ -3064,6 +3065,7 @@ export const CONTRAST_QUESTIONS = {
       englishMeaning: "We know the new female math teacher.",
       choices: ["conocemos", "sabemos", "conozco", "saben"],
       correct: "conocemos",
+      hint: "Being acquainted with a person (marked by personal 'a') uses the 1st person plural of conocer.",
       ruleExplanation: "Use 'conocer' (+ personal 'a') to express familiarity or acquaintance with people or places.",
       ruleExplanationEs: "Usa 'conocer' (+ 'a' personal) para indicar familiaridad o conocimiento de personas y lugares."
     },
@@ -3073,6 +3075,7 @@ export const CONTRAST_QUESTIONS = {
       englishMeaning: "Do you know how to play the piano or the guitar?",
       choices: ["sabes", "conoces", "sabe", "conoce"],
       correct: "sabes",
+      hint: "Expressing how to perform a learned skill (+ infinitive) uses 2nd person singular of saber.",
       ruleExplanation: "Use 'saber' (+ infinitive) to express learned skills or abilities ('to know how to do something').",
       ruleExplanationEs: "Usa 'saber' (+ infinitivo) para habilidades aprendidas ('to know how to do something')."
     },
@@ -3082,6 +3085,7 @@ export const CONTRAST_QUESTIONS = {
       englishMeaning: "My brother is a doctor at the general hospital.",
       choices: ["es", "está", "son", "están"],
       correct: "es",
+      hint: "Professions and occupations use the verb for inherent identity (DOCTOR).",
       ruleExplanation: "Use 'ser' for professions, identity, and essential characteristics.",
       ruleExplanationEs: "Usa 'ser' para profesiones, identidad y características esenciales."
     },
@@ -3091,6 +3095,7 @@ export const CONTRAST_QUESTIONS = {
       englishMeaning: "The library is next to the student center.",
       choices: ["está", "es", "están", "son"],
       correct: "está",
+      hint: "Physical location of a building always uses the verb for position/location (PLACE).",
       ruleExplanation: "Use 'estar' for geographical location and physical position, even of permanent buildings.",
       ruleExplanationEs: "Usa 'estar' para ubicación geográfica y posición física, incluso de edificios permanentes."
     },
@@ -3100,6 +3105,7 @@ export const CONTRAST_QUESTIONS = {
       englishMeaning: "Today the students are very tired because of the exam.",
       choices: ["están", "son", "está", "es"],
       correct: "están",
+      hint: "Temporary physical fatigue ('muy cansados') with a plural subject uses estar.",
       ruleExplanation: "Use 'estar' for temporary, physical, or changing emotional conditions and states.",
       ruleExplanationEs: "Usa 'estar' para estados temporales, físicos o emocionales cambiantes."
     }
@@ -3113,6 +3119,7 @@ export const CONTRAST_QUESTIONS = {
       englishMeaning: "I studied Spanish for two hours last night in my room.",
       choices: ["por", "para"],
       correct: "por",
+      hint: "Duration of time ('dos horas') uses the preposition of cause, route, or time span.",
       ruleExplanation: "Use 'por' to express duration of time ('for 2 hours').",
       ruleExplanationEs: "Usa 'por' para expresar duración de tiempo ('for 2 hours')."
     },
@@ -3122,6 +3129,7 @@ export const CONTRAST_QUESTIONS = {
       englishMeaning: "I have to hand in this essay by Friday at three.",
       choices: ["para", "por"],
       correct: "para",
+      hint: "A specific future deadline or due date ('el viernes') uses the forward-looking preposition.",
       ruleExplanation: "Use 'para' to indicate a specific deadline or due date ('by/for Friday').",
       ruleExplanationEs: "Usa 'para' para indicar una fecha límite o plazo específico ('by/for Friday')."
     },
@@ -3131,6 +3139,7 @@ export const CONTRAST_QUESTIONS = {
       englishMeaning: "I paid forty dollars for this wool jacket.",
       choices: ["por", "para"],
       correct: "por",
+      hint: "Price or financial exchange ('cuarenta dólares') uses the preposition of exchange.",
       ruleExplanation: "Use 'por' to indicate exchanges, price, or money paid ('in exchange for').",
       ruleExplanationEs: "Usa 'por' para indicar intercambios, precios o dinero pagado (exchange / price)."
     },
@@ -3140,6 +3149,7 @@ export const CONTRAST_QUESTIONS = {
       englishMeaning: "I bought this medicine at the pharmacy for my grandmother.",
       choices: ["para", "por"],
       correct: "para",
+      hint: "The intended recipient or beneficiary ('mi abuela') uses the goal-oriented preposition.",
       ruleExplanation: "Use 'para' to indicate the recipient or final beneficiary of an action ('for whom').",
       ruleExplanationEs: "Usa 'para' para indicar el receptor o beneficiario final de una acción (recipient / beneficiary)."
     },
@@ -3149,6 +3159,7 @@ export const CONTRAST_QUESTIONS = {
       englishMeaning: "I exercise every morning in order to have good health.",
       choices: ["para", "por"],
       correct: "para",
+      hint: "Purpose or goal followed directly by an infinitive ('in order to') uses the forward-looking preposition.",
       ruleExplanation: "Use 'para' (+ infinitive) to express purpose or goal ('in order to').",
       ruleExplanationEs: "Usa 'para' (+ infinitivo) para expresar propósito o meta ('in order to' / purpose)."
     },
@@ -3158,6 +3169,7 @@ export const CONTRAST_QUESTIONS = {
       englishMeaning: "The ambulance arrived at the hospital via/through the central highway.",
       choices: ["por", "para"],
       correct: "por",
+      hint: "Route, path, or travel along/through a highway ('la autopista') uses the preposition of trajectory.",
       ruleExplanation: "Use 'por' to indicate the route, path, or means of transportation/communication ('through / by').",
       ruleExplanationEs: "Usa 'por' para indicar la ruta, vía o medio de transporte/comunicación ('through / by')."
     },
@@ -3167,6 +3179,7 @@ export const CONTRAST_QUESTIONS = {
       englishMeaning: "The high-speed train departs for Seville at ten.",
       choices: ["para", "por"],
       correct: "para",
+      hint: "Physical destination ('headed toward Seville') uses the goal-oriented preposition.",
       ruleExplanation: "Use 'para' to indicate the final physical destination of travel ('headed for / bound for').",
       ruleExplanationEs: "Usa 'para' para indicar el destino final de un viaje (destination: 'bound for')."
     },
@@ -3176,6 +3189,7 @@ export const CONTRAST_QUESTIONS = {
       englishMeaning: "I have a high fever and headache, that is why I am not going to work.",
       choices: ["por", "para"],
       correct: "por",
+      hint: "The cause/reason idiom meaning 'therefore / that is why' pairs with 'eso'.",
       ruleExplanation: "The fixed idiom is 'por eso' ('that is why / therefore').",
       ruleExplanationEs: "La locución fija es 'por eso' (that's why / therefore)."
     },
@@ -3185,6 +3199,7 @@ export const CONTRAST_QUESTIONS = {
       englishMeaning: "After waiting at the clinic, at last the doctor saw me.",
       choices: ["por", "para"],
       correct: "por",
+      hint: "Fixed idiomatic expression meaning 'at last / finally' pairs with 'fin'.",
       ruleExplanation: "The fixed expression is 'por fin' ('at last / finally').",
       ruleExplanationEs: "La expresión fija es 'por fin' (at last / finally)."
     },
@@ -3194,6 +3209,7 @@ export const CONTRAST_QUESTIONS = {
       englishMeaning: "I carry pills in my bag, just in case my allergies act up.",
       choices: ["por", "para"],
       correct: "por",
+      hint: "Fixed idiomatic expression meaning 'just in case' pairs with 'si acaso'.",
       ruleExplanation: "The idiomatic phrase is 'por si acaso' ('just in case').",
       ruleExplanationEs: "La locución idiomática es 'por si acaso' (just in case)."
     },
@@ -3203,6 +3219,7 @@ export const CONTRAST_QUESTIONS = {
       englishMeaning: "To begin with, you should rest and drink plenty of warm water.",
       choices: ["Para", "Por"],
       correct: "Para",
+      hint: "Fixed introductory phrase meaning 'to begin with' (+ infinitive 'empezar').",
       ruleExplanation: "The fixed phrase is 'Para empezar' ('to begin with / for starters').",
       ruleExplanationEs: "La locución fija es 'Para empezar' (to begin with / for starters)."
     },
@@ -3212,6 +3229,7 @@ export const CONTRAST_QUESTIONS = {
       englishMeaning: "My brother does not like going to the dentist at all.",
       choices: ["para", "por"],
       correct: "para",
+      hint: "Emphatic negative expression meaning 'not at all' pairs with 'nada'.",
       ruleExplanation: "The emphatic negative idiom is 'para nada' ('not at all').",
       ruleExplanationEs: "La locución enfática negativa es 'para nada' (not at all)."
     },
@@ -3221,6 +3239,7 @@ export const CONTRAST_QUESTIONS = {
       englishMeaning: "This hot chamomile tea is for me.",
       choices: ["para", "por"],
       correct: "para",
+      hint: "Recipient/beneficiary with a prepositional pronoun ('mí').",
       ruleExplanation: "Use 'para' with prepositional pronouns to indicate the recipient/opinion ('para mí' with accent).",
       ruleExplanationEs: "Usa 'para' con pronombres preposicionales para indicar el destinatario ('para mí' con tilde)."
     },
@@ -3230,6 +3249,7 @@ export const CONTRAST_QUESTIONS = {
       englishMeaning: "The two friends hugged each other upon saying goodbye.",
       choices: ["uno", "mismo", "propio", "otro"],
       correct: "uno",
+      hint: "Reciprocal mutual action ('each other') uses the masculine indefinite pronoun paired with 'al otro'.",
       ruleExplanation: "The phrase 'el uno al otro' explicitly clarifies that the action is reciprocal between two subjects ('each other').",
       ruleExplanationEs: "La frase 'el uno al otro' clarifica explícitamente que la acción es recíproca entre dos sujetos."
     },
@@ -3239,6 +3259,7 @@ export const CONTRAST_QUESTIONS = {
       englishMeaning: "The patient looked at himself in the bathroom mirror.",
       choices: ["mismo", "uno", "otro", "propio"],
       correct: "mismo",
+      hint: "True reflexive action ('himself') uses the emphatic intensifier paired with 'a sí'.",
       ruleExplanation: "The phrase 'a sí mismo' clarifies that the action is reflexive (the subject acts on themselves).",
       ruleExplanationEs: "La frase 'a sí mismo' clarifica que la acción es reflexiva (el sujeto actúa sobre sí mismo)."
     }
@@ -3516,6 +3537,7 @@ export const CONTRAST_QUESTIONS = {
       englishMeaning: "When the receptionist lost the reservation, the guest became furious.",
       choices: ["puso", "volvió", "hizo", "llegó"],
       correct: "puso",
+      hint: "A sudden, temporary emotional reaction uses the irregular u-stem preterite of ponerse.",
       ruleExplanation: "Use 'ponerse' for sudden, temporary, and involuntary changes in emotional or physical state.",
       ruleExplanationEs: "Usa 'ponerse' para cambios de estado emocional o físico rápidos, pasajeros e involuntarios."
     },
@@ -3525,6 +3547,7 @@ export const CONTRAST_QUESTIONS = {
       englishMeaning: "My dog becomes completely crazy when he hears loud thunder.",
       choices: ["vuelve", "pone", "hace", "llega"],
       correct: "vuelve",
+      hint: "A drastic or extreme change in behavior ('completely crazy') uses volverse.",
       ruleExplanation: "Use 'volverse' for radical transformations or drastic changes in behavior or mental disposition.",
       ruleExplanationEs: "Usa 'volverse' para transformaciones extremas o cambios drásticos de conducta o estado mental."
     },
@@ -3534,6 +3557,7 @@ export const CONTRAST_QUESTIONS = {
       englishMeaning: "After studying ten years in medical school, she became a surgeon.",
       choices: ["hizo", "puso", "volvió", "dio"],
       correct: "hizo",
+      hint: "Becoming a profession through study and conscious effort uses hacerse.",
       ruleExplanation: "Use 'hacerse' for changes in profession, religion, or status requiring conscious effort, study, and time.",
       ruleExplanationEs: "Usa 'hacerse' para cambios de profesión o estatus que requieren esfuerzo consciente, estudio y tiempo."
     },
@@ -3543,6 +3567,7 @@ export const CONTRAST_QUESTIONS = {
       englishMeaning: "I only realized that I didn't have my passport upon arriving at the airport.",
       choices: ["di", "realicé", "hice", "puse"],
       correct: "di",
+      hint: "Mentally realizing a fact uses the reflexive idiom 'darse cuenta de' in 1st person preterite.",
       ruleExplanation: "Use 'darse cuenta de' to mentally realize or become aware of a fact ('me di cuenta').",
       ruleExplanationEs: "Usa 'darse cuenta de' para percatarse o darse cuenta mentalmente de un hecho ('me di cuenta')."
     },
@@ -3552,6 +3577,7 @@ export const CONTRAST_QUESTIONS = {
       englishMeaning: "The architect fulfilled his great dream of building the eco-friendly hotel.",
       choices: ["realizó", "se dio cuenta de", "se puso", "se volvió"],
       correct: "realizó",
+      hint: "Fulfilling or carrying out a dream or project uses the false cognate verb in 3rd person preterite.",
       ruleExplanation: "False cognate! 'Realizar' means to fulfill, carry out, or achieve a project or dream (to fulfill / achieve).",
       ruleExplanationEs: "¡Cognado falso! 'Realizar' significa cumplir, llevar a cabo o materializar un proyecto o sueño (to fulfill / achieve)."
     },
@@ -3561,6 +3587,7 @@ export const CONTRAST_QUESTIONS = {
       englishMeaning: "Did you give the tickets to the tourist? —Yes, I already gave them to him at the counter.",
       choices: ["se los", "le los", "les los", "se las"],
       correct: "se los",
+      hint: "Replace 'le' before a 3rd person masculine plural direct object pronoun ('los billetes') to avoid 'le los'.",
       ruleExplanation: "Mandatory rule: When 'le' or 'les' appears before 'lo/la/los/las', it changes phonetically to 'se' ('se los', never 'le los').",
       ruleExplanationEs: "Regla obligatoria: Cuando 'le' o 'les' se encuentra antes de 'lo/la/los/las', cambia por fonética a 'se'."
     },
@@ -3570,6 +3597,7 @@ export const CONTRAST_QUESTIONS = {
       englishMeaning: "Can you show us the sculpture? —Yes, gladly I will show it to you (plural) right now.",
       choices: ["se la", "nos la", "le la", "os lo"],
       correct: "se la",
+      hint: "When answering 'ustedes', indirect 'les' shifts before feminine singular direct object 'la escultura'.",
       ruleExplanation: "'A ustedes' (indirect pronoun le/les) changes to 'se' before the direct object 'la' ('se la muestro').",
       ruleExplanationEs: "'A ustedes' (indirecto le/les) cambia a 'se' antes del objeto directo 'la' ('se la muestro')."
     },
@@ -3579,6 +3607,7 @@ export const CONTRAST_QUESTIONS = {
       englishMeaning: "Mom has my boarding pass and is going to give it to me at security.",
       choices: ["dármela", "darle la", "darsela", "me la dar"],
       correct: "dármela",
+      hint: "Attach Indirect ('me') + Direct ('la' for tarjeta) to the infinitive 'dar' with a written accent.",
       ruleExplanation: "When attaching two pronouns to the end of an infinitive, keep Indirect + Direct order and add a written accent: dármela.",
       ruleExplanationEs: "Al adjuntar dos pronombres al final de un infinitivo, se conserva el orden Indirecto + Directo y se añade tilde: dármela."
     },
@@ -3588,6 +3617,7 @@ export const CONTRAST_QUESTIONS = {
       englishMeaning: "Yesterday we walked throughout the historic city for three hours.",
       choices: ["anduvimos", "andamos", "anduvisteis", "andaron"],
       correct: "anduvimos",
+      hint: "Andar uses an irregular u-stem ('anduv-') with unaccented preterite endings for 'nosotros'.",
       ruleExplanation: "The verb andar has the irregular preterite stem 'anduv-': anduvimos (no written accent).",
       ruleExplanationEs: "El verbo andar tiene raíz irregular 'anduv-' en pretérito: anduvimos (sin tilde)."
     },
@@ -3597,8 +3627,129 @@ export const CONTRAST_QUESTIONS = {
       englishMeaning: "The taxi driver drove very carefully toward the airport.",
       choices: ["condujo", "condució", "conduje", "condujeron"],
       correct: "condujo",
+      hint: "Verbs ending in -ducir use an irregular j-stem in 3rd person singular preterite without an accent.",
       ruleExplanation: "Verbs ending in -ducir have 'j' stems in the preterite: condujo (3rd person singular, no written accent).",
       ruleExplanationEs: "Los verbos en -ducir tienen raíz en 'j' en el pretérito: condujo (3ª pers. sing. sin tilde)."
+    },
+    {
+      contrastPair: "To Become (Llegar a ser)",
+      sentenceWithBlank: "Tras veinte años de esfuerzo en la aerolínea, nuestro tío [_____] piloto.",
+      englishMeaning: "After twenty years of effort at the airline, our uncle eventually became a pilot.",
+      choices: ["llegó a ser", "se puso", "se volvió", "se dio cuenta de"],
+      correct: "llegó a ser",
+      hint: "Gradual culmination of a long-term career ambition uses the three-word phrase.",
+      ruleExplanation: "Use 'llegar a ser' for the culmination of a long journey, career, or ambition.",
+      ruleExplanationEs: "Usa 'llegar a ser' para la culminación de una larga trayectoria o meta profesional."
+    },
+    {
+      contrastPair: "Pronombres Dobles (me lo / te la)",
+      sentenceWithBlank: "¿Te dio el agente tu pasaporte? —Sí, [_____] dio antes de abordar.",
+      englishMeaning: "Did the agent give you your passport? —Yes, he gave it to me before boarding.",
+      choices: ["me lo", "te lo", "se lo", "me la"],
+      correct: "me lo",
+      hint: "Indirect pronoun for 'yo' + masculine singular direct pronoun for 'el pasaporte'.",
+      ruleExplanation: "Indirect 'me' precedes masculine singular direct 'lo' before the conjugated verb ('me lo dio').",
+      ruleExplanationEs: "El indirecto 'me' precede al directo masculino singular 'lo' antes del verbo conjugado ('me lo dio')."
+    },
+    {
+      contrastPair: "Pronombres Dobles (nos las)",
+      sentenceWithBlank: "¿Quién les mostró las habitaciones a ustedes? —La recepcionista [_____] mostró.",
+      englishMeaning: "Who showed you all the rooms? —The receptionist showed them to us.",
+      choices: ["nos las", "se las", "nos los", "les las"],
+      correct: "nos las",
+      hint: "Indirect pronoun for 'nosotros' + feminine plural direct pronoun for 'las habitaciones'.",
+      ruleExplanation: "'Nos' does not change to 'se' before 'las' — only 'le/les' changes to 'se'.",
+      ruleExplanationEs: "'Nos' no cambia a 'se' delante de 'las'; solo 'le/les' cambia a 'se'."
+    },
+    {
+      contrastPair: "Pretérito Irregular Radical (Estar)",
+      sentenceWithBlank: "El verano pasado yo [_____] en un hotel pequeño cerca de la estación.",
+      englishMeaning: "Last summer I was in a small hotel near the station.",
+      choices: ["estuve", "estaba", "estuvo", "estoy"],
+      correct: "estuve",
+      hint: "1st person singular irregular u-stem preterite of estar (no written accent).",
+      ruleExplanation: "Estar uses irregular stem 'estuv-' with unaccented '-e' in 'yo' preterite.",
+      ruleExplanationEs: "Estar usa la raíz irregular 'estuv-' con '-e' sin tilde en la forma 'yo' del pretérito."
+    },
+    {
+      contrastPair: "Pretérito Irregular Radical (Tener)",
+      sentenceWithBlank: "Por la tormenta, los pasajeros [_____] que esperar tres horas en la puerta.",
+      englishMeaning: "Because of the storm, the passengers had to wait three hours at the gate.",
+      choices: ["tuvieron", "tenían", "tuvo", "tuvimos"],
+      correct: "tuvieron",
+      hint: "3rd person plural irregular u-stem preterite of tener.",
+      ruleExplanation: "Tener uses irregular stem 'tuv-' + '-ieron' in 3rd person plural preterite.",
+      ruleExplanationEs: "Tener usa la raíz irregular 'tuv-' + '-ieron' en 3ª persona plural del pretérito."
+    },
+    {
+      contrastPair: "Pretérito Irregular Radical (Hacer)",
+      sentenceWithBlank: "Ayer el botones [_____] todo lo posible para subir nuestras maletas.",
+      englishMeaning: "Yesterday the bellhop did everything possible to bring up our suitcases.",
+      choices: ["hizo", "hacía", "hice", "hicieron"],
+      correct: "hizo",
+      hint: "3rd person singular i-stem preterite of hacer changes 'c' to 'z' before 'o'.",
+      ruleExplanation: "In 3rd person singular preterite, 'hacer' changes c -> z to keep the soft /s/ sound.",
+      ruleExplanationEs: "En 3ª persona singular del pretérito, 'hacer' cambia c -> z para mantener el sonido suave."
+    },
+    {
+      contrastPair: "Pretérito Irregular Radical (Querer)",
+      sentenceWithBlank: "Yo [_____] cambiar mi asiento de ventanilla, pero el vuelo estaba lleno.",
+      englishMeaning: "I tried to change my window seat, but the flight was full.",
+      choices: ["quise", "quería", "quiso", "quisimos"],
+      correct: "quise",
+      hint: "1st person singular i-stem preterite of querer (no written accent).",
+      ruleExplanation: "Querer uses irregular stem 'quis-' with unaccented '-e' in 1st person singular preterite.",
+      ruleExplanationEs: "Querer usa la raíz irregular 'quis-' con '-e' sin tilde en 1ª persona singular."
+    },
+    {
+      contrastPair: "Pretérito Irregular Radical (Venir)",
+      sentenceWithBlank: "¿A qué hora [_____] ustedes de la excursión al museo?",
+      englishMeaning: "At what time did you all come back from the museum excursion?",
+      choices: ["vinieron", "venían", "vino", "vinimos"],
+      correct: "vinieron",
+      hint: "3rd person plural i-stem preterite of venir for 'ustedes'.",
+      ruleExplanation: "Venir uses irregular stem 'vin-' + '-ieron' for ellos/ustedes in the preterite.",
+      ruleExplanationEs: "Venir usa la raíz irregular 'vin-' + '-ieron' para ellos/ustedes en pretérito."
+    },
+    {
+      contrastPair: "Pretérito Irregular Radical (Decir - J-stem)",
+      sentenceWithBlank: "Las empleadas de la aduana nos [_____] que abriéramos la maleta.",
+      englishMeaning: "The customs employees told us to open the suitcase.",
+      choices: ["dijeron", "dijieron", "dijo", "decían"],
+      correct: "dijeron",
+      hint: "J-stem verbs drop the 'i' in the 3rd person plural ending (-eron).",
+      ruleExplanation: "Decir uses j-stem 'dij-' and drops 'i' in 3rd person plural (never *dijieron*).",
+      ruleExplanationEs: "Decir usa la raíz 'dij-' y omite la 'i' en 3ª persona plural (nunca *dijieron*)."
+    },
+    {
+      contrastPair: "Pretérito Irregular Radical (Traer - J-stem)",
+      sentenceWithBlank: "Mis amigos me [_____] recuerdos típicos de su viaje a Oaxaca.",
+      englishMeaning: "My friends brought me typical souvenirs from their trip to Oaxaca.",
+      choices: ["trajeron", "trajieron", "trajo", "traían"],
+      correct: "trajeron",
+      hint: "J-stem verb traer drops the 'i' in 3rd person plural preterite.",
+      ruleExplanation: "Traer uses j-stem 'traj-' and takes '-eron' (without 'i') in 3rd person plural.",
+      ruleExplanationEs: "Traer usa la raíz 'traj-' y toma '-eron' (sin 'i') en 3ª persona plural."
+    },
+    {
+      contrastPair: "Pretérito Irregular Radical (Poder)",
+      sentenceWithBlank: "Por suerte nosotros [_____] abordar el avión antes de que cerraran la puerta.",
+      englishMeaning: "Luckily we managed to board the plane before they closed the gate.",
+      choices: ["pudimos", "podíamos", "pudo", "pudieron"],
+      correct: "pudimos",
+      hint: "1st person plural u-stem preterite of poder.",
+      ruleExplanation: "Poder uses irregular stem 'pud-' + '-imos' in 1st person plural preterite.",
+      ruleExplanationEs: "Poder usa la raíz irregular 'pud-' + '-imos' en 1ª persona plural del pretérito."
+    },
+    {
+      contrastPair: "Pretérito Irregular Radical (Poner)",
+      sentenceWithBlank: "¿Dónde [_____] tú las llaves de la habitación del hotel?",
+      englishMeaning: "Where did you put the keys to the hotel room?",
+      choices: ["pusiste", "ponías", "puso", "puse"],
+      correct: "pusiste",
+      hint: "2nd person singular u-stem preterite of poner.",
+      ruleExplanation: "Poner uses irregular stem 'pus-' + '-iste' for 'tú' in the preterite.",
+      ruleExplanationEs: "Poner usa la raíz irregular 'pus-' + '-iste' para 'tú' en pretérito."
     }
   ],
 
@@ -4427,6 +4578,288 @@ export const CONTRAST_QUESTIONS = {
       hint: "Describing an ongoing emotional state as background before a change occurs.",
       ruleExplanation: "Ongoing emotional background states ('was shy') use the imperfect of 'estar'.",
       ruleExplanationEs: "Los estados emocionales de fondo ('estaba cohibido') usan el imperfecto de 'estar'."
+    }
+  ],
+  8: [
+    {
+      contrastPair: "Ser vs Estar (Ubicación vs Origen)",
+      sentenceWithBlank: "El Museo del Prado [_____] en Madrid, pero muchos de sus cuadros son de otros países.",
+      englishMeaning: "The Prado Museum is in Madrid, but many of its paintings are from other countries.",
+      choices: ["está", "es", "son", "están"],
+      correct: "está",
+      hint: "Geographical location of a building uses estar (PLACE), even though it is permanent.",
+      ruleExplanation: "Use 'estar' for physical/geographical location, even for permanent landmarks.",
+      ruleExplanationEs: "Usa 'estar' para ubicación física o geográfica, incluso para monumentos permanentes."
+    },
+    {
+      contrastPair: "Saber vs Conocer (Presente)",
+      sentenceWithBlank: "¿[_____] tú dónde queda la tienda de artesanías tradicionales?",
+      englishMeaning: "Do you know where the traditional handicrafts store is located?",
+      choices: ["Sabes", "Conoces", "Conoce", "Sabe"],
+      correct: "Sabes",
+      hint: "Knowing a piece of information or fact ('where something is') uses 2nd person singular of saber.",
+      ruleExplanation: "Use 'saber' for facts and information ('knowing where something is'), not 'conocer'.",
+      ruleExplanationEs: "Usa 'saber' para hechos e información ('saber dónde está algo'), no 'conocer'."
+    },
+    {
+      contrastPair: "Por vs Para (Intercambio vs Propósito)",
+      sentenceWithBlank: "Pagué sesenta dólares [_____] este boleto de tren para llegar a tiempo.",
+      englishMeaning: "I paid sixty dollars for this train ticket in order to arrive on time.",
+      choices: ["por", "para", "de", "con"],
+      correct: "por",
+      hint: "Money paid in exchange for an item uses the exchange preposition.",
+      ruleExplanation: "Financial exchange ('sixty dollars in exchange for') uses 'por'; purpose ('para llegar') uses 'para'.",
+      ruleExplanationEs: "El intercambio económico ('sesenta dólares por') usa 'por'; el propósito ('para llegar') usa 'para'."
+    },
+    {
+      contrastPair: "Por vs Para (Destinatario)",
+      sentenceWithBlank: "Guardamos las doce uvas en el refrigerador [_____] nuestra abuela.",
+      englishMeaning: "We saved the twelve grapes in the refrigerator for our grandmother.",
+      choices: ["para", "por", "a", "sin"],
+      correct: "para",
+      hint: "Intended recipient or beneficiary ('for whom') uses the goal-oriented preposition.",
+      ruleExplanation: "Use 'para' to indicate the recipient or beneficiary of an action.",
+      ruleExplanationEs: "Usa 'para' para indicar el destinatario o beneficiario de una acción."
+    },
+    {
+      contrastPair: "Personal 'a' vs Sin Preposición",
+      sentenceWithBlank: "Ayer acompañamos [_____] los invitados internacionales al salón de fiestas.",
+      englishMeaning: "Yesterday we accompanied the international guests to the banquet hall.",
+      choices: ["a", "— (sin preposición)", "para", "por"],
+      correct: "a",
+      hint: "Specific human beings acting as the direct object require the personal preposition.",
+      ruleExplanation: "Specific people as direct objects ('los invitados') require the personal 'a'.",
+      ruleExplanationEs: "Las personas específicas como objeto directo ('los invitados') requieren la 'a' personal."
+    },
+    {
+      contrastPair: "Objeto Directo vs Indirecto",
+      sentenceWithBlank: "¿Probaste los bocadillos de queso? —Sí, [_____] comí todos antes de la cena.",
+      englishMeaning: "Did you try the cheese appetizers? —Yes, I ate them all before dinner.",
+      choices: ["los", "les", "las", "lo"],
+      correct: "los",
+      hint: "Match the masculine plural direct object noun for the cheese appetizers.",
+      ruleExplanation: "'Los bocadillos' is masculine plural direct object, replaced by 'los' (never 'les').",
+      ruleExplanationEs: "'Los bocadillos' es objeto directo masculino plural; se reemplaza por 'los' (nunca 'les')."
+    },
+    {
+      contrastPair: "Pronombres Dobles (se lo / se la)",
+      sentenceWithBlank: "El guía le explicó la leyenda al turista y [_____] contó con mucha emoción.",
+      englishMeaning: "The guide explained the legend to the tourist and told it to him with great emotion.",
+      choices: ["se la", "le la", "se lo", "la se"],
+      correct: "se la",
+      hint: "Indirect 'le' shifts before feminine singular direct object 'la leyenda'.",
+      ruleExplanation: "'Le' + 'la' becomes 'se la' before the conjugated verb.",
+      ruleExplanationEs: "'Le' + 'la' cambia a 'se la' antes del verbo conjugado."
+    },
+    {
+      contrastPair: "Pretérito Ortográfico (-gar)",
+      sentenceWithBlank: "Anoche yo [_____] al hotel a medianoche porque el vuelo se retrasó.",
+      englishMeaning: "Last night I arrived at the hotel at midnight because the flight was delayed.",
+      choices: ["llegué", "llegé", "llegó", "llegaba"],
+      correct: "llegué",
+      hint: "1st person singular preterite of -gar verbs inserts 'u' before 'é' to keep the hard /g/ sound.",
+      ruleExplanation: "-gar verbs change g -> gu before 'e' in the 'yo' preterite: llegué.",
+      ruleExplanationEs: "Los verbos en -gar cambian g -> gu delante de 'e' en 'yo' pretérito: llegué."
+    },
+    {
+      contrastPair: "Pretérito Sandalia (-ir e->i)",
+      sentenceWithBlank: "En el banquete, los meseros [_____] el pastel de bodas después del brindis.",
+      englishMeaning: "At the banquet, the waiters served the wedding cake after the toast.",
+      choices: ["sirvieron", "servieron", "sirven", "sirvió"],
+      correct: "sirvieron",
+      hint: "3rd person plural preterite of -ir verb servir undergoes the sandal e -> i shift.",
+      ruleExplanation: "-ir sandal verbs shift e -> i in 3rd person preterite: sirvieron.",
+      ruleExplanationEs: "Los verbos sandalia en -ir cambian e -> i en 3ª persona del pretérito: sirvieron."
+    },
+    {
+      contrastPair: "Pretérito: Sin Cambio en -er",
+      sentenceWithBlank: "Ayer mis hermanos [_____] las chaquetas apretadas a la tienda de ropa.",
+      englishMeaning: "Yesterday my brothers returned the tight jackets to the clothing store.",
+      choices: ["devolvieron", "devuelvieron", "volvieron", "devolvían"],
+      correct: "devolvieron",
+      hint: "Returning merchandise uses devolver, and -er verbs NEVER stem-change in the preterite.",
+      ruleExplanation: "-er verbs retain their regular stem in the preterite (devolvieron, never *devuelvieron*).",
+      ruleExplanationEs: "Los verbos en -er conservan su raíz regular en pretérito (devolvieron, nunca *devuelvieron*)."
+    },
+    {
+      contrastPair: "Pretérito Reflexivo (Probarse vs Vestirse)",
+      sentenceWithBlank: "Para la ceremonia, Elena [_____] de blanco y se miró en el espejo.",
+      englishMeaning: "For the ceremony, Elena dressed in white and looked at herself in the mirror.",
+      choices: ["se vistió", "se vestió", "vistió", "se viste"],
+      correct: "se vistió",
+      hint: "Combine reflexive 'se' with the 3rd person singular e -> i sandal preterite of vestirse.",
+      ruleExplanation: "Vestirse takes reflexive 'se' and sandal stem change e -> i in 3rd person: se vistió.",
+      ruleExplanationEs: "Vestirse lleva 'se' reflexivo y cambio sandalia e -> i en 3ª persona: se vistió."
+    },
+    {
+      contrastPair: "To Become (Ponerse vs Volverse vs Hacerse)",
+      sentenceWithBlank: "Después de años de práctica y estudio, mi primo [_____] arquitecto.",
+      englishMeaning: "After years of practice and study, my cousin became an architect.",
+      choices: ["se hizo", "se puso", "se volvió", "llegó"],
+      correct: "se hizo",
+      hint: "Achieving a profession through conscious study and effort uses hacerse.",
+      ruleExplanation: "Professions and statuses achieved with effort use 'hacerse' ('se hizo arquitecto').",
+      ruleExplanationEs: "Las profesiones logradas con esfuerzo usan 'hacerse' ('se hizo arquitecto')."
+    },
+    {
+      contrastPair: "To Realize (Darse cuenta de vs Realizar)",
+      sentenceWithBlank: "Al abrir la maleta, me [_____] cuenta de que olvidé mis calcetines.",
+      englishMeaning: "Upon opening the suitcase, I realized that I forgot my socks.",
+      choices: ["di", "realicé", "puse", "hice"],
+      correct: "di",
+      hint: "Mentally noticing or realizing something uses 'darse cuenta de' in 1st person preterite.",
+      ruleExplanation: "'Darse cuenta de' means to mentally realize ('me di cuenta de'); 'realizar' means to fulfill/carry out.",
+      ruleExplanationEs: "'Darse cuenta de' significa percatarse ('me di cuenta de'); 'realizar' es llevar a cabo."
+    },
+    {
+      contrastPair: "Pretérito Irregular (J-stem)",
+      sentenceWithBlank: "Los testigos le [_____] al policía exactamente lo que vieron en el salón.",
+      englishMeaning: "The witnesses told the police officer exactly what they saw in the hall.",
+      choices: ["dijeron", "dijieron", "decían", "dijo"],
+      correct: "dijeron",
+      hint: "J-stem verb decir drops the 'i' in 3rd person plural (-eron).",
+      ruleExplanation: "J-stem preterites drop 'i' in ellos/ustedes: dijeron (never *dijieron*).",
+      ruleExplanationEs: "Los pretéritos en 'j' omiten la 'i' en ellos/ustedes: dijeron (nunca *dijieron*)."
+    },
+    {
+      contrastPair: "Imperfecto Habitual vs Pretérito",
+      sentenceWithBlank: "Cuando éramos jóvenes, nosotros siempre [_____] el Año Nuevo en casa de los abuelos.",
+      englishMeaning: "When we were young, we always used to celebrate New Year's at our grandparents' house.",
+      choices: ["celebrábamos", "celebramos", "celebraron", "celebraremos"],
+      correct: "celebrábamos",
+      hint: "Time cues 'cuando éramos jóvenes' and 'siempre' indicate a habitual childhood tradition.",
+      ruleExplanation: "Habitual past traditions take the imperfect ('celebrábamos').",
+      ruleExplanationEs: "Las tradiciones habituales del pasado llevan el imperfecto ('celebrábamos')."
+    },
+    {
+      contrastPair: "Aspecto: Interrupción (Imperfecto + Pretérito)",
+      sentenceWithBlank: "Yo buscaba una talla mediana en el estante cuando, de repente, [_____] mi teléfono.",
+      englishMeaning: "I was looking for a medium size on the shelf when, suddenly, my phone rang.",
+      choices: ["sonó", "sonaba", "suena", "sonaron"],
+      correct: "sonó",
+      hint: "The cue 'de repente' marks the sudden action interrupting an ongoing background search.",
+      ruleExplanation: "Sudden events that interrupt an ongoing imperfect action use the preterite.",
+      ruleExplanationEs: "Los eventos repentinos que interrumpen una acción continua en imperfecto usan el pretérito."
+    },
+    {
+      contrastPair: "Aspecto: Acciones Simultáneas (Mientras)",
+      sentenceWithBlank: "Mientras la quinceañera bailaba con su padre, todos los invitados [_____] fotos.",
+      englishMeaning: "While the quinceañera was dancing with her father, all the guests were taking photos.",
+      choices: ["tomaban", "tomaron", "toman", "tomó"],
+      correct: "tomaban",
+      hint: "Two ongoing background actions occurring simultaneously with 'mientras'.",
+      ruleExplanation: "Simultaneous ongoing actions in the past ('mientras') both take the imperfect.",
+      ruleExplanationEs: "Las acciones simultáneas en progreso en el pasado ('mientras') usan el imperfecto."
+    },
+    {
+      contrastPair: "Verbos sin Acción: Conocer",
+      sentenceWithBlank: "Mi hermana [_____] a su esposo por primera vez en el aeropuerto de Cancún.",
+      englishMeaning: "My sister met her husband for the first time at the Cancun airport.",
+      choices: ["conoció", "conocía", "conoce", "conocerá"],
+      correct: "conoció",
+      hint: "Meeting someone 'por primera vez' is a completed event in the preterite.",
+      ruleExplanation: "'Conocer' in the preterite means 'met for the first time'.",
+      ruleExplanationEs: "'Conocer' en pretérito significa 'conocer por primera vez'."
+    },
+    {
+      contrastPair: "Verbos sin Acción: Saber",
+      sentenceWithBlank: "Ayer por la noche [_____] que nuestra familia heredó una casa antigua.",
+      englishMeaning: "Last night I found out that our family inherited an old house.",
+      choices: ["supe", "sabía", "sé", "supo"],
+      correct: "supe",
+      hint: "Finding out news on 'ayer por la noche' uses the 1st person irregular preterite of saber.",
+      ruleExplanation: "'Saber' in the preterite means 'found out / discovered' (yo: supe).",
+      ruleExplanationEs: "'Saber' en pretérito significa 'descubrir / enterarse' (yo: supe)."
+    },
+    {
+      contrastPair: "Verbos sin Acción: Haber (Había vs Hubo)",
+      sentenceWithBlank: "El sábado pasado [_____] un desfile espectacular con fuegos artificiales en la plaza.",
+      englishMeaning: "Last Saturday a spectacular parade with fireworks took place in the plaza.",
+      choices: ["hubo", "había", "hay", "habrá"],
+      correct: "hubo",
+      hint: "Stating that a specific event took place on 'el sábado pasado' uses the preterite of haber.",
+      ruleExplanation: "'Hubo' reports that an event occurred; 'había' describes ongoing background existence.",
+      ruleExplanationEs: "'Hubo' indica que un evento ocurrió; 'había' describe existencia de fondo."
+    },
+    {
+      contrastPair: "Verbos sin Acción: No Querer (Rechazo)",
+      sentenceWithBlank: "Le ofrecimos bocadillos al ladrón, perdón al testigo, pero no [_____] comer nada.",
+      englishMeaning: "We offered appetizers to the witness, but he refused to eat anything.",
+      choices: ["quiso", "quería", "quiere", "quisieron"],
+      correct: "quiso",
+      hint: "Refusing to do something at a specific moment uses the i-stem preterite.",
+      ruleExplanation: "'No querer' in the preterite means 'refused'.",
+      ruleExplanationEs: "'No querer' en pretérito significa 'rehusarse / negarse'."
+    },
+    {
+      contrastPair: "Verbos sin Acción: Poder (Logro)",
+      sentenceWithBlank: "Después de buscar la cartera por una hora, finalmente [_____] encontrarla.",
+      englishMeaning: "After looking for the wallet for an hour, I finally managed to find it.",
+      choices: ["pude", "podía", "puedo", "pudiste"],
+      correct: "pude",
+      hint: "Succeeding or managing to do something ('finalmente') uses 1st person u-stem preterite of poder.",
+      ruleExplanation: "'Poder' in the preterite means 'managed to / succeeded in' (yo: pude).",
+      ruleExplanationEs: "'Poder' en pretérito significa 'lograr / conseguir' (yo: pude)."
+    },
+    {
+      contrastPair: "Doble Negación ('a' Personal + Nadie)",
+      sentenceWithBlank: "Fui al salón de fiestas temprano y no vi [_____] todavía.",
+      englishMeaning: "I went to the banquet hall early and I did not see anyone yet.",
+      choices: ["a nadie", "nadie", "a alguien", "alguien"],
+      correct: "a nadie",
+      hint: "After a negated verb, use the negative pronoun referring to people WITH the personal preposition.",
+      ruleExplanation: "Negative words referring to people as direct objects require the personal 'a' ('no vi a nadie').",
+      ruleExplanationEs: "Las palabras negativas sobre personas como objeto directo requieren la 'a' personal ('no vi a nadie')."
+    },
+    {
+      contrastPair: "Algún vs Ningún (Apócope)",
+      sentenceWithBlank: "Revisé toda la habitación del hotel, pero no encontré [_____] cargador.",
+      englishMeaning: "I checked the entire hotel room, but I did not find any charger.",
+      choices: ["ningún", "ninguno", "algún", "alguno"],
+      correct: "ningún",
+      hint: "Negative sentence before a masculine singular noun ('cargador') uses the shortened negative form with an accent.",
+      ruleExplanation: "After 'no', 'ninguno' shortens to 'ningún' before a masculine singular noun.",
+      ruleExplanationEs: "Tras 'no', 'ninguno' se apocopa a 'ningún' delante de un sustantivo masculino singular."
+    },
+    {
+      contrastPair: "Comparaciones de Igualdad (Tanto vs Tan)",
+      sentenceWithBlank: "En la fiesta de cumpleaños había [_____] globos como el año pasado.",
+      englishMeaning: "At the birthday party there were as many balloons as last year.",
+      choices: ["tantos", "tan", "tanto", "tantas"],
+      correct: "tantos",
+      hint: "Agree in gender and plural number with the masculine plural noun 'globos'.",
+      ruleExplanation: "Use 'tanto/a/os/as + noun + como' agreeing with the noun ('tantos globos').",
+      ruleExplanationEs: "Usa 'tanto/a/os/as + sustantivo + como' concordando con el sustantivo ('tantos globos')."
+    },
+    {
+      contrastPair: "Comparaciones con Cifras (Más de vs Más que)",
+      sentenceWithBlank: "La quinceañera invitó a [_____] cincuenta amigos y familiares al banquete.",
+      englishMeaning: "The quinceañera invited more than fifty friends and relatives to the banquet.",
+      choices: ["más de", "más que", "tan como", "menos que"],
+      correct: "más de",
+      hint: "Comparing against a specific number ('cincuenta') requires the preposition 'de'.",
+      ruleExplanation: "Before numerical quantities, 'more than' is always 'más de' (never *'más que'*).",
+      ruleExplanationEs: "Delante de cifras numéricas, 'more than' siempre es 'más de' (nunca *'más que'*)."
+    },
+    {
+      contrastPair: "Comparativos Irregulares (Mayor / Mejor)",
+      sentenceWithBlank: "El folclor de esta región es mucho [_____] de lo que imaginábamos.",
+      englishMeaning: "The folklore of this region is much better than we imagined.",
+      choices: ["mejor", "más bueno", "mayor", "bien"],
+      correct: "mejor",
+      hint: "The irregular comparative of 'bueno' (quality).",
+      ruleExplanation: "Use irregular 'mejor' for 'better' (never *'más bueno'* for quality).",
+      ruleExplanationEs: "Usa el comparativo irregular 'mejor' (nunca *'más bueno'* para calidad)."
+    },
+    {
+      contrastPair: "Inicio Emocional vs Estado (Ponerse / Tener)",
+      sentenceWithBlank: "Cuando escuchamos la leyenda de los antepasados, todos [_____] mucho miedo.",
+      englishMeaning: "When we heard the ancestors' legend, everyone got very scared.",
+      choices: ["tuvimos", "teníamos", "estábamos", "hacíamos"],
+      correct: "tuvimos",
+      hint: "Sudden onset of fear triggered by a completed past event uses 1st person plural u-stem preterite.",
+      ruleExplanation: "Onset of a physical/emotional 'tener' state at a specific moment uses the preterite ('tuvimos miedo').",
+      ruleExplanationEs: "El inicio de un estado de 'tener' en un momento específico usa el pretérito ('tuvimos miedo')."
     }
   ]
 };

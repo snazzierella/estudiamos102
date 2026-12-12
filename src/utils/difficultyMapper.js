@@ -88,22 +88,23 @@ export const STAGES = {
     ]
   },
   6: {
-    name: "Unidad 6: Próximamente (Coming Soon in Class)",
+    name: "Unidad 6: ¡Nos vamos de fiesta! (Celebrations & Preterite vs. Imperfect Aspect)",
     subcategories: [
-      "Unidad 6: Próximamente"
+      "Fiestas y Celebraciones Modernas",
+      "Aspecto: Imperfecto vs. Pretérito"
     ]
   },
   7: {
-    name: "Unidad 7: Próximamente (Coming Soon in Class)",
+    name: "Unidad 7: ¿Sabes toda la historia de tus tradiciones? (Traditions, Emotions & Narrations)",
     subcategories: [
-      "Unidad 7: Próximamente"
+      "Tradiciones y Festivales",
+      "Emociones, Estados Físicos y Verbos sin Acción"
     ]
   },
   8: {
-    name: "Unidad 8: Próximamente (Coming Soon in Class)",
-    subcategories: [
-      "Unidad 8: Próximamente"
-    ]
+    name: "Unidad 8: ¡Gran Final! (Put-It-All-Together Mastery)",
+    isCumulative: true,
+    subcategories: []
   }
 };
 

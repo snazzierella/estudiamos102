@@ -481,14 +481,10 @@ export default function StudyQuest({
       ];
     }
 
-    // 8. Coming soon units
-    for (let u = 8; u <= 8; u++) {
-      const catKey = `Unidad ${u}`;
-      const displayKey = `Unidad ${u} (Próximamente)`;
-      if (grouped[catKey]) {
-        formatted[displayKey] = Array.from(grouped[catKey]);
-      }
-    }
+    // 8. Unidad 8: ¡Gran Final! (Cumulative Put-It-All-Together across Units 1-7)
+    formatted["Unidad 8: ¡Gran Final!"] = [
+      "All of Units 1–7 (Repaso Total)"
+    ];
 
     // 9. Part-of-speech categories (Verbs consolidated into Verb Lab)
     const posKeys = ["Nouns", "Adjectives", "Grammar & Conversation", "Sentences"];
@@ -619,7 +615,7 @@ export default function StudyQuest({
       } else if (selectedCategory.startsWith("Unidad 7")) {
         filtered = vocabularyData.filter(item => item.category === "Unidad 7" || (item.unit && item.unit.startsWith("Unit 7")));
       } else if (selectedCategory.startsWith("Unidad 8")) {
-        filtered = vocabularyData.filter(item => item.category === "Unidad 8" || (item.unit && item.unit.startsWith("Unit 8")));
+        filtered = vocabularyData.filter(item => item.category !== "Sentences" && !isSentenceItem(item));
       } else {
         filtered = vocabularyData.filter(item => 
           item.category === selectedCategory && item.subcategory === selectedSubcategory
@@ -1063,9 +1059,9 @@ export default function StudyQuest({
 
     // Leitner Box / SRS Weighting selection:
     // Gather all words in stage, look up mastery, low mastery (<=2) gets weight 3.
-    const stageItemsRaw = vocabularyData.filter(item => 
-      activeStage.subcategories.includes(item.subcategory)
-    );
+    const stageItemsRaw = activeStage.isCumulative
+      ? vocabularyData.filter(item => item.category !== "Sentences" && !isSentenceItem(item))
+      : vocabularyData.filter(item => activeStage.subcategories.includes(item.subcategory));
 
     const wordMastery = state.wordMastery || {};
     const weightedItems = [];
@@ -1559,10 +1555,12 @@ export default function StudyQuest({
       // before it can EVER appear in a standalone quiz question!
       const currentlyIntroduced = selectedFlashcards.map(item => getVocabKey(item));
       const currentlyIntroducedSet = new Set(currentlyIntroduced);
-      const eligibleStageItems = stageItems.filter(item => {
-        const key = getVocabKey(item);
-        return seenWords.includes(key) || currentlyIntroducedSet.has(key);
-      });
+      const eligibleStageItems = activeStage.isCumulative
+        ? stageItems
+        : stageItems.filter(item => {
+            const key = getVocabKey(item);
+            return seenWords.includes(key) || currentlyIntroducedSet.has(key);
+          });
 
       // 1. Sentence Builder questions (scaling upward by level)
       let targetSentenceCount = 2;
@@ -4644,17 +4642,6 @@ export default function StudyQuest({
           )}
 
           {practiceMode === "quiz" && (
-            selectedCategory.includes("Próximamente") ? (
-              <div className="glass-panel" style={{ padding: '30px', textAlign: 'center', maxWidth: '550px', margin: '0 auto' }}>
-                <div style={{ fontSize: '2.5rem', marginBottom: '12px' }}>⏳</div>
-                <h4 style={{ fontFamily: 'var(--font-display)', fontSize: '1.2rem', marginBottom: '8px' }}>
-                  {selectedCategory}
-                </h4>
-                <p style={{ fontSize: '0.9rem', color: 'var(--text-secondary)', marginBottom: '16px', lineHeight: '1.4' }}>
-                  This unit is coming soon! Practice quizzes for this unit will unlock once covered in class. You can practice Units 1 through 4 in the meantime.
-                </p>
-              </div>
-            ) : (
               <div className="glass-panel" style={{ padding: '30px', textAlign: 'center', maxWidth: '550px', margin: '0 auto' }}>
                 <Swords size={36} color="var(--primary)" style={{ margin: '0 auto 12px' }} />
                 <h4 style={{ fontFamily: 'var(--font-display)', fontSize: '1.2rem', marginBottom: '8px' }}>
@@ -4871,7 +4858,6 @@ export default function StudyQuest({
                       : (translateInstructions ? "Start Practice Quiz" : "Comenzar Cuestionario")}
                 </button>
               </div>
-            )
           )}
         </div>
       )}

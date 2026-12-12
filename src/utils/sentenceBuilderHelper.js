@@ -1637,6 +1637,111 @@ export const SENTENCE_POOLS = {
         ],
         "hint": "Preterite regular -ar verb ending for 3rd person singular (-ó).",
         "syntaxBreakdown": "[Subject: El botones] + [Preterite Verb: llevó] + [Direct Object: las maletas pesadas] + [Location: en el ascensor]"
+    },
+    {
+        "spanish": "La agente de viajes nos recomendó un hotel cómodo cerca de la playa",
+        "english": "The travel agent recommended a comfortable hotel near the beach to us",
+        "distractors": ["les", "recomienda", "una"],
+        "hint": "Indirect object pronoun 'nos' precedes the 3rd person singular preterite verb.",
+        "syntaxBreakdown": "[Subject: La agente de viajes] + [IOP + Preterite: nos recomendó] + [Direct Object: un hotel cómodo] + [Location: cerca de la playa]"
+    },
+    {
+        "spanish": "El pasajero perdió su pasaporte y se puso muy nervioso en la aduana",
+        "english": "The passenger lost his passport and got very nervous at customs",
+        "distractors": ["pusieron", "nerviosa", "los"],
+        "hint": "Sudden emotional shift uses the reflexive irregular preterite of ponerse.",
+        "syntaxBreakdown": "[Subject: El pasajero] + [Preterite 1: perdió su pasaporte] + [Conjunction: y] + [Reflexive Preterite 2: se puso muy nervioso] + [Location: en la aduana]"
+    },
+    {
+        "spanish": "Después de estudiar medicina por seis años ella se hizo doctora",
+        "english": "After studying medicine for six years she became a doctor",
+        "distractors": ["puso", "volvió", "el"],
+        "hint": "Becoming a profession through time and effort uses the reflexive preterite of hacerse without an article.",
+        "syntaxBreakdown": "[Time Phrase: Después de estudiar medicina por seis años] + [Subject: ella] + [Reflexive Preterite: se hizo doctora]"
+    },
+    {
+        "spanish": "El turista se dio cuenta de que dejó la cámara en el taxi",
+        "english": "The tourist realized that he left the camera in the taxi",
+        "distractors": ["realizó", "dejaron", "los"],
+        "hint": "Mentally realizing something uses 'darse cuenta de' (never 'realizar').",
+        "syntaxBreakdown": "[Subject: El turista] + [Idiom: se dio cuenta de que] + [Preterite: dejó la cámara en el taxi]"
+    },
+    {
+        "spanish": "La directora realizó un proyecto importante para el museo nacional",
+        "english": "The director carried out an important project for the national museum",
+        "distractors": ["dio", "una", "por"],
+        "hint": "'Realizar' means to fulfill or carry out a project, followed by 'para' for purpose.",
+        "syntaxBreakdown": "[Subject: La directora] + [Preterite: realizó] + [Direct Object: un proyecto importante] + [Recipient: para el museo nacional]"
+    },
+    {
+        "spanish": "Mis padres me compraron un boleto de ida y vuelta y me lo dieron",
+        "english": "My parents bought me a round-trip ticket and gave it to me",
+        "distractors": ["se", "los", "dieronme"],
+        "hint": "Double object pronouns place the indirect pronoun before the direct pronoun ('me lo') before the irregular preterite.",
+        "syntaxBreakdown": "[Subject: Mis padres] + [IOP + Preterite: me compraron un boleto de ida y vuelta] + [Conjunction: y] + [IOP + DOP + Preterite: me lo dieron]"
+    },
+    {
+        "spanish": "El recepcionista le explicó las reglas al huésped y se las mostró",
+        "english": "The receptionist explained the rules to the guest and showed them to him",
+        "distractors": ["les", "los", "mostróse"],
+        "hint": "When 'le' precedes 'las', the indirect pronoun changes to 'se' to avoid 'le las'.",
+        "syntaxBreakdown": "[Subject: El recepcionista] + [IOP + Preterite: le explicó las reglas al huésped] + [Conjunction: y] + [Double Object + Preterite: se las mostró]"
+    },
+    {
+        "spanish": "Nosotros estuvimos en la sala de espera por dos horas antes del vuelo",
+        "english": "We were in the waiting room for two hours before the flight",
+        "distractors": ["estuvieron", "para", "un"],
+        "hint": "Irregular u-stem preterite of estar for 'nosotros' paired with 'por' for duration.",
+        "syntaxBreakdown": "[Subject: Nosotros] + [Irregular Preterite: estuvimos] + [Location: en la sala de espera] + [Duration: por dos horas] + [Time: antes del vuelo]"
+    },
+    {
+        "spanish": "Ellos tuvieron que facturar su equipaje antes de pasar por seguridad",
+        "english": "They had to check their luggage before going through security",
+        "distractors": ["tuvimos", "para", "sus"],
+        "hint": "Irregular u-stem preterite of tener for 3rd person plural; 'por' expresses movement through a checkpoint.",
+        "syntaxBreakdown": "[Subject: Ellos] + [Irregular Preterite Modal: tuvieron que facturar su equipaje] + [Time: antes de pasar por seguridad]"
+    },
+    {
+        "spanish": "Yo traje mi tarjeta de embarque y mi identificación al aeropuerto",
+        "english": "I brought my boarding pass and my identification to the airport",
+        "distractors": ["trajo", "trajiste", "la"],
+        "hint": "Irregular j-stem preterite of traer for 1st person singular.",
+        "syntaxBreakdown": "[Subject: Yo] + [J-Stem Preterite: traje] + [Direct Object: mi tarjeta de embarque y mi identificación] + [Destination: al aeropuerto]"
+    },
+    {
+        "spanish": "Los viajeros dijeron que el tren salió puntual de la estación central",
+        "english": "The travelers said that the train left on time from the central station",
+        "distractors": ["dijieron", "salieron", "las"],
+        "hint": "J-stem preterite of decir drops the 'i' in 3rd person plural (-eron).",
+        "syntaxBreakdown": "[Subject: Los viajeros] + [J-Stem Preterite: dijeron] + [Clause: que el tren salió puntual de la estación central]"
+    },
+    {
+        "spanish": "Tú hiciste una reservación para una habitación doble con vista al mar",
+        "english": "You made a reservation for a double room with an ocean view",
+        "distractors": ["hizo", "hice", "un"],
+        "hint": "Irregular i-stem preterite of hacer for 2nd person singular ('tú').",
+        "syntaxBreakdown": "[Subject: Tú] + [I-Stem Preterite: hiciste] + [Direct Object: una reservación] + [Details: para una habitación doble con vista al mar]"
+    },
+    {
+        "spanish": "El avión aterrizó suavemente y los pasajeros aplaudieron con alegría",
+        "english": "The plane landed smoothly and the passengers applauded with joy",
+        "distractors": ["aterrizaron", "aplaudió", "las"],
+        "hint": "Regular 3rd person singular (-ó) and plural (-ieron) preterite endings.",
+        "syntaxBreakdown": "[Subject 1: El avión] + [Preterite 1: aterrizó suavemente] + [Conjunction: y] + [Subject 2: los pasajeros] + [Preterite 2: aplaudieron con alegría]"
+    },
+    {
+        "spanish": "Después del viaje largo el estudiante llegó a ser guía turístico",
+        "english": "After the long trip the student eventually became a tour guide",
+        "distractors": ["puso", "hizo", "una"],
+        "hint": "Gradual culmination of a long-term ambition uses 'llegar a ser'.",
+        "syntaxBreakdown": "[Time: Después del viaje largo] + [Subject: el estudiante] + [Preterite Phrase: llegó a ser guía turístico]"
+    },
+    {
+        "spanish": "El taxi nos llevó directamente desde el aeropuerto hasta el hostal",
+        "english": "The taxi took us directly from the airport to the hostel",
+        "distractors": ["les", "llevaron", "la"],
+        "hint": "Indirect/direct object pronoun 'nos' precedes the 3rd person singular preterite.",
+        "syntaxBreakdown": "[Subject: El taxi] + [Pronoun + Preterite: nos llevó directamente] + [Origin: desde el aeropuerto] + [Destination: hasta el hostal]"
     }
   ],
   5: [
@@ -2779,6 +2884,288 @@ export const SENTENCE_POOLS = {
     "distractors": ["conmemoraron", "nuestro", "el"],
     "hint": "Present-tense 1st person plural verb with feminine plural possessive and noun.",
     "syntaxBreakdown": "[Subject: Nosotros] + [Verb: conmemoramos] + [Direct Object: nuestras tradiciones familiares] + [Manner: con música y comida tradicional]"
+  }
+],
+  8: [
+  {
+    "spanish": "Ayer me probé un traje elegante pero no lo compré porque era muy caro",
+    "english": "Yesterday I tried on an elegant suit but I did not buy it because it was very expensive",
+    "distractors": ["probó", "la", "fue"],
+    "hint": "Combines reflexive preterite, direct object pronoun, and imperfect background description of price.",
+    "syntaxBreakdown": "[Time: Ayer] + [Reflexive Preterite: me probé un traje elegante] + [Contrast: pero no lo compré] + [Reason: porque era muy caro]"
+  },
+  {
+    "spanish": "Mientras nosotros preparábamos las maletas mi hermano buscó su pasaporte por toda la casa",
+    "english": "While we were packing the suitcases my brother looked for his passport all over the house",
+    "distractors": ["preparamos", "buscaba", "para"],
+    "hint": "Ongoing background preparation in the imperfect paired with a completed search in the preterite and 'por' for movement throughout.",
+    "syntaxBreakdown": "[Background: Mientras nosotros preparábamos las maletas] + [Subject: mi hermano] + [Preterite: buscó su pasaporte] + [Route: por toda la casa]"
+  },
+  {
+    "spanish": "El recepcionista nos dio la llave y nosotros la llevamos a la habitación",
+    "english": "The receptionist gave us the key and we carried it to the room",
+    "distractors": ["les", "lo", "llevábamos"],
+    "hint": "Combines indirect object pronoun 'nos' with irregular preterite 'dio' and feminine direct object pronoun 'la'.",
+    "syntaxBreakdown": "[Subject 1: El recepcionista] + [IOP + Preterite: nos dio la llave] + [Conjunction: y] + [Subject 2: nosotros] + [DOP + Preterite: la llevamos a la habitación]"
+  },
+  {
+    "spanish": "Cuando llegué al aeropuerto me di cuenta de que no tenía ningún boleto",
+    "english": "When I arrived at the airport I realized that I did not have any ticket",
+    "distractors": ["realicé", "algún", "tuve"],
+    "hint": "Uses -gar spelling-change preterite, 'darse cuenta de', imperfect background possession, and apocopated negative 'ningún'.",
+    "syntaxBreakdown": "[Time: Cuando llegué al aeropuerto] + [Idiom: me di cuenta de que] + [Double Negative: no tenía ningún boleto]"
+  },
+  {
+    "spanish": "Mis abuelos se conocieron en una fiesta tradicional y se casaron dos años después",
+    "english": "My grandparents met each other at a traditional party and got married two years later",
+    "distractors": ["conocían", "casaban", "antes"],
+    "hint": "Reciprocal preterite of conocer ('met for the first time') paired with reciprocal preterite of casarse.",
+    "syntaxBreakdown": "[Subject: Mis abuelos] + [Reciprocal Preterite 1: se conocieron en una fiesta tradicional] + [Conjunction: y] + [Reciprocal Preterite 2: se casaron dos años después]"
+  },
+  {
+    "spanish": "Aunque hacía mucho frío afuera los invitados se divirtieron muchísimo en el desfile",
+    "english": "Although it was very cold outside the guests had a lot of fun at the parade",
+    "distractors": ["hizo", "divertían", "poco"],
+    "hint": "Imperfect weather background contrasted with a completed event in the 3rd person plural sandal preterite.",
+    "syntaxBreakdown": "[Background Weather: Aunque hacía mucho frío afuera] + [Subject: los invitados] + [Sandal Preterite: se divirtieron muchísimo en el desfile]"
+  },
+  {
+    "spanish": "Mi hermana se vistió de blanco porque quería celebrar su aniversario con estilo",
+    "english": "My sister dressed in white because she wanted to celebrate her anniversary in style",
+    "distractors": ["vestió", "quiso", "por"],
+    "hint": "Sandal e->i reflexive preterite combined with ongoing desire in the imperfect.",
+    "syntaxBreakdown": "[Subject: Mi hermana] + [Reflexive Preterite: se vistió de blanco] + [Reason: porque quería celebrar su aniversario con estilo]"
+  },
+  {
+    "spanish": "Nadie sabía la verdad hasta que el testigo explicó lo que vio ayer",
+    "english": "Nobody knew the truth until the witness explained what he saw yesterday",
+    "distractors": ["alguien", "supo", "veía"],
+    "hint": "Negative subject 'nadie' without 'no', ongoing knowledge in imperfect, and completed explanation/sighting in preterite.",
+    "syntaxBreakdown": "[Subject: Nadie] + [Imperfect: sabía la verdad] + [Time: hasta que el testigo explicó] + [Object: lo que vio ayer]"
+  },
+  {
+    "spanish": "Este restaurante moderno es mucho mejor que el café viejo del centro",
+    "english": "This modern restaurant is much better than the old café downtown",
+    "distractors": ["bueno", "como", "moderna"],
+    "hint": "Uses irregular comparative 'mejor que' (never 'más bueno') with masculine singular agreement.",
+    "syntaxBreakdown": "[Subject: Este restaurante moderno] + [Verb: es] + [Comparative: mucho mejor que] + [Noun Phrase: el café viejo del centro]"
+  },
+  {
+    "spanish": "Los estudiantes compraron tantos libros como pudieron para estudiar las tradiciones antiguas",
+    "english": "The students bought as many books as they could to study ancient traditions",
+    "distractors": ["tan", "podían", "por"],
+    "hint": "Comparative of equality 'tantos... como' matching masculine plural 'libros', irregular preterite 'pudieron', and 'para' for purpose.",
+    "syntaxBreakdown": "[Subject: Los estudiantes] + [Preterite: compraron] + [Equality: tantos libros como pudieron] + [Purpose: para estudiar las tradiciones antiguas]"
+  },
+  {
+    "spanish": "Cuando era niño siempre me acostaba temprano pero anoche me dormí a medianoche",
+    "english": "When I was a child I always used to go to bed early but last night I fell asleep at midnight",
+    "distractors": ["fui", "dormía", "tarde"],
+    "hint": "Contrasts habitual childhood routine (imperfect) with a specific single-night event (preterite).",
+    "syntaxBreakdown": "[Childhood Habit: Cuando era niño siempre me acostaba temprano] + [Contrast: pero anoche] + [Preterite: me dormí a medianoche]"
+  },
+  {
+    "spanish": "Yo le pedí un descuento al empleado pero él no me lo pudo dar",
+    "english": "I asked the employee for a discount but he could not give it to me",
+    "distractors": ["pidió", "se", "podía"],
+    "hint": "Combines 1st person preterite, indirect pronoun, and double object pronouns ('me lo') before negative preterite 'pudo'.",
+    "syntaxBreakdown": "[Preterite 1: Yo le pedí un descuento al empleado] + [Contrast: pero] + [Double Object + Preterite 2: él no me lo pudo dar]"
+  },
+  {
+    "spanish": "Después de trabajar por diez años en el hospital ella llegó a ser directora",
+    "english": "After working for ten years at the hospital she eventually became director",
+    "distractors": ["para", "puso", "hizo"],
+    "hint": "Duration uses 'por', and long-term career culmination uses 'llegar a ser'.",
+    "syntaxBreakdown": "[Time/Duration: Después de trabajar por diez años en el hospital] + [Subject: ella] + [Preterite: llegó a ser directora]"
+  },
+  {
+    "spanish": "Mientras la música sonaba en el salón los novios se abrazaron con alegría",
+    "english": "While the music was playing in the hall the bride and groom hugged happily",
+    "distractors": ["sonó", "abrazaban", "tristeza"],
+    "hint": "Background music in the imperfect paired with a completed reciprocal hug in the preterite.",
+    "syntaxBreakdown": "[Background: Mientras la música sonaba en el salón] + [Reciprocal Preterite: los novios se abrazaron con alegría]"
+  },
+  {
+    "spanish": "No encontré a nadie en la tienda porque todos fueron al desfile del pueblo",
+    "english": "I did not find anyone at the store because everyone went to the town parade",
+    "distractors": ["alguien", "iban", "por"],
+    "hint": "Double negative with personal 'a' ('no... a nadie') and irregular preterite of ir.",
+    "syntaxBreakdown": "[Double Negative + Personal 'a': No encontré a nadie en la tienda] + [Reason: porque todos fueron al desfile del pueblo]"
+  },
+  {
+    "spanish": "El cliente pagó más de cien dólares por una chaqueta de cuero muy cómoda",
+    "english": "The customer paid more than one hundred dollars for a very comfortable leather jacket",
+    "distractors": ["que", "para", "pagué"],
+    "hint": "Numerical comparisons use 'más de' (not 'más que'), and price exchange uses 'por'.",
+    "syntaxBreakdown": "[Subject: El cliente] + [Preterite: pagó] + [Quantity: más de cien dólares] + [Exchange: por una chaqueta de cuero muy cómoda]"
+  },
+  {
+    "spanish": "Mi padre me compró una computadora nueva y se la mostró a toda la familia",
+    "english": "My father bought me a new computer and showed it to the whole family",
+    "distractors": ["le", "lo", "mostraba"],
+    "hint": "Notice 'se la' replaces 'le la' when showing the feminine item ('la computadora') to the family.",
+    "syntaxBreakdown": "[Preterite 1: Mi padre me compró una computadora nueva] + [Conjunction: y] + [Double Object + Preterite 2: se la mostró a toda la familia]"
+  },
+  {
+    "spanish": "Hubo una tormenta fuerte anoche pero por suerte nadie tuvo miedo en casa",
+    "english": "There was a strong storm last night but luckily nobody was afraid at home",
+    "distractors": ["Había", "alguien", "tenía"],
+    "hint": "An event occurring uses 'hubo'; negative subject 'nadie' pairs with preterite 'tuvo miedo'.",
+    "syntaxBreakdown": "[Event: Hubo una tormenta fuerte anoche] + [Contrast: pero por suerte] + [Preterite: nadie tuvo miedo en casa]"
+  },
+  {
+    "spanish": "Ella intentó abrir la ventana pero estaba cerrada y no pudo hacerlo",
+    "english": "She tried to open the window but it was closed and she could not do it",
+    "distractors": ["intentaba", "era", "podía"],
+    "hint": "State of being closed uses imperfect 'estaba'; failing to succeed uses negative preterite 'no pudo'.",
+    "syntaxBreakdown": "[Preterite 1: Ella intentó abrir la ventana] + [State: pero estaba cerrada] + [Failure Preterite: y no pudo hacerlo]"
+  },
+  {
+    "spanish": "Nosotros siempre íbamos a la playa en julio porque hacía muy buen tiempo",
+    "english": "We always used to go to the beach in July because the weather was very nice",
+    "distractors": ["fuimos", "hizo", "nunca"],
+    "hint": "Habitual past travel and background weather both use the imperfect ('íbamos', 'hacía').",
+    "syntaxBreakdown": "[Subject: Nosotros] + [Habitual Imperfect: siempre íbamos a la playa en julio] + [Weather Background: porque hacía muy buen tiempo]"
+  },
+  {
+    "spanish": "Ayer saqué la basura y lavé los platos antes de salir con mis amigos",
+    "english": "Yesterday I took out the trash and washed the dishes before going out with my friends",
+    "distractors": ["sacó", "lavo", "salgo"],
+    "hint": "1st person singular preterite (-car spelling change 'saqué') followed by regular -ar preterite and infinitive after 'antes de'.",
+    "syntaxBreakdown": "[Time: Ayer] + [Preterite 1: saqué la basura] + [Preterite 2: y lavé los platos] + [Infinitive Phrase: antes de salir con mis amigos]"
+  },
+  {
+    "spanish": "Los turistas se pusieron muy contentos cuando supieron que el vuelo llegó a tiempo",
+    "english": "The tourists became very happy when they found out that the flight arrived on time",
+    "distractors": ["ponían", "sabían", "llegaba"],
+    "hint": "Emotional shift ('se pusieron'), discovering news ('supieron'), and completed arrival ('llegó') all take preterite.",
+    "syntaxBreakdown": "[Shift: Los turistas se pusieron muy contentos] + [Discovery: cuando supieron] + [Event: que el vuelo llegó a tiempo]"
+  },
+  {
+    "spanish": "Esta película de ciencia ficción es tan interesante como la serie que vimos anoche",
+    "english": "This science fiction movie is as interesting as the series that we watched last night",
+    "distractors": ["tanto", "veíamos", "este"],
+    "hint": "Equality with an adjective uses 'tan + adj + como'; completed viewing last night uses preterite 'vimos'.",
+    "syntaxBreakdown": "[Subject: Esta película de ciencia ficción] + [Equality: es tan interesante como la serie] + [Relative Clause: que vimos anoche]"
+  },
+  {
+    "spanish": "El guía turístico nos explicó las costumbres antiguas que heredamos de nuestros antepasados",
+    "english": "The tour guide explained to us the ancient customs that we inherited from our ancestors",
+    "distractors": ["explicaba", "heredábamos", "nuestro"],
+    "hint": "Completed explanation and inheritance in the preterite with indirect pronoun 'nos'.",
+    "syntaxBreakdown": "[Subject: El guía turístico] + [IOP + Preterite: nos explicó las costumbres antiguas] + [Relative Clause: que heredamos de nuestros antepasados]"
+  },
+  {
+    "spanish": "De repente empezó a llover y todos corrieron hacia el salón de fiestas",
+    "english": "Suddenly it started to rain and everyone ran toward the banquet hall",
+    "distractors": ["empezaba", "corrían", "sobre"],
+    "hint": "Sudden trigger 'de repente' pairs with preterite verbs for both starting and running.",
+    "syntaxBreakdown": "[Trigger: De repente] + [Preterite 1: empezó a llover] + [Conjunction: y] + [Preterite 2: todos corrieron hacia el salón de fiestas]"
+  },
+  {
+    "spanish": "Mi hermana menor es más alta que yo pero yo soy mayor que ella",
+    "english": "My younger sister is taller than I am but I am older than she is",
+    "distractors": ["vieja", "de", "estoy"],
+    "hint": "Uses 'ser' for height/age, 'más alta que', and irregular comparative 'mayor que' for age.",
+    "syntaxBreakdown": "[Clause 1: Mi hermana menor es más alta que yo] + [Contrast: pero] + [Clause 2: yo soy mayor que ella]"
+  },
+  {
+    "spanish": "Tú no trajiste ninguna bolsa reciclable al supermercado ni compraste los refrescos fríos",
+    "english": "You did not bring any reusable bag to the supermarket nor did you buy the cold sodas",
+    "distractors": ["alguna", "trajo", "o"],
+    "hint": "J-stem preterite of traer for 'tú', feminine negative adjective 'ninguna', and correlative 'ni'.",
+    "syntaxBreakdown": "[Subject: Tú] + [Negative Preterite 1: no trajiste ninguna bolsa reciclable al supermercado] + [Correlative: ni compraste los refrescos fríos]"
+  },
+  {
+    "spanish": "Cuando el profesor entró al aula todos los estudiantes estaban estudiando en silencio",
+    "english": "When the professor entered the classroom all the students were studying in silence",
+    "distractors": ["entraba", "estuvieron", "ruido"],
+    "hint": "Interrupting entry uses preterite 'entró'; ongoing progressive background uses imperfect 'estaban estudiando'.",
+    "syntaxBreakdown": "[Interrupting Preterite: Cuando el profesor entró al aula] + [Background Progressive: todos los estudiantes estaban estudiando en silencio]"
+  },
+  {
+    "spanish": "El cliente devolvió los pantalones apretados porque necesitaba una talla más grande",
+    "english": "The customer returned the tight pants because he needed a larger size",
+    "distractors": ["volvió", "necesitó", "apretadas"],
+    "hint": "Returning merchandise uses 'devolver'; ongoing past need uses imperfect 'necesitaba'.",
+    "syntaxBreakdown": "[Preterite: El cliente devolvió los pantalones apretados] + [Background Need: porque necesitaba una talla más grande]"
+  },
+  {
+    "spanish": "Yo conocía esa librería desde niño pero ayer conocí a la nueva dueña",
+    "english": "I knew that bookstore since childhood but yesterday I met the new owner",
+    "distractors": ["conozco", "conoció", "el"],
+    "hint": "Familiarity with a place uses imperfect 'conocía'; meeting a person for the first time uses preterite 'conocí' + personal 'a'.",
+    "syntaxBreakdown": "[Imperfect: Yo conocía esa librería desde niño] + [Contrast: pero ayer] + [Preterite + Personal 'a': conocí a la nueva dueña]"
+  },
+  {
+    "spanish": "Ellos tuvieron mucha suerte porque encontraron un hotel barato cerca de la estación",
+    "english": "They were very lucky because they found a cheap hotel near the station",
+    "distractors": ["tenían", "encontraban", "lejos"],
+    "hint": "Specific stroke of luck ('tuvieron suerte') and finding the hotel both use completed preterite.",
+    "syntaxBreakdown": "[Preterite 1: Ellos tuvieron mucha suerte] + [Reason: porque encontraron un hotel barato cerca de la estación]"
+  },
+  {
+    "spanish": "A mi madre le encantan las artesanías locales y siempre las compra en el mercado",
+    "english": "My mother loves local handicrafts and always buys them at the market",
+    "distractors": ["encanta", "les", "compró"],
+    "hint": "Verb like gustar agrees with plural 'las artesanías' ('encantan'); habitual present uses feminine plural DOP 'las'.",
+    "syntaxBreakdown": "[IOP + Gustar-type Verb: A mi madre le encantan las artesanías locales] + [Routine: y siempre las compra en el mercado]"
+  },
+  {
+    "spanish": "La banda tocó música alegre durante la boda y todos bailaron hasta la medianoche",
+    "english": "The band played cheerful music during the wedding and everyone danced until midnight",
+    "distractors": ["tocaba", "bailaban", "desde"],
+    "hint": "Completed event summary for both playing music and dancing uses the preterite.",
+    "syntaxBreakdown": "[Preterite 1: La banda tocó música alegre durante la boda] + [Preterite 2: y todos bailaron hasta la medianoche]"
+  },
+  {
+    "spanish": "No pude enviar el mensaje porque se apagó la batería de mi teléfono",
+    "english": "I could not send the message because my phone battery died",
+    "distractors": ["podía", "apagaba", "para"],
+    "hint": "Failing to send a message uses negative preterite 'no pude'; sudden shutoff uses reflexive preterite.",
+    "syntaxBreakdown": "[Failure Preterite: No pude enviar el mensaje] + [Cause: porque se apagó la batería de mi teléfono]"
+  },
+  {
+    "spanish": "El camarero nos sirvió una comida deliciosa y nosotros le dimos una buena propina",
+    "english": "The waiter served us a delicious meal and we gave him a good tip",
+    "distractors": ["servió", "damos", "los"],
+    "hint": "Sandal e->i preterite 'sirvió' combined with indirect pronoun 'le' and irregular preterite 'dimos'.",
+    "syntaxBreakdown": "[Sandal Preterite: El camarero nos sirvió una comida deliciosa] + [Preterite: y nosotros le dimos una buena propina]"
+  },
+  {
+    "spanish": "Mi abuelo se volvió muy serio cuando escuchó las noticias en la radio",
+    "english": "My grandfather became very serious when he heard the news on the radio",
+    "distractors": ["volvía", "escuchaba", "seria"],
+    "hint": "Deep shift in demeanor uses 'volverse' in the preterite, triggered by hearing the news.",
+    "syntaxBreakdown": "[Reflexive Preterite: Mi abuelo se volvió muy serio] + [Trigger: cuando escuchó las noticias en la radio]"
+  },
+  {
+    "spanish": "Todos los domingos comíamos en casa de mis tíos y hablábamos por horas",
+    "english": "Every Sunday we used to eat at my aunt and uncle's house and talk for hours",
+    "distractors": ["comimos", "hablamos", "para"],
+    "hint": "Habitual cue 'todos los domingos' triggers imperfect in both verbs; duration uses 'por'.",
+    "syntaxBreakdown": "[Habitual Time: Todos los domingos] + [Imperfect 1: comíamos en casa de mis tíos] + [Imperfect 2: y hablábamos por horas]"
+  },
+  {
+    "spanish": "La estudiante entregó su ensayo a tiempo para recibir una nota excelente",
+    "english": "The student turned in her essay on time in order to receive an excellent grade",
+    "distractors": ["entregué", "por", "recibió"],
+    "hint": "3rd person singular preterite keeps 'g' ('entregó'), and purpose before an infinitive uses 'para'.",
+    "syntaxBreakdown": "[Subject: La estudiante] + [Preterite: entregó su ensayo a tiempo] + [Purpose: para recibir una nota excelente]"
+  },
+  {
+    "spanish": "Invitamos a nuestros primos al carnaval pero ellos no quisieron disfrazarse",
+    "english": "We invited our cousins to Carnival but they refused to wear costumes",
+    "distractors": ["invitábamos", "querían", "vestirse"],
+    "hint": "Specific humans take personal 'a'; 'no quisieron' in preterite expresses refusal.",
+    "syntaxBreakdown": "[Preterite + Personal 'a': Invitamos a nuestros primos al carnaval] + [Refusal: pero ellos no quisieron disfrazarse]"
+  },
+  {
+    "spanish": "En aquel festival había tantos globos coloridos que el cielo parecía un arcoíris",
+    "english": "At that festival there were so many colorful balloons that the sky looked like a rainbow",
+    "distractors": ["hubo", "tan", "pareció"],
+    "hint": "Background existence uses imperfect 'había'; equality/result with plural noun uses 'tantos'; background description uses imperfect 'parecía'.",
+    "syntaxBreakdown": "[Background: En aquel festival había tantos globos coloridos] + [Result: que el cielo parecía un arcoíris]"
   }
 ]
 };

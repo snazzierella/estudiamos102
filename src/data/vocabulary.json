@@ -8029,27 +8029,6 @@
     "isSentence": true
   },
   {
-    "spanish": "[Unidad 6: Próximamente]",
-    "english": "[Unit 6: Coming Soon in Class]",
-    "category": "Unidad 6",
-    "subcategory": "Unidad 6: Próximamente",
-    "unit": "Unit 6: Próximamente (Coming Soon)"
-  },
-  {
-    "spanish": "[Unidad 7: Próximamente]",
-    "english": "[Unit 7: Coming Soon in Class]",
-    "category": "Unidad 7",
-    "subcategory": "Unidad 7: Próximamente",
-    "unit": "Unit 7: Próximamente (Coming Soon)"
-  },
-  {
-    "spanish": "[Unidad 8: Próximamente]",
-    "english": "[Unit 8: Coming Soon in Class]",
-    "category": "Unidad 8",
-    "subcategory": "Unidad 8: Próximamente",
-    "unit": "Unit 8: Próximamente (Coming Soon)"
-  },
-  {
     "spanish": "mí",
     "english": "me (prepositional pronoun: para mí, por mí)",
     "category": "Unidad 2",
@@ -9059,5 +9038,873 @@
     "subcategory": "Comparaciones de Igualdad y Desigualdad",
     "category": "Unidad 5",
     "unit": "Unit 5: ¡Luces, cámara, acción!"
+  },
+  {
+    "spanish": "los globos",
+    "english": "balloons",
+    "subcategory": "Fiestas y Celebraciones Modernas",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "los dulces",
+    "english": "candies",
+    "subcategory": "Fiestas y Celebraciones Modernas",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "las velas",
+    "english": "candles",
+    "subcategory": "Fiestas y Celebraciones Modernas",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "el pastel",
+    "english": "cake",
+    "subcategory": "Fiestas y Celebraciones Modernas",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "el champán",
+    "english": "champagne",
+    "subcategory": "Fiestas y Celebraciones Modernas",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "los bocadillos",
+    "english": "appetizers (or sandwiches in Spain)",
+    "subcategory": "Fiestas y Celebraciones Modernas",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "los regalos",
+    "english": "presents / gifts",
+    "subcategory": "Fiestas y Celebraciones Modernas",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "la invitación",
+    "english": "invitation",
+    "subcategory": "Fiestas y Celebraciones Modernas",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "los invitados",
+    "english": "guests / invited people",
+    "subcategory": "Fiestas y Celebraciones Modernas",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "el aniversario",
+    "english": "anniversary",
+    "subcategory": "Fiestas y Celebraciones Modernas",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "la boda",
+    "english": "wedding",
+    "subcategory": "Fiestas y Celebraciones Modernas",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "la graduación",
+    "english": "graduation",
+    "subcategory": "Fiestas y Celebraciones Modernas",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "los quince años",
+    "english": "a girl's 15th birthday celebration",
+    "subcategory": "Fiestas y Celebraciones Modernas",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "la quinceañera",
+    "english": "girl celebrating her 15th birthday",
+    "subcategory": "Fiestas y Celebraciones Modernas",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "el día de tu santo",
+    "english": "your saint's day",
+    "subcategory": "Fiestas y Celebraciones Modernas",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "el brindis",
+    "english": "toast (celebration)",
+    "subcategory": "Fiestas y Celebraciones Modernas",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "el festejo",
+    "english": "party / celebration",
+    "subcategory": "Fiestas y Celebraciones Modernas",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "los fuegos artificiales",
+    "english": "fireworks",
+    "subcategory": "Fiestas y Celebraciones Modernas",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "los novios",
+    "english": "bride and groom / couple",
+    "subcategory": "Fiestas y Celebraciones Modernas",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "la piñata",
+    "english": "piñata",
+    "subcategory": "Fiestas y Celebraciones Modernas",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "el bautizo",
+    "english": "baptism",
+    "subcategory": "Fiestas y Celebraciones Modernas",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "la fiesta sorpresa",
+    "english": "surprise party",
+    "subcategory": "Fiestas y Celebraciones Modernas",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "el aniversario de plata",
+    "english": "silver anniversary (25th)",
+    "subcategory": "Fiestas y Celebraciones Modernas",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "el aniversario de oro",
+    "english": "golden anniversary (50th)",
+    "subcategory": "Fiestas y Celebraciones Modernas",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "el salón de fiestas",
+    "english": "banquet hall / party venue",
+    "subcategory": "Fiestas y Celebraciones Modernas",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "besar",
+    "english": "to kiss",
+    "subcategory": "Fiestas y Celebraciones Modernas",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "brindar",
+    "english": "to make a toast",
+    "subcategory": "Fiestas y Celebraciones Modernas",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "casarse con",
+    "english": "to marry / get married to",
+    "subcategory": "Fiestas y Celebraciones Modernas",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "cumplir años",
+    "english": "to have a birthday",
+    "subcategory": "Fiestas y Celebraciones Modernas",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "celebrar",
+    "english": "to celebrate",
+    "subcategory": "Fiestas y Celebraciones Modernas",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "decorar",
+    "english": "to decorate",
+    "subcategory": "Fiestas y Celebraciones Modernas",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "divertirse",
+    "english": "to have fun",
+    "subcategory": "Fiestas y Celebraciones Modernas",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "escoger",
+    "english": "to choose",
+    "subcategory": "Fiestas y Celebraciones Modernas",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "recoger",
+    "english": "to pick up",
+    "subcategory": "Fiestas y Celebraciones Modernas",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "romper",
+    "english": "to break",
+    "subcategory": "Fiestas y Celebraciones Modernas",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "el aspecto perfecto",
+    "english": "perfective aspect (completed action)",
+    "subcategory": "Aspecto: Imperfecto vs. Pretérito",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "el aspecto progresivo",
+    "english": "progressive aspect (ongoing or habitual action)",
+    "subcategory": "Aspecto: Imperfecto vs. Pretérito",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "la información de fondo",
+    "english": "background information",
+    "subcategory": "Aspecto: Imperfecto vs. Pretérito",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "primero",
+    "english": "first",
+    "subcategory": "Aspecto: Imperfecto vs. Pretérito",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "luego",
+    "english": "then / next",
+    "subcategory": "Aspecto: Imperfecto vs. Pretérito",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "entonces",
+    "english": "then / so",
+    "subcategory": "Aspecto: Imperfecto vs. Pretérito",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "de repente",
+    "english": "suddenly",
+    "subcategory": "Aspecto: Imperfecto vs. Pretérito",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "de pronto",
+    "english": "all of a sudden",
+    "subcategory": "Aspecto: Imperfecto vs. Pretérito",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "inmediatamente",
+    "english": "immediately",
+    "subcategory": "Aspecto: Imperfecto vs. Pretérito",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "mientras",
+    "english": "while",
+    "subcategory": "Aspecto: Imperfecto vs. Pretérito",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "al mismo tiempo",
+    "english": "at the same time",
+    "subcategory": "Aspecto: Imperfecto vs. Pretérito",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "caerse",
+    "english": "to fall down",
+    "subcategory": "Aspecto: Imperfecto vs. Pretérito",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "gritar",
+    "english": "to shout / scream",
+    "subcategory": "Aspecto: Imperfecto vs. Pretérito",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "salvar",
+    "english": "to save / catch",
+    "subcategory": "Aspecto: Imperfecto vs. Pretérito",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "levantar",
+    "english": "to lift up",
+    "subcategory": "Aspecto: Imperfecto vs. Pretérito",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "girar",
+    "english": "to spin / twirl",
+    "subcategory": "Aspecto: Imperfecto vs. Pretérito",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "sonar",
+    "english": "to ring / sound",
+    "subcategory": "Aspecto: Imperfecto vs. Pretérito",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "cortar el pastel",
+    "english": "to cut the cake",
+    "subcategory": "Aspecto: Imperfecto vs. Pretérito",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "tocar música",
+    "english": "to play music",
+    "subcategory": "Aspecto: Imperfecto vs. Pretérito",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "vestirse de blanco",
+    "english": "to dress in white",
+    "subcategory": "Aspecto: Imperfecto vs. Pretérito",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "ponerse celoso",
+    "english": "to become jealous",
+    "subcategory": "Aspecto: Imperfecto vs. Pretérito",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "el ladrón / la ladrona",
+    "english": "thief",
+    "subcategory": "Aspecto: Imperfecto vs. Pretérito",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "el testigo / la testigo",
+    "english": "witness",
+    "subcategory": "Aspecto: Imperfecto vs. Pretérito",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "los refrescos",
+    "english": "soft drinks / sodas",
+    "subcategory": "Aspecto: Imperfecto vs. Pretérito",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "la iglesia",
+    "english": "church",
+    "subcategory": "Aspecto: Imperfecto vs. Pretérito",
+    "category": "Unidad 6",
+    "unit": "Unit 6: ¡Nos vamos de fiesta!"
+  },
+  {
+    "spanish": "los antepasados",
+    "english": "ancestors",
+    "subcategory": "Tradiciones y Festivales",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "el Año Nuevo",
+    "english": "New Year's",
+    "subcategory": "Tradiciones y Festivales",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "las artesanías",
+    "english": "handicrafts",
+    "subcategory": "Tradiciones y Festivales",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "el carnaval",
+    "english": "Carnival",
+    "subcategory": "Tradiciones y Festivales",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "la cocina",
+    "english": "cuisine",
+    "subcategory": "Tradiciones y Festivales",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "la costumbre",
+    "english": "habit / tradition / custom",
+    "subcategory": "Tradiciones y Festivales",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "la creencia",
+    "english": "belief",
+    "subcategory": "Tradiciones y Festivales",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "el desfile",
+    "english": "parade",
+    "subcategory": "Tradiciones y Festivales",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "el Día de los Muertos",
+    "english": "Day of the Dead",
+    "subcategory": "Tradiciones y Festivales",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "el Día de Independencia",
+    "english": "Independence Day",
+    "subcategory": "Tradiciones y Festivales",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "el día feriado",
+    "english": "holiday",
+    "subcategory": "Tradiciones y Festivales",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "el folclor",
+    "english": "folklore",
+    "subcategory": "Tradiciones y Festivales",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "el hábito",
+    "english": "habit",
+    "subcategory": "Tradiciones y Festivales",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "la herencia cultural",
+    "english": "cultural heritage",
+    "subcategory": "Tradiciones y Festivales",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "la identidad",
+    "english": "identity",
+    "subcategory": "Tradiciones y Festivales",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "el Janucá",
+    "english": "Hanukkah",
+    "subcategory": "Tradiciones y Festivales",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "el legado",
+    "english": "legacy",
+    "subcategory": "Tradiciones y Festivales",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "el nacionalismo",
+    "english": "nationalism",
+    "subcategory": "Tradiciones y Festivales",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "la Navidad",
+    "english": "Christmas",
+    "subcategory": "Tradiciones y Festivales",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "la Noche de las Brujas",
+    "english": "Halloween",
+    "subcategory": "Tradiciones y Festivales",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "la Pascua",
+    "english": "Easter",
+    "subcategory": "Tradiciones y Festivales",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "la práctica",
+    "english": "practice",
+    "subcategory": "Tradiciones y Festivales",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "el pueblo",
+    "english": "people / town",
+    "subcategory": "Tradiciones y Festivales",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "las relaciones",
+    "english": "relationships",
+    "subcategory": "Tradiciones y Festivales",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "el valor",
+    "english": "value",
+    "subcategory": "Tradiciones y Festivales",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "las doce uvas",
+    "english": "the twelve grapes (New Year's tradition)",
+    "subcategory": "Tradiciones y Festivales",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "el disfraz",
+    "english": "costume / disguise",
+    "subcategory": "Tradiciones y Festivales",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "la leyenda",
+    "english": "legend",
+    "subcategory": "Tradiciones y Festivales",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "la tradición",
+    "english": "tradition",
+    "subcategory": "Tradiciones y Festivales",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "conmemorar",
+    "english": "to commemorate",
+    "subcategory": "Tradiciones y Festivales",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "disfrazarse",
+    "english": "to wear a disguise or costume",
+    "subcategory": "Tradiciones y Festivales",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "festejar",
+    "english": "to celebrate / feast",
+    "subcategory": "Tradiciones y Festivales",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "heredar",
+    "english": "to inherit",
+    "subcategory": "Tradiciones y Festivales",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "recordar",
+    "english": "to remember",
+    "subcategory": "Tradiciones y Festivales",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "los verbos sin acción",
+    "english": "non-action / stative verbs",
+    "subcategory": "Emociones, Estados Físicos y Verbos sin Acción",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "el inicio de una condición",
+    "english": "the onset of a condition",
+    "subcategory": "Emociones, Estados Físicos y Verbos sin Acción",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "sentirse",
+    "english": "to feel (emotion or physical state)",
+    "subcategory": "Emociones, Estados Físicos y Verbos sin Acción",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "ponerse",
+    "english": "to become (emotional change)",
+    "subcategory": "Emociones, Estados Físicos y Verbos sin Acción",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "aburrirse",
+    "english": "to become bored / be bored",
+    "subcategory": "Emociones, Estados Físicos y Verbos sin Acción",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "alegrarse",
+    "english": "to become happy / rejoice",
+    "subcategory": "Emociones, Estados Físicos y Verbos sin Acción",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "enojarse",
+    "english": "to become angry",
+    "subcategory": "Emociones, Estados Físicos y Verbos sin Acción",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "frustrarse",
+    "english": "to become frustrated",
+    "subcategory": "Emociones, Estados Físicos y Verbos sin Acción",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "sorprenderse",
+    "english": "to be surprised / become surprised",
+    "subcategory": "Emociones, Estados Físicos y Verbos sin Acción",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "asustarse",
+    "english": "to get scared",
+    "subcategory": "Emociones, Estados Físicos y Verbos sin Acción",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "mareado / mareada",
+    "english": "dizzy",
+    "subcategory": "Emociones, Estados Físicos y Verbos sin Acción",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "cohibido / cohibida",
+    "english": "shy / self-conscious",
+    "subcategory": "Emociones, Estados Físicos y Verbos sin Acción",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "emocionado / emocionada",
+    "english": "excited",
+    "subcategory": "Emociones, Estados Físicos y Verbos sin Acción",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "enojado / enojada",
+    "english": "angry",
+    "subcategory": "Emociones, Estados Físicos y Verbos sin Acción",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "nervioso / nerviosa",
+    "english": "nervous",
+    "subcategory": "Emociones, Estados Físicos y Verbos sin Acción",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "tranquilo / tranquila",
+    "english": "calm / quiet",
+    "subcategory": "Emociones, Estados Físicos y Verbos sin Acción",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "tener hambre",
+    "english": "to be hungry",
+    "subcategory": "Emociones, Estados Físicos y Verbos sin Acción",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "tener sed",
+    "english": "to be thirsty",
+    "subcategory": "Emociones, Estados Físicos y Verbos sin Acción",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "tener frío",
+    "english": "to be cold",
+    "subcategory": "Emociones, Estados Físicos y Verbos sin Acción",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "tener calor",
+    "english": "to be hot",
+    "subcategory": "Emociones, Estados Físicos y Verbos sin Acción",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "tener suerte",
+    "english": "to be lucky",
+    "subcategory": "Emociones, Estados Físicos y Verbos sin Acción",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "tener miedo",
+    "english": "to be afraid",
+    "subcategory": "Emociones, Estados Físicos y Verbos sin Acción",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "tener sueño",
+    "english": "to be sleepy",
+    "subcategory": "Emociones, Estados Físicos y Verbos sin Acción",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "conocer (imperfecto vs. pretérito)",
+    "english": "was acquainted with (imp.) vs. met for the first time (pret.)",
+    "subcategory": "Emociones, Estados Físicos y Verbos sin Acción",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "saber (imperfecto vs. pretérito)",
+    "english": "knew facts (imp.) vs. discovered / found out (pret.)",
+    "subcategory": "Emociones, Estados Físicos y Verbos sin Acción",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "haber (había vs. hubo)",
+    "english": "there was/were background (imp.) vs. incident occurred (pret.)",
+    "subcategory": "Emociones, Estados Físicos y Verbos sin Acción",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "poder (podía vs. pudo)",
+    "english": "had ability (imp.) vs. accomplished / succeeded (pret.)",
+    "subcategory": "Emociones, Estados Físicos y Verbos sin Acción",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "querer (quería vs. quiso)",
+    "english": "wanted / had desire (imp.) vs. attempted / tried (pret.)",
+    "subcategory": "Emociones, Estados Físicos y Verbos sin Acción",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "hacer buen tiempo",
+    "english": "to be good weather",
+    "subcategory": "Emociones, Estados Físicos y Verbos sin Acción",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
+  },
+  {
+    "spanish": "la narración completa",
+    "english": "complete narration",
+    "subcategory": "Emociones, Estados Físicos y Verbos sin Acción",
+    "category": "Unidad 7",
+    "unit": "Unit 7: ¿Sabes toda la historia de tus tradiciones?"
   }
 ]

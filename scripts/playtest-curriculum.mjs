@@ -28,6 +28,7 @@ import {
 } from '../src/utils/conjugationHelper.js';
 import { getLevelInfo } from '../src/utils/levelInfoHelper.js';
 import { STAGES } from '../src/utils/difficultyMapper.js';
+import { CURRICULUM_DICTIONARY } from '../src/utils/curriculumDictionary.js';
 
 const vocabPath = path.resolve(__dirname, '../src/data/vocabulary.json');
 const vocabData = JSON.parse(fs.readFileSync(vocabPath, 'utf8'));
@@ -109,22 +110,35 @@ for (const [unitStr, pool] of Object.entries(SENTENCE_POOLS)) {
       const tokenized = tokenizeSentence(sItem.spanish);
       assert(tokenized.length === sSpec.targetWords.length, `Tokenized word count mismatch in sentence: "${sItem.spanish}"`);
     }
+    // Verify 100% dictionary coverage for sentence and distractor tokens
+    const allTokens = [
+      ...tokenizeSentence(sItem.spanish),
+      ...(sItem.distractors || []).flatMap(d => tokenizeSentence(d))
+    ];
+    allTokens.forEach(tok => {
+      const k = tok.toLowerCase();
+      assert(!!CURRICULUM_DICTIONARY[k], `Missing dictionary entry for token '${k}' in Unit ${unit} sentence: "${sItem.spanish}"`);
+    });
   });
 }
 assert(SENTENCE_POOLS[3] && SENTENCE_POOLS[3].length >= 55, `Stage 3 sentence pool must have at least 55 sentences, found ${SENTENCE_POOLS[3]?.length}`);
+assert(SENTENCE_POOLS[4] && SENTENCE_POOLS[4].length >= 45, `Stage 4 sentence pool must have at least 45 sentences, found ${SENTENCE_POOLS[4]?.length}`);
 assert(SENTENCE_POOLS[5] && SENTENCE_POOLS[5].length >= 48, `Stage 5 sentence pool must have at least 48 sentences, found ${SENTENCE_POOLS[5]?.length}`);
 assert(SENTENCE_POOLS[6] && SENTENCE_POOLS[6].length >= 48, `Stage 6 sentence pool must have at least 48 sentences, found ${SENTENCE_POOLS[6]?.length}`);
 assert(SENTENCE_POOLS[7] && SENTENCE_POOLS[7].length >= 48, `Stage 7 sentence pool must have at least 48 sentences, found ${SENTENCE_POOLS[7]?.length}`);
-console.log(`  ✓ Checked ${totalSentencesChecked} sentence construction puzzles with zero token ambiguity (Stage 3: ${SENTENCE_POOLS[3].length}, Stage 5: ${SENTENCE_POOLS[5].length}, Stage 6: ${SENTENCE_POOLS[6].length}, Stage 7: ${SENTENCE_POOLS[7].length}).\n`);
+assert(SENTENCE_POOLS[8] && SENTENCE_POOLS[8].length >= 40, `Stage 8 sentence pool must have at least 40 sentences, found ${SENTENCE_POOLS[8]?.length}`);
+console.log(`  ✓ Checked ${totalSentencesChecked} sentence construction puzzles with 100% dictionary coverage & zero token ambiguity (Stage 3: ${SENTENCE_POOLS[3].length}, Stage 4: ${SENTENCE_POOLS[4].length}, Stage 5: ${SENTENCE_POOLS[5].length}, Stage 6: ${SENTENCE_POOLS[6].length}, Stage 7: ${SENTENCE_POOLS[7].length}, Stage 8: ${SENTENCE_POOLS[8].length}).\n`);
 
 // -------------------------------------------------------------
 // 3. CONTRAST DECISION AUDIT (CONTRAST_QUESTIONS)
 // -------------------------------------------------------------
 console.log("--- [3/5] Auditing Contrast Decision Engine (Which One to Use When) ---");
 assert(CONTRAST_QUESTIONS[3] && CONTRAST_QUESTIONS[3].length >= 24, `Stage 3 contrast questions must have at least 24 questions, found ${CONTRAST_QUESTIONS[3]?.length}`);
+assert(CONTRAST_QUESTIONS[4] && CONTRAST_QUESTIONS[4].length >= 22, `Stage 4 contrast questions must have at least 22 questions, found ${CONTRAST_QUESTIONS[4]?.length}`);
 assert(CONTRAST_QUESTIONS[5] && CONTRAST_QUESTIONS[5].length >= 28, `Stage 5 contrast questions must have at least 28 questions, found ${CONTRAST_QUESTIONS[5]?.length}`);
 assert(CONTRAST_QUESTIONS[6] && CONTRAST_QUESTIONS[6].length >= 26, `Stage 6 contrast questions must have at least 26 questions, found ${CONTRAST_QUESTIONS[6]?.length}`);
 assert(CONTRAST_QUESTIONS[7] && CONTRAST_QUESTIONS[7].length >= 28, `Stage 7 contrast questions must have at least 28 questions, found ${CONTRAST_QUESTIONS[7]?.length}`);
+assert(CONTRAST_QUESTIONS[8] && CONTRAST_QUESTIONS[8].length >= 28, `Stage 8 contrast questions must have at least 28 questions, found ${CONTRAST_QUESTIONS[8]?.length}`);
 let totalContrastsChecked = 0;
 
 for (const [stageKey, qList] of Object.entries(CONTRAST_QUESTIONS)) {
@@ -136,6 +150,7 @@ for (const [stageKey, qList] of Object.entries(CONTRAST_QUESTIONS)) {
     assert(cQ.choices.includes(cQ.correct), `Correct answer '${cQ.correct}' not in choices [${cQ.choices.join(', ')}]: "${cQ.sentenceWithBlank}"`);
     assert(cQ.ruleExplanation && cQ.ruleExplanation.length > 10, `Contrast question missing explanation banner: "${cQ.sentenceWithBlank}"`);
     assert(cQ.contrastPair && cQ.contrastPair.length > 3, `Contrast question missing contrastPair: "${cQ.sentenceWithBlank}"`);
+    assert(cQ.hint && cQ.hint.length > 5, `Contrast question missing independent spoiler-free hint: "${cQ.sentenceWithBlank}"`);
 
     // Verify hint does not leak the exact answer directly
     if (cQ.hint) {
@@ -272,13 +287,15 @@ imperfectChecks.forEach(check => {
 console.log(`  ✓ All ${imperfectChecks.length} imperfect conjugations (regular -ar, -er/-ir, and irregulars ser/ir/ver/haber) verified.\n`);
 
 // -------------------------------------------------------------
-// 5. 175-LEVEL FULL CAMPAIGN SIMULATION
+// 5. 200-LEVEL FULL CAMPAIGN SIMULATION
 // -------------------------------------------------------------
-console.log("--- [5/5] Full 175-Level Campaign Playtest (Stages 1-7, Levels 1-25) ---");
+console.log("--- [5/5] Full 200-Level Campaign Playtest (Stages 1-8, Levels 1-25) ---");
 
-for (let stage = 1; stage <= 7; stage++) {
+for (let stage = 1; stage <= 8; stage++) {
   const activeStage = STAGES[stage];
-  const stageVocab = vocabData.filter(item => activeStage.subcategories.includes(item.subcategory) && !isSentenceItem(item));
+  const stageVocab = activeStage.isCumulative
+    ? vocabData.filter(item => item.category !== "Sentences" && !isSentenceItem(item))
+    : vocabData.filter(item => activeStage.subcategories.includes(item.subcategory) && !isSentenceItem(item));
   const totalEligibleVocab = stageVocab.length;
 
   let taperSchedule = [];
@@ -297,8 +314,8 @@ for (let stage = 1; stage <= 7; stage++) {
     const levelInfo = getLevelInfo(stage, lvl, false, false);
     assert(levelInfo && levelInfo.title && levelInfo.desc, `Missing levelInfo for Stage ${stage} Level ${lvl}`);
 
-    let targetCards = (!isReview) ? (taperSchedule[lvl - 1] || 0) : 0;
-    if (lvl === 19 && remainingUnseen.length > 0) {
+    let targetCards = (!isReview && !activeStage.isCumulative) ? (taperSchedule[lvl - 1] || 0) : 0;
+    if (lvl === 19 && !activeStage.isCumulative && remainingUnseen.length > 0) {
       targetCards = Math.max(targetCards, remainingUnseen.length);
     }
     const actualCards = Math.min(targetCards, remainingUnseen.length);
@@ -313,14 +330,13 @@ for (let stage = 1; stage <= 7; stage++) {
       assert(actualCards <= 10, `Stage ${stage} Level 1 exceeded 10 cards: got ${actualCards}`);
     }
 
-    // INVARIANT 2: Levels 20-25 must have strictly 0 flashcards
-    if (lvl >= 20) {
-      assert(actualCards === 0, `Stage ${stage} Level ${lvl} must have 0 flashcards in synthesis block! Got ${actualCards}`);
+    // INVARIANT 2: Levels 20-25 (and all of Stage 8) must have strictly 0 flashcards
+    if (lvl >= 20 || activeStage.isCumulative) {
+      assert(actualCards === 0, `Stage ${stage} Level ${lvl} must have 0 flashcards! Got ${actualCards}`);
     }
 
     // INVARIANT 3: Flashcard First Guarantee
-    // Any vocabulary question must only be drawn from words seen in current or previous flashcards
-    if (stage > 1) {
+    if (stage > 1 && !activeStage.isCumulative) {
       const allowedWords = new Set([...seenInStage]);
       newCards.forEach(c => allowedWords.add(getVocabKey(c)));
 
@@ -331,7 +347,9 @@ for (let stage = 1; stage <= 7; stage++) {
   }
 
   // INVARIANT 4: 100% of vocabulary words introduced before review gate
-  if (stage > 1) {
+  if (activeStage.isCumulative) {
+    console.log(`  Stage ${stage} (¡Gran Final!) Playtest Passed: All 25 cumulative synthesis levels verified (${totalEligibleVocab} total eligible words, 0 new flashcards).`);
+  } else if (stage > 1) {
     assert(seenInStage.size === totalEligibleVocab, 
       `Stage ${stage} failed to introduce 100% of vocabulary! Seen ${seenInStage.size} of ${totalEligibleVocab}`);
     console.log(`  Stage ${stage} Playtest Passed: 100% of vocabulary (${seenInStage.size}/${totalEligibleVocab}) introduced. Zero cards in Levels 20-25.`);
